@@ -1,0 +1,31 @@
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Protect unverified/raw survey exports containing potential PII until scrubbed
+data/raw/*.csv
+data/raw/*.xlsx
+data/raw/*.tsv
+data/raw/*.json
+!data/raw/sample_*.csv
+
+# Large binary dumps / temporary checkpoints
+*.zip
+*.pkl
+*.joblib
+temp/
+tmp/

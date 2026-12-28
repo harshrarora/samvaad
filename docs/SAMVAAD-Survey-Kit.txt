@@ -1,0 +1,78 @@
+SAMVAAD | Survey kit
+
+INVITATION TO SEND WITH ONE FORM LINK
+
+Hi! We're working on a UCS551 project to help students reach the right campus office. If you're 18 or older, could you write eight short messages about fictional campus situations? Use your usual English, Hindi, Roman Hindi, Hinglish, Punjabi (Gurmukhi), Roman Punjabi or Punjabi-English. Please avoid private details. Responses are for private coursework only. Please complete only one version, once. Thank you!
+
+PUNJABI RECRUITMENT | Additional invitation
+
+Do you regularly message friends in Punjabi? We need original fictional campus messages in Punjabi written in Gurmukhi, Punjabi typed in Roman letters and Punjabi mixed with English. Please use a form that feels natural to you. Submit only one version, once. No translation or personal details needed.
+
+LANGUAGE REVIEW | Separate from the student survey
+
+We are looking for two fluent Punjabi readers who can independently check short, anonymous student messages in Gurmukhi, Roman Punjabi and Punjabi-English. Please contact the team separately if you can help. We will agree on confidentiality and the label guide before sharing any material.
+
+TEAM SETUP
+
+Create two copies of the form below. Use only one set of eight prompts in each. Share A and B alternately within each recruitment channel. Start with 6–10 volunteers including fluent Punjabi writers. Recruit for all three Punjabi forms from the first wave. Check the export before inviting more people. Confirm your university permits this collection method. Disable email collection and public results. Add a team contact and retention date consistent with course rules. Do not collect answers in the group chat.
+
+FORM TITLE
+What would you type to campus support?
+
+INTRODUCTION
+We are UCS551 students studying how students describe campus problems. Participation is voluntary. Please write eight short fictional messages in your own words. No real complaint will be filed. Do not include names, IDs, phone numbers, passwords, transaction details or other private information.
+
+Our project team, designated language reviewers and course evaluators will have access to relevant responses. We will use the original text and annotations for private coursework and keep them only for assessment, subject to university retention rules. The survey does not ask for your identity. Once submitted, we may be unable to locate your answers for withdrawal.
+
+CONSENT | Required. No ends the form before any messages.
+I am 18 or older and agree to the use of my original responses in this private course submission.   Yes, I agree   /   No, exit
+
+INSTRUCTIONS
+For each situation, write the message you would actually send. Use English, Hindi, Roman Hindi, Hinglish, Punjabi (Gurmukhi), Roman Punjabi or Punjabi-English as you normally would. Informal spelling is welcome. Please do not copy the prompt or use AI. Use SKIP if you prefer to leave one unanswered.
+
+FORM A | Eight separate short-answer fields
+
+1. A class you attended is marked absent.
+
+2. Your marks are missing after results came out.
+
+3. A company you qualify for is missing from the recruitment list.
+
+4. A fee was debited but no receipt appeared.
+
+5. The light in your hostel room stopped working.
+
+6. The dining hall missed a meal you subscribed to.
+
+7. Your campus email account is locked.
+
+8. A book you returned still appears borrowed.
+
+FORM B | Eight separate short-answer fields
+
+1. An elective you selected is missing from your timetable.
+
+2. Two final papers are scheduled at the same time.
+
+3. Your interview slot vanished after you were shortlisted.
+
+4. A promised deposit refund has not arrived.
+
+5. The door lock in your hostel room is jammed.
+
+6. Your meal plan is active but the dining counter refuses it.
+
+7. Campus Wi-Fi rejects your login in every building.
+
+8. A reading-room access card stopped working.
+
+BOTH FORMS | Optional ninth message
+Invent one other campus problem. Write only the message. You can leave this blank.
+
+AFTER EXPORT | Team only
+
+Keep the original restricted. Assign one random group ID per submission. Reshape the replies into separate rows with that same group ID. Exclude SKIP, empty answers and identifying details. Do not train on form version, prompt number or group ID. Annotate the actual message independently of the prompt. See blueprint pages 13–14 and 22–23 for the full procedure.
+
+REQUIRED COVERAGE
+Check a 7 × 8 language-by-department table daily. Count independent writers as well as messages. Invite new writers for underrepresented groups. Two fluent readers should independently review all Punjabi examples. Resolve disputes with a fluent adjudicator. Keep all three Punjabi forms separate in collection, evaluation and reporting. Never infer a language just from the form link or use the invitation group as ground truth.
+
