@@ -1,0 +1,673 @@
+﻿partition,challenge_family,language_label,department_label,variants,parents
+train,rule_covered,English,Academics,0,0
+train,rule_covered,English,Examination,5,5
+train,rule_covered,English,Placement,0,0
+train,rule_covered,English,Finance,10,10
+train,rule_covered,English,Hostel & Maintenance,0,0
+train,rule_covered,English,Mess & Food Services,5,5
+train,rule_covered,English,IT Services,10,10
+train,rule_covered,English,Library,0,0
+train,rule_covered,Hindi,Academics,0,0
+train,rule_covered,Hindi,Examination,0,0
+train,rule_covered,Hindi,Placement,0,0
+train,rule_covered,Hindi,Finance,0,0
+train,rule_covered,Hindi,Hostel & Maintenance,0,0
+train,rule_covered,Hindi,Mess & Food Services,0,0
+train,rule_covered,Hindi,IT Services,0,0
+train,rule_covered,Hindi,Library,0,0
+train,rule_covered,Romanized Hindi,Academics,18,18
+train,rule_covered,Romanized Hindi,Examination,21,21
+train,rule_covered,Romanized Hindi,Placement,18,18
+train,rule_covered,Romanized Hindi,Finance,26,26
+train,rule_covered,Romanized Hindi,Hostel & Maintenance,20,20
+train,rule_covered,Romanized Hindi,Mess & Food Services,21,21
+train,rule_covered,Romanized Hindi,IT Services,29,29
+train,rule_covered,Romanized Hindi,Library,18,18
+train,rule_covered,Hinglish,Academics,10,10
+train,rule_covered,Hinglish,Examination,15,15
+train,rule_covered,Hinglish,Placement,10,10
+train,rule_covered,Hinglish,Finance,20,20
+train,rule_covered,Hinglish,Hostel & Maintenance,10,10
+train,rule_covered,Hinglish,Mess & Food Services,15,15
+train,rule_covered,Hinglish,IT Services,25,25
+train,rule_covered,Hinglish,Library,10,10
+train,rule_covered,Punjabi,Academics,0,0
+train,rule_covered,Punjabi,Examination,0,0
+train,rule_covered,Punjabi,Placement,0,0
+train,rule_covered,Punjabi,Finance,0,0
+train,rule_covered,Punjabi,Hostel & Maintenance,0,0
+train,rule_covered,Punjabi,Mess & Food Services,0,0
+train,rule_covered,Punjabi,IT Services,0,0
+train,rule_covered,Punjabi,Library,0,0
+train,rule_covered,Romanized Punjabi,Academics,0,0
+train,rule_covered,Romanized Punjabi,Examination,0,0
+train,rule_covered,Romanized Punjabi,Placement,0,0
+train,rule_covered,Romanized Punjabi,Finance,0,0
+train,rule_covered,Romanized Punjabi,Hostel & Maintenance,0,0
+train,rule_covered,Romanized Punjabi,Mess & Food Services,0,0
+train,rule_covered,Romanized Punjabi,IT Services,0,0
+train,rule_covered,Romanized Punjabi,Library,0,0
+train,rule_covered,Punjabi-English,Academics,0,0
+train,rule_covered,Punjabi-English,Examination,0,0
+train,rule_covered,Punjabi-English,Placement,0,0
+train,rule_covered,Punjabi-English,Finance,0,0
+train,rule_covered,Punjabi-English,Hostel & Maintenance,0,0
+train,rule_covered,Punjabi-English,Mess & Food Services,0,0
+train,rule_covered,Punjabi-English,IT Services,0,0
+train,rule_covered,Punjabi-English,Library,0,0
+train,general_abbreviation,English,Academics,11,11
+train,general_abbreviation,English,Examination,14,14
+train,general_abbreviation,English,Placement,14,14
+train,general_abbreviation,English,Finance,11,11
+train,general_abbreviation,English,Hostel & Maintenance,7,7
+train,general_abbreviation,English,Mess & Food Services,10,10
+train,general_abbreviation,English,IT Services,15,15
+train,general_abbreviation,English,Library,9,9
+train,general_abbreviation,Hindi,Academics,15,15
+train,general_abbreviation,Hindi,Examination,18,18
+train,general_abbreviation,Hindi,Placement,14,14
+train,general_abbreviation,Hindi,Finance,23,23
+train,general_abbreviation,Hindi,Hostel & Maintenance,15,15
+train,general_abbreviation,Hindi,Mess & Food Services,18,18
+train,general_abbreviation,Hindi,IT Services,27,27
+train,general_abbreviation,Hindi,Library,14,14
+train,general_abbreviation,Romanized Hindi,Academics,0,0
+train,general_abbreviation,Romanized Hindi,Examination,0,0
+train,general_abbreviation,Romanized Hindi,Placement,0,0
+train,general_abbreviation,Romanized Hindi,Finance,0,0
+train,general_abbreviation,Romanized Hindi,Hostel & Maintenance,0,0
+train,general_abbreviation,Romanized Hindi,Mess & Food Services,0,0
+train,general_abbreviation,Romanized Hindi,IT Services,0,0
+train,general_abbreviation,Romanized Hindi,Library,0,0
+train,general_abbreviation,Hinglish,Academics,17,17
+train,general_abbreviation,Hinglish,Examination,13,13
+train,general_abbreviation,Hinglish,Placement,14,14
+train,general_abbreviation,Hinglish,Finance,15,15
+train,general_abbreviation,Hinglish,Hostel & Maintenance,14,14
+train,general_abbreviation,Hinglish,Mess & Food Services,13,13
+train,general_abbreviation,Hinglish,IT Services,16,16
+train,general_abbreviation,Hinglish,Library,13,13
+train,general_abbreviation,Punjabi,Academics,15,15
+train,general_abbreviation,Punjabi,Examination,18,18
+train,general_abbreviation,Punjabi,Placement,14,14
+train,general_abbreviation,Punjabi,Finance,23,23
+train,general_abbreviation,Punjabi,Hostel & Maintenance,15,15
+train,general_abbreviation,Punjabi,Mess & Food Services,18,18
+train,general_abbreviation,Punjabi,IT Services,27,27
+train,general_abbreviation,Punjabi,Library,14,14
+train,general_abbreviation,Romanized Punjabi,Academics,0,0
+train,general_abbreviation,Romanized Punjabi,Examination,5,5
+train,general_abbreviation,Romanized Punjabi,Placement,5,5
+train,general_abbreviation,Romanized Punjabi,Finance,0,0
+train,general_abbreviation,Romanized Punjabi,Hostel & Maintenance,0,0
+train,general_abbreviation,Romanized Punjabi,Mess & Food Services,0,0
+train,general_abbreviation,Romanized Punjabi,IT Services,0,0
+train,general_abbreviation,Romanized Punjabi,Library,5,5
+train,general_abbreviation,Punjabi-English,Academics,19,19
+train,general_abbreviation,Punjabi-English,Examination,19,19
+train,general_abbreviation,Punjabi-English,Placement,18,18
+train,general_abbreviation,Punjabi-English,Finance,21,21
+train,general_abbreviation,Punjabi-English,Hostel & Maintenance,17,17
+train,general_abbreviation,Punjabi-English,Mess & Food Services,16,16
+train,general_abbreviation,Punjabi-English,IT Services,25,25
+train,general_abbreviation,Punjabi-English,Library,18,18
+train,general_typo,English,Academics,35,35
+train,general_typo,English,Examination,30,30
+train,general_typo,English,Placement,30,30
+train,general_typo,English,Finance,35,35
+train,general_typo,English,Hostel & Maintenance,35,35
+train,general_typo,English,Mess & Food Services,29,29
+train,general_typo,English,IT Services,35,35
+train,general_typo,English,Library,25,25
+train,general_typo,Hindi,Academics,0,0
+train,general_typo,Hindi,Examination,0,0
+train,general_typo,Hindi,Placement,0,0
+train,general_typo,Hindi,Finance,0,0
+train,general_typo,Hindi,Hostel & Maintenance,0,0
+train,general_typo,Hindi,Mess & Food Services,0,0
+train,general_typo,Hindi,IT Services,0,0
+train,general_typo,Hindi,Library,0,0
+train,general_typo,Romanized Hindi,Academics,30,30
+train,general_typo,Romanized Hindi,Examination,30,30
+train,general_typo,Romanized Hindi,Placement,30,30
+train,general_typo,Romanized Hindi,Finance,35,35
+train,general_typo,Romanized Hindi,Hostel & Maintenance,35,35
+train,general_typo,Romanized Hindi,Mess & Food Services,30,30
+train,general_typo,Romanized Hindi,IT Services,35,35
+train,general_typo,Romanized Hindi,Library,30,30
+train,general_typo,Hinglish,Academics,35,35
+train,general_typo,Hinglish,Examination,30,30
+train,general_typo,Hinglish,Placement,30,30
+train,general_typo,Hinglish,Finance,35,35
+train,general_typo,Hinglish,Hostel & Maintenance,35,35
+train,general_typo,Hinglish,Mess & Food Services,30,30
+train,general_typo,Hinglish,IT Services,35,35
+train,general_typo,Hinglish,Library,30,30
+train,general_typo,Punjabi,Academics,0,0
+train,general_typo,Punjabi,Examination,0,0
+train,general_typo,Punjabi,Placement,0,0
+train,general_typo,Punjabi,Finance,0,0
+train,general_typo,Punjabi,Hostel & Maintenance,0,0
+train,general_typo,Punjabi,Mess & Food Services,0,0
+train,general_typo,Punjabi,IT Services,0,0
+train,general_typo,Punjabi,Library,0,0
+train,general_typo,Romanized Punjabi,Academics,30,30
+train,general_typo,Romanized Punjabi,Examination,29,29
+train,general_typo,Romanized Punjabi,Placement,30,30
+train,general_typo,Romanized Punjabi,Finance,30,30
+train,general_typo,Romanized Punjabi,Hostel & Maintenance,34,34
+train,general_typo,Romanized Punjabi,Mess & Food Services,29,29
+train,general_typo,Romanized Punjabi,IT Services,25,25
+train,general_typo,Romanized Punjabi,Library,28,28
+train,general_typo,Punjabi-English,Academics,35,35
+train,general_typo,Punjabi-English,Examination,30,30
+train,general_typo,Punjabi-English,Placement,29,29
+train,general_typo,Punjabi-English,Finance,35,35
+train,general_typo,Punjabi-English,Hostel & Maintenance,34,34
+train,general_typo,Punjabi-English,Mess & Food Services,28,28
+train,general_typo,Punjabi-English,IT Services,35,35
+train,general_typo,Punjabi-English,Library,30,30
+train,formatting,English,Academics,35,35
+train,formatting,English,Examination,30,30
+train,formatting,English,Placement,30,30
+train,formatting,English,Finance,35,35
+train,formatting,English,Hostel & Maintenance,35,35
+train,formatting,English,Mess & Food Services,30,30
+train,formatting,English,IT Services,35,35
+train,formatting,English,Library,30,30
+train,formatting,Hindi,Academics,35,35
+train,formatting,Hindi,Examination,30,30
+train,formatting,Hindi,Placement,30,30
+train,formatting,Hindi,Finance,35,35
+train,formatting,Hindi,Hostel & Maintenance,35,35
+train,formatting,Hindi,Mess & Food Services,30,30
+train,formatting,Hindi,IT Services,35,35
+train,formatting,Hindi,Library,30,30
+train,formatting,Romanized Hindi,Academics,30,30
+train,formatting,Romanized Hindi,Examination,30,30
+train,formatting,Romanized Hindi,Placement,30,30
+train,formatting,Romanized Hindi,Finance,35,35
+train,formatting,Romanized Hindi,Hostel & Maintenance,35,35
+train,formatting,Romanized Hindi,Mess & Food Services,30,30
+train,formatting,Romanized Hindi,IT Services,35,35
+train,formatting,Romanized Hindi,Library,30,30
+train,formatting,Hinglish,Academics,35,35
+train,formatting,Hinglish,Examination,30,30
+train,formatting,Hinglish,Placement,30,30
+train,formatting,Hinglish,Finance,35,35
+train,formatting,Hinglish,Hostel & Maintenance,35,35
+train,formatting,Hinglish,Mess & Food Services,30,30
+train,formatting,Hinglish,IT Services,35,35
+train,formatting,Hinglish,Library,30,30
+train,formatting,Punjabi,Academics,35,35
+train,formatting,Punjabi,Examination,30,30
+train,formatting,Punjabi,Placement,30,30
+train,formatting,Punjabi,Finance,35,35
+train,formatting,Punjabi,Hostel & Maintenance,35,35
+train,formatting,Punjabi,Mess & Food Services,30,30
+train,formatting,Punjabi,IT Services,35,35
+train,formatting,Punjabi,Library,30,30
+train,formatting,Romanized Punjabi,Academics,30,30
+train,formatting,Romanized Punjabi,Examination,30,30
+train,formatting,Romanized Punjabi,Placement,30,30
+train,formatting,Romanized Punjabi,Finance,35,35
+train,formatting,Romanized Punjabi,Hostel & Maintenance,35,35
+train,formatting,Romanized Punjabi,Mess & Food Services,30,30
+train,formatting,Romanized Punjabi,IT Services,25,25
+train,formatting,Romanized Punjabi,Library,30,30
+train,formatting,Punjabi-English,Academics,35,35
+train,formatting,Punjabi-English,Examination,30,30
+train,formatting,Punjabi-English,Placement,30,30
+train,formatting,Punjabi-English,Finance,35,35
+train,formatting,Punjabi-English,Hostel & Maintenance,35,35
+train,formatting,Punjabi-English,Mess & Food Services,30,30
+train,formatting,Punjabi-English,IT Services,35,35
+train,formatting,Punjabi-English,Library,30,30
+val,rule_covered,English,Academics,0,0
+val,rule_covered,English,Examination,0,0
+val,rule_covered,English,Placement,0,0
+val,rule_covered,English,Finance,0,0
+val,rule_covered,English,Hostel & Maintenance,5,5
+val,rule_covered,English,Mess & Food Services,0,0
+val,rule_covered,English,IT Services,0,0
+val,rule_covered,English,Library,0,0
+val,rule_covered,Hindi,Academics,0,0
+val,rule_covered,Hindi,Examination,0,0
+val,rule_covered,Hindi,Placement,0,0
+val,rule_covered,Hindi,Finance,0,0
+val,rule_covered,Hindi,Hostel & Maintenance,0,0
+val,rule_covered,Hindi,Mess & Food Services,0,0
+val,rule_covered,Hindi,IT Services,0,0
+val,rule_covered,Hindi,Library,0,0
+val,rule_covered,Romanized Hindi,Academics,5,5
+val,rule_covered,Romanized Hindi,Examination,7,7
+val,rule_covered,Romanized Hindi,Placement,4,4
+val,rule_covered,Romanized Hindi,Finance,2,2
+val,rule_covered,Romanized Hindi,Hostel & Maintenance,5,5
+val,rule_covered,Romanized Hindi,Mess & Food Services,4,4
+val,rule_covered,Romanized Hindi,IT Services,5,5
+val,rule_covered,Romanized Hindi,Library,4,4
+val,rule_covered,Hinglish,Academics,5,5
+val,rule_covered,Hinglish,Examination,5,5
+val,rule_covered,Hinglish,Placement,0,0
+val,rule_covered,Hinglish,Finance,0,0
+val,rule_covered,Hinglish,Hostel & Maintenance,5,5
+val,rule_covered,Hinglish,Mess & Food Services,0,0
+val,rule_covered,Hinglish,IT Services,5,5
+val,rule_covered,Hinglish,Library,0,0
+val,rule_covered,Punjabi,Academics,0,0
+val,rule_covered,Punjabi,Examination,0,0
+val,rule_covered,Punjabi,Placement,0,0
+val,rule_covered,Punjabi,Finance,0,0
+val,rule_covered,Punjabi,Hostel & Maintenance,0,0
+val,rule_covered,Punjabi,Mess & Food Services,0,0
+val,rule_covered,Punjabi,IT Services,0,0
+val,rule_covered,Punjabi,Library,0,0
+val,rule_covered,Romanized Punjabi,Academics,0,0
+val,rule_covered,Romanized Punjabi,Examination,0,0
+val,rule_covered,Romanized Punjabi,Placement,0,0
+val,rule_covered,Romanized Punjabi,Finance,0,0
+val,rule_covered,Romanized Punjabi,Hostel & Maintenance,0,0
+val,rule_covered,Romanized Punjabi,Mess & Food Services,0,0
+val,rule_covered,Romanized Punjabi,IT Services,0,0
+val,rule_covered,Romanized Punjabi,Library,0,0
+val,rule_covered,Punjabi-English,Academics,0,0
+val,rule_covered,Punjabi-English,Examination,0,0
+val,rule_covered,Punjabi-English,Placement,0,0
+val,rule_covered,Punjabi-English,Finance,0,0
+val,rule_covered,Punjabi-English,Hostel & Maintenance,0,0
+val,rule_covered,Punjabi-English,Mess & Food Services,0,0
+val,rule_covered,Punjabi-English,IT Services,0,0
+val,rule_covered,Punjabi-English,Library,0,0
+val,general_abbreviation,English,Academics,1,1
+val,general_abbreviation,English,Examination,2,2
+val,general_abbreviation,English,Placement,2,2
+val,general_abbreviation,English,Finance,5,5
+val,general_abbreviation,English,Hostel & Maintenance,1,1
+val,general_abbreviation,English,Mess & Food Services,2,2
+val,general_abbreviation,English,IT Services,1,1
+val,general_abbreviation,English,Library,10,10
+val,general_abbreviation,Hindi,Academics,5,5
+val,general_abbreviation,Hindi,Examination,6,6
+val,general_abbreviation,Hindi,Placement,2,2
+val,general_abbreviation,Hindi,Finance,1,1
+val,general_abbreviation,Hindi,Hostel & Maintenance,5,5
+val,general_abbreviation,Hindi,Mess & Food Services,2,2
+val,general_abbreviation,Hindi,IT Services,5,5
+val,general_abbreviation,Hindi,Library,2,2
+val,general_abbreviation,Romanized Hindi,Academics,0,0
+val,general_abbreviation,Romanized Hindi,Examination,0,0
+val,general_abbreviation,Romanized Hindi,Placement,0,0
+val,general_abbreviation,Romanized Hindi,Finance,0,0
+val,general_abbreviation,Romanized Hindi,Hostel & Maintenance,0,0
+val,general_abbreviation,Romanized Hindi,Mess & Food Services,0,0
+val,general_abbreviation,Romanized Hindi,IT Services,0,0
+val,general_abbreviation,Romanized Hindi,Library,0,0
+val,general_abbreviation,Hinglish,Academics,2,2
+val,general_abbreviation,Hinglish,Examination,4,4
+val,general_abbreviation,Hinglish,Placement,4,4
+val,general_abbreviation,Hinglish,Finance,3,3
+val,general_abbreviation,Hinglish,Hostel & Maintenance,2,2
+val,general_abbreviation,Hinglish,Mess & Food Services,4,4
+val,general_abbreviation,Hinglish,IT Services,2,2
+val,general_abbreviation,Hinglish,Library,6,6
+val,general_abbreviation,Punjabi,Academics,5,5
+val,general_abbreviation,Punjabi,Examination,6,6
+val,general_abbreviation,Punjabi,Placement,2,2
+val,general_abbreviation,Punjabi,Finance,1,1
+val,general_abbreviation,Punjabi,Hostel & Maintenance,5,5
+val,general_abbreviation,Punjabi,Mess & Food Services,2,2
+val,general_abbreviation,Punjabi,IT Services,5,5
+val,general_abbreviation,Punjabi,Library,2,2
+val,general_abbreviation,Romanized Punjabi,Academics,0,0
+val,general_abbreviation,Romanized Punjabi,Examination,0,0
+val,general_abbreviation,Romanized Punjabi,Placement,0,0
+val,general_abbreviation,Romanized Punjabi,Finance,0,0
+val,general_abbreviation,Romanized Punjabi,Hostel & Maintenance,0,0
+val,general_abbreviation,Romanized Punjabi,Mess & Food Services,0,0
+val,general_abbreviation,Romanized Punjabi,IT Services,0,0
+val,general_abbreviation,Romanized Punjabi,Library,5,5
+val,general_abbreviation,Punjabi-English,Academics,4,4
+val,general_abbreviation,Punjabi-English,Examination,6,6
+val,general_abbreviation,Punjabi-English,Placement,4,4
+val,general_abbreviation,Punjabi-English,Finance,3,3
+val,general_abbreviation,Punjabi-English,Hostel & Maintenance,3,3
+val,general_abbreviation,Punjabi-English,Mess & Food Services,4,4
+val,general_abbreviation,Punjabi-English,IT Services,3,3
+val,general_abbreviation,Punjabi-English,Library,8,8
+val,general_typo,English,Academics,5,5
+val,general_typo,English,Examination,10,10
+val,general_typo,English,Placement,10,10
+val,general_typo,English,Finance,5,5
+val,general_typo,English,Hostel & Maintenance,5,5
+val,general_typo,English,Mess & Food Services,10,10
+val,general_typo,English,IT Services,5,5
+val,general_typo,English,Library,10,10
+val,general_typo,Hindi,Academics,0,0
+val,general_typo,Hindi,Examination,0,0
+val,general_typo,Hindi,Placement,0,0
+val,general_typo,Hindi,Finance,0,0
+val,general_typo,Hindi,Hostel & Maintenance,0,0
+val,general_typo,Hindi,Mess & Food Services,0,0
+val,general_typo,Hindi,IT Services,0,0
+val,general_typo,Hindi,Library,0,0
+val,general_typo,Romanized Hindi,Academics,5,5
+val,general_typo,Romanized Hindi,Examination,10,10
+val,general_typo,Romanized Hindi,Placement,10,10
+val,general_typo,Romanized Hindi,Finance,5,5
+val,general_typo,Romanized Hindi,Hostel & Maintenance,5,5
+val,general_typo,Romanized Hindi,Mess & Food Services,10,10
+val,general_typo,Romanized Hindi,IT Services,5,5
+val,general_typo,Romanized Hindi,Library,10,10
+val,general_typo,Hinglish,Academics,5,5
+val,general_typo,Hinglish,Examination,10,10
+val,general_typo,Hinglish,Placement,10,10
+val,general_typo,Hinglish,Finance,5,5
+val,general_typo,Hinglish,Hostel & Maintenance,5,5
+val,general_typo,Hinglish,Mess & Food Services,10,10
+val,general_typo,Hinglish,IT Services,5,5
+val,general_typo,Hinglish,Library,10,10
+val,general_typo,Punjabi,Academics,0,0
+val,general_typo,Punjabi,Examination,0,0
+val,general_typo,Punjabi,Placement,0,0
+val,general_typo,Punjabi,Finance,0,0
+val,general_typo,Punjabi,Hostel & Maintenance,0,0
+val,general_typo,Punjabi,Mess & Food Services,0,0
+val,general_typo,Punjabi,IT Services,0,0
+val,general_typo,Punjabi,Library,0,0
+val,general_typo,Romanized Punjabi,Academics,5,5
+val,general_typo,Romanized Punjabi,Examination,9,9
+val,general_typo,Romanized Punjabi,Placement,10,10
+val,general_typo,Romanized Punjabi,Finance,5,5
+val,general_typo,Romanized Punjabi,Hostel & Maintenance,5,5
+val,general_typo,Romanized Punjabi,Mess & Food Services,9,9
+val,general_typo,Romanized Punjabi,IT Services,4,4
+val,general_typo,Romanized Punjabi,Library,5,5
+val,general_typo,Punjabi-English,Academics,5,5
+val,general_typo,Punjabi-English,Examination,9,9
+val,general_typo,Punjabi-English,Placement,10,10
+val,general_typo,Punjabi-English,Finance,5,5
+val,general_typo,Punjabi-English,Hostel & Maintenance,5,5
+val,general_typo,Punjabi-English,Mess & Food Services,10,10
+val,general_typo,Punjabi-English,IT Services,5,5
+val,general_typo,Punjabi-English,Library,10,10
+val,formatting,English,Academics,5,5
+val,formatting,English,Examination,10,10
+val,formatting,English,Placement,10,10
+val,formatting,English,Finance,5,5
+val,formatting,English,Hostel & Maintenance,5,5
+val,formatting,English,Mess & Food Services,10,10
+val,formatting,English,IT Services,5,5
+val,formatting,English,Library,10,10
+val,formatting,Hindi,Academics,5,5
+val,formatting,Hindi,Examination,10,10
+val,formatting,Hindi,Placement,10,10
+val,formatting,Hindi,Finance,5,5
+val,formatting,Hindi,Hostel & Maintenance,5,5
+val,formatting,Hindi,Mess & Food Services,10,10
+val,formatting,Hindi,IT Services,5,5
+val,formatting,Hindi,Library,10,10
+val,formatting,Romanized Hindi,Academics,5,5
+val,formatting,Romanized Hindi,Examination,10,10
+val,formatting,Romanized Hindi,Placement,10,10
+val,formatting,Romanized Hindi,Finance,5,5
+val,formatting,Romanized Hindi,Hostel & Maintenance,5,5
+val,formatting,Romanized Hindi,Mess & Food Services,10,10
+val,formatting,Romanized Hindi,IT Services,5,5
+val,formatting,Romanized Hindi,Library,10,10
+val,formatting,Hinglish,Academics,5,5
+val,formatting,Hinglish,Examination,10,10
+val,formatting,Hinglish,Placement,10,10
+val,formatting,Hinglish,Finance,5,5
+val,formatting,Hinglish,Hostel & Maintenance,5,5
+val,formatting,Hinglish,Mess & Food Services,10,10
+val,formatting,Hinglish,IT Services,5,5
+val,formatting,Hinglish,Library,10,10
+val,formatting,Punjabi,Academics,5,5
+val,formatting,Punjabi,Examination,10,10
+val,formatting,Punjabi,Placement,10,10
+val,formatting,Punjabi,Finance,5,5
+val,formatting,Punjabi,Hostel & Maintenance,5,5
+val,formatting,Punjabi,Mess & Food Services,10,10
+val,formatting,Punjabi,IT Services,5,5
+val,formatting,Punjabi,Library,10,10
+val,formatting,Romanized Punjabi,Academics,5,5
+val,formatting,Romanized Punjabi,Examination,10,10
+val,formatting,Romanized Punjabi,Placement,10,10
+val,formatting,Romanized Punjabi,Finance,5,5
+val,formatting,Romanized Punjabi,Hostel & Maintenance,5,5
+val,formatting,Romanized Punjabi,Mess & Food Services,10,10
+val,formatting,Romanized Punjabi,IT Services,5,5
+val,formatting,Romanized Punjabi,Library,5,5
+val,formatting,Punjabi-English,Academics,5,5
+val,formatting,Punjabi-English,Examination,10,10
+val,formatting,Punjabi-English,Placement,10,10
+val,formatting,Punjabi-English,Finance,5,5
+val,formatting,Punjabi-English,Hostel & Maintenance,5,5
+val,formatting,Punjabi-English,Mess & Food Services,10,10
+val,formatting,Punjabi-English,IT Services,5,5
+val,formatting,Punjabi-English,Library,10,10
+test,rule_covered,English,Academics,0,0
+test,rule_covered,English,Examination,0,0
+test,rule_covered,English,Placement,0,0
+test,rule_covered,English,Finance,0,0
+test,rule_covered,English,Hostel & Maintenance,0,0
+test,rule_covered,English,Mess & Food Services,0,0
+test,rule_covered,English,IT Services,0,0
+test,rule_covered,English,Library,0,0
+test,rule_covered,Hindi,Academics,0,0
+test,rule_covered,Hindi,Examination,0,0
+test,rule_covered,Hindi,Placement,0,0
+test,rule_covered,Hindi,Finance,0,0
+test,rule_covered,Hindi,Hostel & Maintenance,0,0
+test,rule_covered,Hindi,Mess & Food Services,0,0
+test,rule_covered,Hindi,IT Services,0,0
+test,rule_covered,Hindi,Library,0,0
+test,rule_covered,Romanized Hindi,Academics,7,7
+test,rule_covered,Romanized Hindi,Examination,4,4
+test,rule_covered,Romanized Hindi,Placement,7,7
+test,rule_covered,Romanized Hindi,Finance,10,10
+test,rule_covered,Romanized Hindi,Hostel & Maintenance,4,4
+test,rule_covered,Romanized Hindi,Mess & Food Services,4,4
+test,rule_covered,Romanized Hindi,IT Services,7,7
+test,rule_covered,Romanized Hindi,Library,7,7
+test,rule_covered,Hinglish,Academics,5,5
+test,rule_covered,Hinglish,Examination,0,0
+test,rule_covered,Hinglish,Placement,5,5
+test,rule_covered,Hinglish,Finance,10,10
+test,rule_covered,Hinglish,Hostel & Maintenance,0,0
+test,rule_covered,Hinglish,Mess & Food Services,0,0
+test,rule_covered,Hinglish,IT Services,5,5
+test,rule_covered,Hinglish,Library,5,5
+test,rule_covered,Punjabi,Academics,0,0
+test,rule_covered,Punjabi,Examination,0,0
+test,rule_covered,Punjabi,Placement,0,0
+test,rule_covered,Punjabi,Finance,0,0
+test,rule_covered,Punjabi,Hostel & Maintenance,0,0
+test,rule_covered,Punjabi,Mess & Food Services,0,0
+test,rule_covered,Punjabi,IT Services,0,0
+test,rule_covered,Punjabi,Library,0,0
+test,rule_covered,Romanized Punjabi,Academics,0,0
+test,rule_covered,Romanized Punjabi,Examination,0,0
+test,rule_covered,Romanized Punjabi,Placement,0,0
+test,rule_covered,Romanized Punjabi,Finance,0,0
+test,rule_covered,Romanized Punjabi,Hostel & Maintenance,0,0
+test,rule_covered,Romanized Punjabi,Mess & Food Services,0,0
+test,rule_covered,Romanized Punjabi,IT Services,0,0
+test,rule_covered,Romanized Punjabi,Library,0,0
+test,rule_covered,Punjabi-English,Academics,0,0
+test,rule_covered,Punjabi-English,Examination,0,0
+test,rule_covered,Punjabi-English,Placement,0,0
+test,rule_covered,Punjabi-English,Finance,0,0
+test,rule_covered,Punjabi-English,Hostel & Maintenance,0,0
+test,rule_covered,Punjabi-English,Mess & Food Services,0,0
+test,rule_covered,Punjabi-English,IT Services,0,0
+test,rule_covered,Punjabi-English,Library,0,0
+test,general_abbreviation,English,Academics,2,2
+test,general_abbreviation,English,Examination,2,2
+test,general_abbreviation,English,Placement,2,2
+test,general_abbreviation,English,Finance,2,2
+test,general_abbreviation,English,Hostel & Maintenance,2,2
+test,general_abbreviation,English,Mess & Food Services,2,2
+test,general_abbreviation,English,IT Services,2,2
+test,general_abbreviation,English,Library,2,2
+test,general_abbreviation,Hindi,Academics,6,6
+test,general_abbreviation,Hindi,Examination,2,2
+test,general_abbreviation,Hindi,Placement,6,6
+test,general_abbreviation,Hindi,Finance,10,10
+test,general_abbreviation,Hindi,Hostel & Maintenance,2,2
+test,general_abbreviation,Hindi,Mess & Food Services,2,2
+test,general_abbreviation,Hindi,IT Services,6,6
+test,general_abbreviation,Hindi,Library,6,6
+test,general_abbreviation,Romanized Hindi,Academics,0,0
+test,general_abbreviation,Romanized Hindi,Examination,0,0
+test,general_abbreviation,Romanized Hindi,Placement,0,0
+test,general_abbreviation,Romanized Hindi,Finance,0,0
+test,general_abbreviation,Romanized Hindi,Hostel & Maintenance,0,0
+test,general_abbreviation,Romanized Hindi,Mess & Food Services,0,0
+test,general_abbreviation,Romanized Hindi,IT Services,0,0
+test,general_abbreviation,Romanized Hindi,Library,0,0
+test,general_abbreviation,Hinglish,Academics,4,4
+test,general_abbreviation,Hinglish,Examination,4,4
+test,general_abbreviation,Hinglish,Placement,4,4
+test,general_abbreviation,Hinglish,Finance,4,4
+test,general_abbreviation,Hinglish,Hostel & Maintenance,4,4
+test,general_abbreviation,Hinglish,Mess & Food Services,4,4
+test,general_abbreviation,Hinglish,IT Services,4,4
+test,general_abbreviation,Hinglish,Library,5,5
+test,general_abbreviation,Punjabi,Academics,6,6
+test,general_abbreviation,Punjabi,Examination,2,2
+test,general_abbreviation,Punjabi,Placement,6,6
+test,general_abbreviation,Punjabi,Finance,10,10
+test,general_abbreviation,Punjabi,Hostel & Maintenance,2,2
+test,general_abbreviation,Punjabi,Mess & Food Services,2,2
+test,general_abbreviation,Punjabi,IT Services,6,6
+test,general_abbreviation,Punjabi,Library,6,6
+test,general_abbreviation,Romanized Punjabi,Academics,0,0
+test,general_abbreviation,Romanized Punjabi,Examination,0,0
+test,general_abbreviation,Romanized Punjabi,Placement,0,0
+test,general_abbreviation,Romanized Punjabi,Finance,0,0
+test,general_abbreviation,Romanized Punjabi,Hostel & Maintenance,0,0
+test,general_abbreviation,Romanized Punjabi,Mess & Food Services,0,0
+test,general_abbreviation,Romanized Punjabi,IT Services,0,0
+test,general_abbreviation,Romanized Punjabi,Library,0,0
+test,general_abbreviation,Punjabi-English,Academics,5,5
+test,general_abbreviation,Punjabi-English,Examination,4,4
+test,general_abbreviation,Punjabi-English,Placement,5,5
+test,general_abbreviation,Punjabi-English,Finance,8,8
+test,general_abbreviation,Punjabi-English,Hostel & Maintenance,4,4
+test,general_abbreviation,Punjabi-English,Mess & Food Services,4,4
+test,general_abbreviation,Punjabi-English,IT Services,5,5
+test,general_abbreviation,Punjabi-English,Library,7,7
+test,general_typo,English,Academics,10,10
+test,general_typo,English,Examination,9,9
+test,general_typo,English,Placement,10,10
+test,general_typo,English,Finance,10,10
+test,general_typo,English,Hostel & Maintenance,10,10
+test,general_typo,English,Mess & Food Services,10,10
+test,general_typo,English,IT Services,10,10
+test,general_typo,English,Library,10,10
+test,general_typo,Hindi,Academics,0,0
+test,general_typo,Hindi,Examination,0,0
+test,general_typo,Hindi,Placement,0,0
+test,general_typo,Hindi,Finance,0,0
+test,general_typo,Hindi,Hostel & Maintenance,0,0
+test,general_typo,Hindi,Mess & Food Services,0,0
+test,general_typo,Hindi,IT Services,0,0
+test,general_typo,Hindi,Library,0,0
+test,general_typo,Romanized Hindi,Academics,10,10
+test,general_typo,Romanized Hindi,Examination,10,10
+test,general_typo,Romanized Hindi,Placement,10,10
+test,general_typo,Romanized Hindi,Finance,10,10
+test,general_typo,Romanized Hindi,Hostel & Maintenance,10,10
+test,general_typo,Romanized Hindi,Mess & Food Services,10,10
+test,general_typo,Romanized Hindi,IT Services,10,10
+test,general_typo,Romanized Hindi,Library,10,10
+test,general_typo,Hinglish,Academics,10,10
+test,general_typo,Hinglish,Examination,10,10
+test,general_typo,Hinglish,Placement,10,10
+test,general_typo,Hinglish,Finance,10,10
+test,general_typo,Hinglish,Hostel & Maintenance,10,10
+test,general_typo,Hinglish,Mess & Food Services,10,10
+test,general_typo,Hinglish,IT Services,10,10
+test,general_typo,Hinglish,Library,10,10
+test,general_typo,Punjabi,Academics,0,0
+test,general_typo,Punjabi,Examination,0,0
+test,general_typo,Punjabi,Placement,0,0
+test,general_typo,Punjabi,Finance,0,0
+test,general_typo,Punjabi,Hostel & Maintenance,0,0
+test,general_typo,Punjabi,Mess & Food Services,0,0
+test,general_typo,Punjabi,IT Services,0,0
+test,general_typo,Punjabi,Library,0,0
+test,general_typo,Romanized Punjabi,Academics,10,10
+test,general_typo,Romanized Punjabi,Examination,10,10
+test,general_typo,Romanized Punjabi,Placement,10,10
+test,general_typo,Romanized Punjabi,Finance,9,9
+test,general_typo,Romanized Punjabi,Hostel & Maintenance,10,10
+test,general_typo,Romanized Punjabi,Mess & Food Services,9,9
+test,general_typo,Romanized Punjabi,IT Services,4,4
+test,general_typo,Romanized Punjabi,Library,10,10
+test,general_typo,Punjabi-English,Academics,10,10
+test,general_typo,Punjabi-English,Examination,10,10
+test,general_typo,Punjabi-English,Placement,10,10
+test,general_typo,Punjabi-English,Finance,10,10
+test,general_typo,Punjabi-English,Hostel & Maintenance,10,10
+test,general_typo,Punjabi-English,Mess & Food Services,10,10
+test,general_typo,Punjabi-English,IT Services,10,10
+test,general_typo,Punjabi-English,Library,10,10
+test,formatting,English,Academics,10,10
+test,formatting,English,Examination,10,10
+test,formatting,English,Placement,10,10
+test,formatting,English,Finance,10,10
+test,formatting,English,Hostel & Maintenance,10,10
+test,formatting,English,Mess & Food Services,10,10
+test,formatting,English,IT Services,10,10
+test,formatting,English,Library,10,10
+test,formatting,Hindi,Academics,10,10
+test,formatting,Hindi,Examination,10,10
+test,formatting,Hindi,Placement,10,10
+test,formatting,Hindi,Finance,10,10
+test,formatting,Hindi,Hostel & Maintenance,10,10
+test,formatting,Hindi,Mess & Food Services,10,10
+test,formatting,Hindi,IT Services,10,10
+test,formatting,Hindi,Library,10,10
+test,formatting,Romanized Hindi,Academics,10,10
+test,formatting,Romanized Hindi,Examination,10,10
+test,formatting,Romanized Hindi,Placement,10,10
+test,formatting,Romanized Hindi,Finance,10,10
+test,formatting,Romanized Hindi,Hostel & Maintenance,10,10
+test,formatting,Romanized Hindi,Mess & Food Services,10,10
+test,formatting,Romanized Hindi,IT Services,10,10
+test,formatting,Romanized Hindi,Library,10,10
+test,formatting,Hinglish,Academics,10,10
+test,formatting,Hinglish,Examination,10,10
+test,formatting,Hinglish,Placement,10,10
+test,formatting,Hinglish,Finance,10,10
+test,formatting,Hinglish,Hostel & Maintenance,10,10
+test,formatting,Hinglish,Mess & Food Services,10,10
+test,formatting,Hinglish,IT Services,10,10
+test,formatting,Hinglish,Library,10,10
+test,formatting,Punjabi,Academics,10,10
+test,formatting,Punjabi,Examination,10,10
+test,formatting,Punjabi,Placement,10,10
+test,formatting,Punjabi,Finance,10,10
+test,formatting,Punjabi,Hostel & Maintenance,10,10
+test,formatting,Punjabi,Mess & Food Services,10,10
+test,formatting,Punjabi,IT Services,10,10
+test,formatting,Punjabi,Library,10,10
+test,formatting,Romanized Punjabi,Academics,10,10
+test,formatting,Romanized Punjabi,Examination,10,10
+test,formatting,Romanized Punjabi,Placement,10,10
+test,formatting,Romanized Punjabi,Finance,10,10
+test,formatting,Romanized Punjabi,Hostel & Maintenance,10,10
+test,formatting,Romanized Punjabi,Mess & Food Services,10,10
+test,formatting,Romanized Punjabi,IT Services,5,5
+test,formatting,Romanized Punjabi,Library,10,10
+test,formatting,Punjabi-English,Academics,10,10
+test,formatting,Punjabi-English,Examination,10,10
+test,formatting,Punjabi-English,Placement,10,10
+test,formatting,Punjabi-English,Finance,10,10
+test,formatting,Punjabi-English,Hostel & Maintenance,10,10
+test,formatting,Punjabi-English,Mess & Food Services,10,10
+test,formatting,Punjabi-English,IT Services,10,10
+test,formatting,Punjabi-English,Library,10,10

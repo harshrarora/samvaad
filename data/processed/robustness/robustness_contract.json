@@ -1,0 +1,50 @@
+{
+  "version": "samvaad-robustness-v1",
+  "seed": 42,
+  "normalizer_version": "samvaad-fixed-nlp-v1",
+  "language_order": [
+    "English",
+    "Hindi",
+    "Romanized Hindi",
+    "Hinglish",
+    "Punjabi",
+    "Romanized Punjabi",
+    "Punjabi-English"
+  ],
+  "department_order": [
+    "Academics",
+    "Examination",
+    "Placement",
+    "Finance",
+    "Hostel & Maintenance",
+    "Mess & Food Services",
+    "IT Services",
+    "Library"
+  ],
+  "ordinary_corpus_unchanged": true,
+  "model_input": "raw_text through frozen preprocessing, or text_universal for universal features",
+  "route_columns": {
+    "0": "text_route_0",
+    "1": "text_route_1",
+    "2": "text_route_2",
+    "3": "text_route_3",
+    "4": "text_route_4",
+    "5": "text_route_5",
+    "6": "text_route_6"
+  },
+  "parent_id": "parent_sample_id",
+  "group": "paraphrase_group",
+  "evaluation_filter": {
+    "partition": "test",
+    "evaluation_role": "held_out_robustness_test"
+  },
+  "training_allowed": false,
+  "tuning_allowed": false,
+  "family_reports_separate": true,
+  "rule_covered": "Mechanism check deliberately constructed to be recoverable by inherited-label route; not independent evidence of natural generalization.",
+  "general": "One local spelling edit or fixed abbreviation; accepted only if none of the routes changes universal text.",
+  "formatting": "Whitespace or punctuation disturbance; may already be removed by universal processing.",
+  "parent_labels": "Inherited provisional synthetic labels, not human verified.",
+  "hard_routing": "Predicted language selects route. True language only for diagnostic oracle.",
+  "evaluation": "Freeze models before test; compare clean parent and variant predictions on matched IDs, report each family separately, group-aware uncertainty."
+}

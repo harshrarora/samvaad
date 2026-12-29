@@ -1,0 +1,41 @@
+{
+  "version": "samvaad-fixed-nlp-v1",
+  "language_order": [
+    "English",
+    "Hindi",
+    "Romanized Hindi",
+    "Hinglish",
+    "Punjabi",
+    "Romanized Punjabi",
+    "Punjabi-English"
+  ],
+  "department_order": [
+    "Academics",
+    "Examination",
+    "Placement",
+    "Finance",
+    "Hostel & Maintenance",
+    "Mess & Food Services",
+    "IT Services",
+    "Library"
+  ],
+  "lid_input": "text_universal",
+  "direct_grievance_input": "text_universal",
+  "raw_baseline_input": "raw_text",
+  "cleaned_baseline_input": "normalized_text",
+  "route_columns": {
+    "0": "text_route_0",
+    "1": "text_route_1",
+    "2": "text_route_2",
+    "3": "text_route_3",
+    "4": "text_route_4",
+    "5": "text_route_5",
+    "6": "text_route_6"
+  },
+  "route_selection": "Predicted language ID; group-disjoint OOF inside training and downstream CV. True label only for diagnostic oracle.",
+  "fusion": "Universal text features plus N x 7 predicted language probabilities in language_order.",
+  "normalizer_module": "src/nlp/samvaad_normalization.py",
+  "fit_required": false,
+  "rule_verification": "fixed heuristic rules; not human verified",
+  "ready_for_feature_extraction": true
+}

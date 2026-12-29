@@ -1,0 +1,70 @@
+{
+  "version": "samvaad-full-features-v1",
+  "representations": [
+    "bow",
+    "word_tfidf",
+    "char_tfidf",
+    "statistical",
+    "hybrid"
+  ],
+  "text_column": "text_universal",
+  "language_order": [
+    "English",
+    "Hindi",
+    "Romanized Hindi",
+    "Hinglish",
+    "Punjabi",
+    "Romanized Punjabi",
+    "Punjabi-English"
+  ],
+  "department_order": [
+    "Academics",
+    "Examination",
+    "Placement",
+    "Finance",
+    "Hostel & Maintenance",
+    "Mess & Food Services",
+    "IT Services",
+    "Library"
+  ],
+  "partitions": [
+    "train",
+    "val",
+    "test"
+  ],
+  "row_order": "sample_id ascending within each task and partition",
+  "matrix_names": "<task>/<representation>/X_<partition>.npz (CSR) or .npy (statistical)",
+  "row_index": "<task>/rows_<partition>.csv",
+  "targets": "<task>/y_<partition>.npy",
+  "transformers": "<task>/full_transformers.joblib",
+  "feature_names": "<task>/feature_names.json",
+  "fit_scope": "outer training only; refit inside every CV fold",
+  "feature_module": "src/nlp/samvaad_features.py",
+  "normalizer_module": "src/nlp/samvaad_normalization.py",
+  "routing": "Universal matrices only; use all route columns and OOF/predicted routes for fitted routing experiments.",
+  "fusion": "Append aligned seven language probabilities; nested group-disjoint OOF for downstream CV.",
+  "reduction": "Not performed; Notebook 13",
+  "parameters": {
+    "min_df": 2,
+    "word_max_features": 15000,
+    "char_max_features": 25000,
+    "word_ngram_range": [
+      1,
+      2
+    ],
+    "char_ngram_range": [
+      1,
+      4
+    ],
+    "statistical_scaling": "MinMaxScaler clip=True"
+  },
+  "versions": {
+    "python": "3.11.9",
+    "numpy": "2.4.6",
+    "pandas": "3.0.5",
+    "scipy": "1.17.1",
+    "sklearn": "1.9.1",
+    "joblib": "1.6.0"
+  },
+  "labels": "Provisional experiment data; not independently human verified."
+}

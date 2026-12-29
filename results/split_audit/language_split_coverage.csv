@@ -1,0 +1,8 @@
+﻿language_label,train,val,test
+English,535,123,164
+Hindi,6262,1446,1927
+Romanized Hindi,7207,1663,2217
+Hinglish,12162,2807,3742
+Punjabi,6373,1471,1961
+Romanized Punjabi,6460,1491,1988
+Punjabi-English,2080,480,640

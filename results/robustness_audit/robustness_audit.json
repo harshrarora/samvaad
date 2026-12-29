@@ -1,0 +1,54 @@
+{
+  "version": "samvaad-robustness-v1",
+  "seed": 42,
+  "parent_grievances": 2770,
+  "total_variants": 6149,
+  "distinct_parents": 2770,
+  "test_variants": 1197,
+  "test_distinct_parents": 555,
+  "test_rule_covered_variants": 80,
+  "test_rule_covered_languages": [
+    "Hinglish",
+    "Romanized Hindi"
+  ],
+  "counts_by_partition": {
+    "train": 4038,
+    "val": 914,
+    "test": 1197
+  },
+  "counts_by_family": {
+    "rule_covered": 457,
+    "general_abbreviation": 980,
+    "general_typo": 1942,
+    "formatting": 2770
+  },
+  "parent_partition_fold_checks_passed": true,
+  "protected_content_checks_passed": true,
+  "cross_group_exact_or_audit_key_collisions": 0,
+  "ordinary_corpus_unchanged": true,
+  "human_verified": 0,
+  "training_eligible": 0,
+  "fit_performed": false,
+  "input_sha256": {
+    "language_dataset.csv": "6484b5d728ff4db7baab3a30bbbea27dc78772c0f1a80d74842c435d03b7ce4a",
+    "grievance_dataset.csv": "60908665d9f4a3badf10e993b27474f8d536c6e9a29b10f02a8aaccc9481bf30",
+    "label_map.json": "922e0badaa6038c7b80e32ebb84487c4050ebae7ccbbed244f9c79dfc43c4b65",
+    "split_manifest.csv": "232ad310470b11cc7b3ced5f25f3f5a3f09eb0dc121b836103c5bba1e20c8c6e",
+    "language_nlp.csv": "8e784e7bf97ae23aafec59378c2cad1c4491fc48be228c8e95eed3ffedac067c",
+    "grievance_nlp.csv": "85ef37c60eba9382032004a2b5fc7b5ee1fa36f84395d02f1f1317aa5727aaf3",
+    "nlp_contract.json": "56cead03fafada46f60f059a7961340d02ccb0bd4e28d573d5deb87df8531954",
+    "samvaad_normalization.py": "d070ef4e396dec84be065b559d95c6bd68433a53f261a5bff2fed3a4ebcf9063"
+  },
+  "output_sha256": {
+    "robustness_dataset.csv": "c9e3b007ac484a401df4b8dcab53c5c65435d82a29b949480561e0f104e3f6c9",
+    "robustness_manifest.csv": "7c6b46573fe716a3f4fa119911a81d11ddaa80cc7ff4b2b5e9c33680ad7b14ee",
+    "robustness_contract.json": "570aca65155ebf0c8273385de86d5a28b763ddb68d838293d45a48207928b7ce"
+  },
+  "limitations": [
+    "Automatically generated local changes; inherited language and department labels may be wrong, and count checks cannot prove meaning preservation.",
+    "Rule-covered subset is deliberately targeted and has selection bias; report it separately from general noise and natural generalization.",
+    "No exhaustive new lexical near-duplicate or semantic scan across challenge and ordinary texts; exact/audit-key checks and parent groups are enforced.",
+    "Formatting may normalize to the original; native-script typo coverage is limited; not every family or class has examples.",
+    "No human-authored natural grievance benchmark; variants from the same parent or scenario are dependent."
+  ]
+}

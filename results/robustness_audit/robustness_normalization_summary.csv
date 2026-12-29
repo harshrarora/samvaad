@@ -1,0 +1,13 @@
+﻿partition,challenge_family,variants,parents,universal_changed,any_route_changed,oracle_route_changed,oracle_recovers_parent
+train,rule_covered,316,316,316,316,316,316
+train,general_abbreviation,662,662,662,0,0,0
+train,general_typo,1260,1260,1260,0,0,0
+train,formatting,1800,1800,184,5,5,1612
+val,rule_covered,61,61,61,61,61,61
+val,general_abbreviation,147,147,147,0,0,0
+val,general_typo,291,291,291,0,0,0
+val,formatting,415,415,33,0,0,382
+test,rule_covered,80,80,80,80,80,80
+test,general_abbreviation,171,171,171,0,0,0
+test,general_typo,391,391,391,0,0,0
+test,formatting,555,555,47,0,0,508

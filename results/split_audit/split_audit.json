@@ -1,0 +1,62 @@
+{
+  "total": 65969,
+  "language": 63199,
+  "grievance": 2770,
+  "target_ratios": {
+    "train": 0.65,
+    "val": 0.15,
+    "test": 0.2
+  },
+  "selected_seed": 42,
+  "counts_by_task": {
+    "grievance": {
+      "train": 1800,
+      "val": 415,
+      "test": 555
+    },
+    "language": {
+      "train": 41079,
+      "val": 9481,
+      "test": 12639
+    }
+  },
+  "groups_before": 40220,
+  "groups_after": 40048,
+  "largest_group": 40,
+  "near_duplicate_metric": "character trigram Jaccard >= 0.90 on punctuation-normalized casefolded text",
+  "unique_audit_texts_scanned": 65119,
+  "qualifying_near_duplicate_pairs": 82,
+  "group_merges": 172,
+  "cross_partition_keys": {
+    "paraphrase_group": 0,
+    "cleaned_paraphrase_group": 0,
+    "preclean_group_id": 0,
+    "exact_text_sha256": 0,
+    "audit_text_sha256": 0,
+    "split_audit_sha256": 0
+  },
+  "empty_language_partition_cells": 0,
+  "empty_grievance_partition_cells": 0,
+  "shared_training_cv_folds": 3,
+  "human_verified": 0,
+  "strict_training_eligible": 0,
+  "provisional_experiment_eligible": 65969,
+  "input_sha256": {
+    "language_cleaned.csv": "c90dd2198ebaeeac28c750ea67d7c62d5be500fbf41eabf4adae41006f23b23d",
+    "grievance_cleaned.csv": "e69f678620b42d7e7afad3ae9d97c5560871bcbc358377237c8b17429a8d2349",
+    "label_map.json": "922e0badaa6038c7b80e32ebb84487c4050ebae7ccbbed244f9c79dfc43c4b65"
+  },
+  "output_sha256": {
+    "language_dataset.csv": "6484b5d728ff4db7baab3a30bbbea27dc78772c0f1a80d74842c435d03b7ce4a",
+    "grievance_dataset.csv": "60908665d9f4a3badf10e993b27474f8d536c6e9a29b10f02a8aaccc9481bf30",
+    "label_map.json": "922e0badaa6038c7b80e32ebb84487c4050ebae7ccbbed244f9c79dfc43c4b65",
+    "split_manifest.csv": "232ad310470b11cc7b3ced5f25f3f5a3f09eb0dc121b836103c5bba1e20c8c6e"
+  },
+  "limitations": [
+    "No human verification or independent natural grievance test set.",
+    "Near-duplicate audit only covers the defined lexical criterion; semantic paraphrases may remain.",
+    "Source, style and length confounding remains.",
+    "No oversampling or feature fitting performed.",
+    "For learned routing/fusion, use group-disjoint OOF language predictions, nested inside downstream CV."
+  ]
+}

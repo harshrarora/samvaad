@@ -1,0 +1,49 @@
+{
+  "total": 65969,
+  "language": 63199,
+  "grievance": 2770,
+  "counts_by_task": {
+    "grievance": {
+      "train": 1800,
+      "val": 415,
+      "test": 555
+    },
+    "language": {
+      "train": 41079,
+      "val": 9481,
+      "test": 12639
+    }
+  },
+  "route_variants_per_grievance": 7,
+  "route_edits": 15,
+  "universal_cross_partition_keys": 0,
+  "universal_cross_training_fold_keys": 0,
+  "all_routes_cross_partition_keys": 0,
+  "all_routes_cross_training_fold_keys": 0,
+  "metadata_unchanged": true,
+  "negation_count_checks_passed": true,
+  "indic_letter_count_checks_passed": true,
+  "module_parity_passed": true,
+  "ready_for_feature_extraction": true,
+  "human_verified": 0,
+  "strict_training_eligible": 0,
+  "input_sha256": {
+    "language_dataset.csv": "6484b5d728ff4db7baab3a30bbbea27dc78772c0f1a80d74842c435d03b7ce4a",
+    "grievance_dataset.csv": "60908665d9f4a3badf10e993b27474f8d536c6e9a29b10f02a8aaccc9481bf30",
+    "label_map.json": "922e0badaa6038c7b80e32ebb84487c4050ebae7ccbbed244f9c79dfc43c4b65",
+    "split_manifest.csv": "232ad310470b11cc7b3ced5f25f3f5a3f09eb0dc121b836103c5bba1e20c8c6e"
+  },
+  "output_sha256": {
+    "language_nlp.csv": "8e784e7bf97ae23aafec59378c2cad1c4491fc48be228c8e95eed3ffedac067c",
+    "grievance_nlp.csv": "85ef37c60eba9382032004a2b5fc7b5ee1fa36f84395d02f1f1317aa5727aaf3",
+    "nlp_contract.json": "56cead03fafada46f60f059a7961340d02ccb0bd4e28d573d5deb87df8531954"
+  },
+  "module_sha256": "d070ef4e396dec84be065b559d95c6bd68433a53f261a5bff2fed3a4ebcf9063",
+  "limitations": [
+    "Fixed Roman spelling rules are provisional, not fluent-review verified; incorrect edits remain possible.",
+    "No learned spelling correction, PPMI, stopword removal or lemmatization in this notebook.",
+    "Negation and script-count checks do not prove meaning preservation.",
+    "Exact normalization collision audit cannot guarantee semantic independence.",
+    "No independent natural grievance test set. No model or feature fitting performed."
+  ]
+}

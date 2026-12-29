@@ -1,0 +1,57 @@
+﻿department_label,language_label,train,val,test
+Academics,English,35,5,10
+Academics,Hindi,35,5,10
+Academics,Romanized Hindi,30,5,10
+Academics,Hinglish,35,5,10
+Academics,Punjabi,35,5,10
+Academics,Romanized Punjabi,30,5,10
+Academics,Punjabi-English,35,5,10
+Examination,English,30,10,10
+Examination,Hindi,30,10,10
+Examination,Romanized Hindi,30,10,10
+Examination,Hinglish,30,10,10
+Examination,Punjabi,30,10,10
+Examination,Romanized Punjabi,30,10,10
+Examination,Punjabi-English,30,10,10
+Placement,English,30,10,10
+Placement,Hindi,30,10,10
+Placement,Romanized Hindi,30,10,10
+Placement,Hinglish,30,10,10
+Placement,Punjabi,30,10,10
+Placement,Romanized Punjabi,30,10,10
+Placement,Punjabi-English,30,10,10
+Finance,English,35,5,10
+Finance,Hindi,35,5,10
+Finance,Romanized Hindi,35,5,10
+Finance,Hinglish,35,5,10
+Finance,Punjabi,35,5,10
+Finance,Romanized Punjabi,35,5,10
+Finance,Punjabi-English,35,5,10
+Hostel & Maintenance,English,35,5,10
+Hostel & Maintenance,Hindi,35,5,10
+Hostel & Maintenance,Romanized Hindi,35,5,10
+Hostel & Maintenance,Hinglish,35,5,10
+Hostel & Maintenance,Punjabi,35,5,10
+Hostel & Maintenance,Romanized Punjabi,35,5,10
+Hostel & Maintenance,Punjabi-English,35,5,10
+Mess & Food Services,English,30,10,10
+Mess & Food Services,Hindi,30,10,10
+Mess & Food Services,Romanized Hindi,30,10,10
+Mess & Food Services,Hinglish,30,10,10
+Mess & Food Services,Punjabi,30,10,10
+Mess & Food Services,Romanized Punjabi,30,10,10
+Mess & Food Services,Punjabi-English,30,10,10
+IT Services,English,35,5,10
+IT Services,Hindi,35,5,10
+IT Services,Romanized Hindi,35,5,10
+IT Services,Hinglish,35,5,10
+IT Services,Punjabi,35,5,10
+IT Services,Romanized Punjabi,25,5,5
+IT Services,Punjabi-English,35,5,10
+Library,English,30,10,10
+Library,Hindi,30,10,10
+Library,Romanized Hindi,30,10,10
+Library,Hinglish,30,10,10
+Library,Punjabi,30,10,10
+Library,Romanized Punjabi,30,5,10
+Library,Punjabi-English,30,10,10

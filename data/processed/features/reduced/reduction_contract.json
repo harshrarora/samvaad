@@ -1,0 +1,60 @@
+{
+  "version": "samvaad-reduction-v1",
+  "source_feature_contract_sha256": "254586d0f98efcae6306b98a97e5620edcd34da2155fedcdadd6c9559db12ab2",
+  "language_order": [
+    "English",
+    "Hindi",
+    "Romanized Hindi",
+    "Hinglish",
+    "Punjabi",
+    "Romanized Punjabi",
+    "Punjabi-English"
+  ],
+  "department_order": [
+    "Academics",
+    "Examination",
+    "Placement",
+    "Finance",
+    "Hostel & Maintenance",
+    "Mess & Food Services",
+    "IT Services",
+    "Library"
+  ],
+  "row_index": "../<task>/rows_<partition>.csv",
+  "targets": "../<task>/y_<partition>.npy",
+  "row_order": "sample_id ascending within each task and partition",
+  "matrix_path": "<task>/<representation>/<method>/X_<partition>.npz or .npy",
+  "reducer_path": "<task>/<representation>/<method>/reducer.joblib",
+  "module": "src/nlp/samvaad_reduction.py",
+  "fit_scope": "outer train only; refit full features AND reducer inside each CV fold; OOF nested for routing",
+  "parameters": {
+    "selection_max": 512,
+    "svd_max": 128,
+    "pca_max": 8,
+    "seed": 42,
+    "svd_n_iter": 5
+  },
+  "mi": "binary nonzero presence against class, bits; original feature values retained",
+  "methods": {
+    "sparse_text": [
+      "chi2",
+      "mi_presence",
+      "svd"
+    ],
+    "statistical": [
+      "pca",
+      "lda"
+    ]
+  },
+  "compatibility": "chi2/mi_presence preserve nonnegativity; projections can be signed; use GaussianNB on suitable dense inputs, not MultinomialNB on signed inputs",
+  "robustness": "transform only after model freeze; no fitting/tuning on Corpus C",
+  "routing": "universal matrices only; refit on OOF-selected route texts where needed; oracle diagnostic only",
+  "versions": {
+    "python": "3.11.9",
+    "numpy": "2.4.6",
+    "pandas": "3.0.5",
+    "scipy": "1.17.1",
+    "sklearn": "1.9.1",
+    "joblib": "1.6.0"
+  }
+}

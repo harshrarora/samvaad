@@ -1,0 +1,52 @@
+{
+  "input_candidates": 81687,
+  "eligible_input": 69751,
+  "annotation_quarantined": 11936,
+  "articles_replaced": 179,
+  "wiki_segment_candidates": 785,
+  "post_segmentation_candidates": 70357,
+  "duplicate_rows_removed": 4388,
+  "new_quarantined": 0,
+  "cleaned_total": 65969,
+  "language_cleaned": 63199,
+  "grievance_cleaned": 2770,
+  "language_coverage": {
+    "English": 822,
+    "Hindi": 9635,
+    "Romanized Hindi": 11087,
+    "Hinglish": 18711,
+    "Punjabi": 9805,
+    "Romanized Punjabi": 9939,
+    "Punjabi-English": 3200
+  },
+  "grievance_zero_cells": 0,
+  "distinct_linked_groups": 40220,
+  "largest_linked_group": 40,
+  "cross_task_normalized_keys": 0,
+  "within_task_normalized_duplicate_rows": 0,
+  "cross_group_normalized_keys": 0,
+  "comi_cleaned": 19934,
+  "human_verified": 0,
+  "training_eligible": 0,
+  "input_sha256": {
+    "language_candidates.csv": "6e8202ce417037973801bfcd3cfc1eb4733e3cfcafeaeb465b137bb9cfe860e9",
+    "grievance_candidates.csv": "fb2184348da0a3070ad7b1746a19bad06150add87936836ddb2cff8426472448",
+    "label_map.json": "922e0badaa6038c7b80e32ebb84487c4050ebae7ccbbed244f9c79dfc43c4b65",
+    "annotation_audit.json": "f06a0c52ed845b9b12378c3546e577482d627cec580bf06524b996f48e808707",
+    "source_annotation_summary.csv": "493f58d826fa6d8db8970dc619c39029f7f52096b20d2c5f1c98f74bfad6c878",
+    "grievance_coverage.csv": "5883d86596c4c080ed7d991cb3906e18a9f6051f701da9ca62136d5de7b0470a"
+  },
+  "output_sha256": {
+    "language_cleaned.csv": "c90dd2198ebaeeac28c750ea67d7c62d5be500fbf41eabf4adae41006f23b23d",
+    "grievance_cleaned.csv": "e69f678620b42d7e7afad3ae9d97c5560871bcbc358377237c8b17429a8d2349",
+    "label_map.json": "922e0badaa6038c7b80e32ebb84487c4050ebae7ccbbed244f9c79dfc43c4b65"
+  },
+  "limitations": [
+    "No human review; synthetic and derived labels remain provisional",
+    "Heuristic Wikipedia segmentation",
+    "Source and sentence length confounding remains",
+    "Near-duplicate and scenario similarity audit pending",
+    "No independent human grievance test set",
+    "No partitions or learned transforms fitted"
+  ]
+}

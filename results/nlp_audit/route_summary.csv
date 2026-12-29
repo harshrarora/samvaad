@@ -1,0 +1,22 @@
+﻿route_id,route_name,partition,rows,changed_rows
+0,English,train,1800,5
+0,English,val,415,0
+0,English,test,555,0
+1,Hindi,train,1800,0
+1,Hindi,val,415,0
+1,Hindi,test,555,0
+2,Romanized Hindi,train,1800,0
+2,Romanized Hindi,val,415,0
+2,Romanized Hindi,test,555,0
+3,Hinglish,train,1800,5
+3,Hinglish,val,415,0
+3,Hinglish,test,555,0
+4,Punjabi,train,1800,0
+4,Punjabi,val,415,0
+4,Punjabi,test,555,0
+5,Romanized Punjabi,train,1800,0
+5,Romanized Punjabi,val,415,0
+5,Romanized Punjabi,test,555,0
+6,Punjabi-English,train,1800,5
+6,Punjabi-English,val,415,0
+6,Punjabi-English,test,555,0

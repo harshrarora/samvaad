@@ -1,0 +1,99 @@
+{
+  "total": 65969,
+  "counts_by_task": {
+    "grievance": {
+      "train": 1800,
+      "val": 415,
+      "test": 555
+    },
+    "language": {
+      "train": 41079,
+      "val": 9481,
+      "test": 12639
+    }
+  },
+  "matrix_count": 30,
+  "representations": [
+    "bow",
+    "word_tfidf",
+    "char_tfidf",
+    "statistical",
+    "hybrid"
+  ],
+  "fit_counts": {
+    "language": 41079,
+    "grievance": 1800
+  },
+  "train_only_fit": true,
+  "alignment_passed": true,
+  "reload_parity_passed": true,
+  "reduction_performed": false,
+  "cv_feature_fitting_performed": false,
+  "ready_for_reduction": true,
+  "human_verified": 0,
+  "strict_training_eligible": 0,
+  "module_sha256": "b23a0850e24a845cf847718035e8ec6f32db0990d77f5aa4520840f3b8124857",
+  "normalizer_sha256": "d070ef4e396dec84be065b559d95c6bd68433a53f261a5bff2fed3a4ebcf9063",
+  "input_sha256": {
+    "language_nlp.csv": "8e784e7bf97ae23aafec59378c2cad1c4491fc48be228c8e95eed3ffedac067c",
+    "grievance_nlp.csv": "85ef37c60eba9382032004a2b5fc7b5ee1fa36f84395d02f1f1317aa5727aaf3",
+    "nlp_contract.json": "56cead03fafada46f60f059a7961340d02ccb0bd4e28d573d5deb87df8531954"
+  },
+  "output_sha256": {
+    "feature_contract.json": "254586d0f98efcae6306b98a97e5620edcd34da2155fedcdadd6c9559db12ab2",
+    "language/fit_train_ids.csv": "b1116358aa20935711a17d42c40ac0f9628708151efc7eba428809164f0e37ae",
+    "language/full_transformers.joblib": "cdd2db31f5f82c7646265f18b2d69da45e073997c01a815422e136431530f647",
+    "language/feature_names.json": "f4c43a767b79b5f28b295892e4a3ea1b4fa12a2efc91f53106b6392b88399bca",
+    "language/rows_train.csv": "4e24700619b6568d0a73bc2736cd85638f5ff88892274cbdccf11695bd91ac0b",
+    "language/y_train.npy": "fdd7db79351ba816bc12aabb9408572fa850abb0ac51de19f8e595f905b603cf",
+    "language/rows_val.csv": "9762fc0a82a50d8511cf043f8312416d5e65e2951b98e49bb2d2021a32f194c2",
+    "language/y_val.npy": "fa4a38041c2bf6d3657b5eacc56861c67bcb38676f9b718962564ae7bdeffd56",
+    "language/rows_test.csv": "f9417a2de5069e5a93d16674be75e87f9b38495425642fdcde98c31ac5d50aaf",
+    "language/y_test.npy": "4fae854c5746e682ced3aec9a6d46bbd657a78aeefe8ef131e6e93cdb086e5fd",
+    "grievance/fit_train_ids.csv": "68d1d3f7b49633d2bbcf1fa4faba722eeb0d3b17433c7b9976be9bc4d4c6095c",
+    "grievance/full_transformers.joblib": "703aa2bb40b7a2d3cbd8d3d73a16ad0d89026f012e0a1023bab7149def3b0e8b",
+    "grievance/feature_names.json": "880b78f06e2ac780abad03bed0f5adbbcbb7bdd783d31e56acd1187da6241100",
+    "grievance/rows_train.csv": "cc78e7d286fc5491a817c1f8d47f8e2f44e427009cb78333804a0d5ecaa7da66",
+    "grievance/y_train.npy": "bd73ede0e485a5076acb3a3040a40a4c3de2a007f5e9208c47164d50bec9c3b2",
+    "grievance/rows_val.csv": "974cef2ed429257286607f7d3c03e750f63263ea251ffa83791924953680fb41",
+    "grievance/y_val.npy": "fcd2fd6991a3ef144fd8b08ad8a4029ae1e8a198917d0909e2c02d797696b415",
+    "grievance/rows_test.csv": "99342d760cc318cff9fe1efde61f7da643c7439662fc62a3e46b5d8860c035c8",
+    "grievance/y_test.npy": "d9329d53befecc32047b26dccfd4b932020c017dea8f99c72c8c2c7a74655999",
+    "language/bow/X_train.npz": "182d18c6bb2310abe54976561f8bf13b9d44bf50d03e21e31c6abcfd623065b0",
+    "language/word_tfidf/X_train.npz": "480406cf71904733e3431318134fc9be7c5a65e2c15ac8932ca330763d6cd9ab",
+    "language/char_tfidf/X_train.npz": "d12213fd25d91c16debacb9fe133ede00a09cd79eb0cce0ec4d9f75192581f04",
+    "language/statistical/X_train.npy": "86d046cc2412257a34688f8aef8da26e3aa599ad7c83e1c5713992bae6e6f37b",
+    "language/hybrid/X_train.npz": "35c41477b7c02b96fad8b56a8d900411a90b4e9598b7afd2b01d857a3df6fa03",
+    "language/bow/X_val.npz": "100a29b4ec27d8bc1457408c7ee45179e42ce2bce0d846b069d51b9cf8e9da0a",
+    "language/word_tfidf/X_val.npz": "3d467ca72e7ae764e3c4566c1778923df3e105f49ff2990859f40bc167a62df3",
+    "language/char_tfidf/X_val.npz": "1d03d3210972c4730bf0c73c2bf9651631d2696a9fd5e2f00b54fdb382378996",
+    "language/statistical/X_val.npy": "eeb51046c4da2dc359a198262fc7ac2c1dee2bb340ea3741102b936f99fe6a1c",
+    "language/hybrid/X_val.npz": "b569569fbb627b06de3d31e43919acb96b75a97b7576bc45bf1a96c2a8053dde",
+    "language/bow/X_test.npz": "095976244969be1d43e0516626fde1cc852b7f80f30e31e50cfddfc9f8ae67db",
+    "language/word_tfidf/X_test.npz": "fd6375042a78ddb3650eec143b5671dde781aa6ba32ea7054e4e9aec339f3127",
+    "language/char_tfidf/X_test.npz": "1cc53da570d9e7d461ca3c5a078d0f929df59067528aa3ff23d51103ddedcfc7",
+    "language/statistical/X_test.npy": "7bee3d465bd97d69d2131f33f425a42ca6862a6ca8ba8e97c3873a9ed01aab25",
+    "language/hybrid/X_test.npz": "df469aecd181956e7e281a393558f0295011f6e7f40a16639cb55efa643236fe",
+    "grievance/bow/X_train.npz": "188ebc7ec74ecbde5b9eb3824007e8ff1ab9f2796278e5dde699dc30678bf67b",
+    "grievance/word_tfidf/X_train.npz": "b8706ea70320907df847033042cad9a453a7e39b9438dec8aa66ab5baa2a2203",
+    "grievance/char_tfidf/X_train.npz": "a2e1e95f7745ad44104550b02ee35b0d9159600a37991ba1548e7ba68acb7936",
+    "grievance/statistical/X_train.npy": "defbd6225c29bfd335440d190351b08b56a87b0b5cfb73a1f76fffe0a995f6cc",
+    "grievance/hybrid/X_train.npz": "c83cb004a88c16e3398b97ceb6f0d9b630579784babf201150091c6b0f3d8ba9",
+    "grievance/bow/X_val.npz": "099712a04e06b78102f5e21f73e45a5f4ad1092a93d05f2e9c1113ee6ef49e2a",
+    "grievance/word_tfidf/X_val.npz": "1ba9e8034fbf6dd83f4d887ec64011d8f5f29390b8609443fe9605a0fcb4f9e1",
+    "grievance/char_tfidf/X_val.npz": "439a730f1ca329ee34e0b49004713fd1ebe0ee644b8df88dc6a9dd2040220ee6",
+    "grievance/statistical/X_val.npy": "0f1149efc784909d0d0855217f9883d27c9cd60002ae4517a0c31856695a66c2",
+    "grievance/hybrid/X_val.npz": "afd65022cd6ffc8723e066641dd2a64a0d0f63f099d22ef7356a0b979bc02fa3",
+    "grievance/bow/X_test.npz": "6c54563304271585fd8ecb05f01bd56370b5eabb923f386fec60d32d18095e6d",
+    "grievance/word_tfidf/X_test.npz": "564a8ea64cd9bda7a383f0ed06d3836b4f602d94733ab8c5a471fdc51c13ed99",
+    "grievance/char_tfidf/X_test.npz": "c2e391224fc326f8c99f655cb80d04e03b36e9817f444ca31a08d2fe899b8359",
+    "grievance/statistical/X_test.npy": "e20bff62d58853094f71ff3e5fdeca316531831fd73411b6b346b40eeec1d2a0",
+    "grievance/hybrid/X_test.npz": "abda9fcfbfa33eeee04ac1cdb11b1fb758afc7fc86909e91b618cc1e2c898d49"
+  },
+  "limitations": [
+    "Full universal matrices only; routing models must fit on OOF-selected training texts.",
+    "Cross-validation requires fold-specific feature fitting.",
+    "No learned lexicon, switch-frequency estimator or PPMI.",
+    "Source bias and synthetic-label limitations remain."
+  ]
+}

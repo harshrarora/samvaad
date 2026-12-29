@@ -1,0 +1,47 @@
+{
+  "language": {
+    "English": 0,
+    "Hindi": 1,
+    "Romanized Hindi": 2,
+    "Hinglish": 3,
+    "Punjabi": 4,
+    "Romanized Punjabi": 5,
+    "Punjabi-English": 6
+  },
+  "department": {
+    "Academics": 0,
+    "Examination": 1,
+    "Placement": 2,
+    "Finance": 3,
+    "Hostel & Maintenance": 4,
+    "Mess & Food Services": 5,
+    "IT Services": 6,
+    "Library": 7
+  },
+  "language_order": [
+    "English",
+    "Hindi",
+    "Romanized Hindi",
+    "Hinglish",
+    "Punjabi",
+    "Romanized Punjabi",
+    "Punjabi-English"
+  ],
+  "department_order": [
+    "Academics",
+    "Examination",
+    "Placement",
+    "Finance",
+    "Hostel & Maintenance",
+    "Mess & Food Services",
+    "IT Services",
+    "Library"
+  ],
+  "language_aliases": {
+    "Hindi (Devanagari)": "Hindi",
+    "Punjabi (Gurmukhi)": "Punjabi",
+    "Punjabi-English Mixed": "Punjabi-English",
+    "Punjabi_English": "Punjabi-English"
+  },
+  "version": "samvaad-labels-v1"
+}

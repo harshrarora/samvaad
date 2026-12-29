@@ -1,0 +1,59 @@
+{
+  "version": "samvaad-model-ready-v1",
+  "ordinary_records": 65969,
+  "counts_by_task": {
+    "grievance": {
+      "train": 1800,
+      "val": 415,
+      "test": 555
+    },
+    "language": {
+      "train": 41079,
+      "val": 9481,
+      "test": 12639
+    }
+  },
+  "robustness_variants": 6149,
+  "robustness_test_variants": 1197,
+  "full_matrices": 30,
+  "reduced_matrices": 84,
+  "reducers": 28,
+  "upstream_files_hash_verified": 204,
+  "row_alignment_passed": true,
+  "sampled_reload_parity_passed": true,
+  "parent_alignment_passed": true,
+  "fit_performed": false,
+  "cv_refitting_performed": false,
+  "model_training_performed": false,
+  "strict_training_eligible": 0,
+  "provisional_experiment_only": true,
+  "versions": {
+    "python": "3.11.9",
+    "numpy": "2.4.6",
+    "pandas": "3.0.5",
+    "scipy": "1.17.1",
+    "sklearn": "1.9.1",
+    "joblib": "1.6.0",
+    "threadpoolctl": "3.8.0"
+  },
+  "notebooks_included": [
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06",
+    "07",
+    "08",
+    "09",
+    "10",
+    "11",
+    "11B",
+    "12",
+    "13",
+    "14"
+  ],
+  "missing_preparation_notebooks": [],
+  "raw_sources_included": false,
+  "archive_inventory_sha256": "093dde1e5f53d9f338a2ac744fa63de4cb63a1311f914900c52a736e1d2feb96"
+}

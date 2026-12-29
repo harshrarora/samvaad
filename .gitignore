@@ -1,31 +1,90 @@
+
+# ============================================================
+# SAMVAAD - Unified Git Ignore Configuration
+# ============================================================
+
 # Python & Jupyter
 __pycache__/
 *.py[cod]
 *$py.class
 *.so
 .Python
+.pytest_cache/
+.ipynb_checkpoints/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual Environments
 .venv/
 venv/
 env/
-.pytest_cache/
-.ipynb_checkpoints/
 
 # OS & Editors
 .DS_Store
 Thumbs.db
+desktop.ini
 .vscode/
 .idea/
 
-# Protect unverified/raw survey exports containing potential PII until scrubbed
-data/raw/*.csv
-data/raw/*.xlsx
-data/raw/*.tsv
-data/raw/*.json
-!data/raw/sample_*.csv
+# Credentials & Environment Variables
+.env
+.env.*
+!.env.example
+credentials.json
+secrets.json
 
-# Large binary dumps / temporary checkpoints
-*.zip
+# Raw Datasets - Protect unverified data and potential PII
+/data/raw/*
+!/data/raw/.gitkeep
+
+# Synthetic and Intermediate Datasets
+/data/synthetic/
+/data/annotated/
+/data/cleaned/
+
+# Processed Dataset Exports
+/data/processed/**/*.csv
+/data/processed/**/*.tsv
+/data/processed/**/*.parquet
+/data/processed/**/*.xlsx
+/data/processed/**/*.jsonl
+
+# Large Numerical Feature Matrices
+*.npy
+*.npz
+
+# Serialized Models and Transformers
 *.pkl
+*.pickle
 *.joblib
+
+# Large Archives
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+*.rar
+
+# Model-Ready Handover Package
+/handover/
+
+# Row-Level Audit Logs - Keep locally until reviewed
+/results/data_audit/cleaning_log.csv
+/results/data_audit/cleaning_quarantine.csv
+/results/data_audit/length_outlier_flags.csv
+/results/split_audit/near_duplicate_examples.csv
+/results/nlp_audit/normalization_edits.csv
+/results/robustness_audit/robustness_generation_log.csv
+
+# Temporary Files and Checkpoints
 temp/
 tmp/
+*.tmp
+*.temp
+*.bak
+*.log
+
+# ============================================================
+# End of SAMVAAD Git Ignore Configuration
+# ============================================================
