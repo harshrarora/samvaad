@@ -1,0 +1,63 @@
+{
+  "status": "frozen_test_complete",
+  "language_test_n": 12639,
+  "grievance_test_n": 555,
+  "corpus_c_test_n": 1197,
+  "language_best_ml": {
+    "model": "LinearSVC_C1 (hybrid 40k)",
+    "test_accuracy": 0.9739,
+    "test_macro_f1": 0.9695,
+    "test_weighted_f1": 0.9739,
+    "test_english_f1": 0.96,
+    "test_punjabi_3way_f1": 0.9687,
+    "test_roc_auc_ovr": 0.9992,
+    "ece_10bin": 0.0211,
+    "train_sec": 6.125,
+    "inf_sec": 0.09014
+  },
+  "language_numpy_dnn": {
+    "model": "NumPy DNN (hybrid_svd 128d)",
+    "test_accuracy": 0.9724,
+    "test_macro_f1": 0.9661,
+    "test_weighted_f1": 0.9723,
+    "test_english_f1": 0.9383,
+    "test_punjabi_3way_f1": 0.9705,
+    "test_roc_auc_ovr": 0.9993,
+    "ece_10bin": 0.0051,
+    "train_sec": NaN,
+    "inf_sec": 0.01367
+  },
+  "grievance_best_v3_fusion": {
+    "model": "V3 Prob Fusion LinearSVC (x-task)",
+    "test_accuracy": 0.5045,
+    "test_macro_f1": 0.491,
+    "test_weighted_f1": 0.4896,
+    "test_roc_auc_ovr": 0.7964,
+    "ece_10bin": 0.1273,
+    "notes": ""
+  },
+  "grievance_numpy_dnn_char": {
+    "model": "V1 Direct NumPy DNN (char)",
+    "test_accuracy": 0.4667,
+    "test_macro_f1": 0.4514,
+    "test_weighted_f1": 0.4494,
+    "test_roc_auc_ovr": 0.7914,
+    "ece_10bin": 0.0745,
+    "notes": ""
+  },
+  "stage1_cross_task_grievance_test_macro_f1": 0.7575,
+  "stage3_val_frozen_target_0.65": {
+    "min_prob": 0.3,
+    "min_margin": 0.1,
+    "max_entropy": 3.0,
+    "coverage": 0.5253012048192771,
+    "accepted_accuracy": 0.6513761467889908
+  },
+  "paired_svc_vs_dnn_test": {
+    "both_correct": 247,
+    "both_wrong": 266,
+    "fixed": 12,
+    "introduced": 30,
+    "total": 555
+  }
+}

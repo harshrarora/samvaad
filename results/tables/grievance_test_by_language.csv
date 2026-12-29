@@ -1,0 +1,8 @@
+language,n_test,svc_v1_acc,fusion_v3_acc,dnn_char_acc,stage1_xtask_acc
+English,80,0.4375,0.4125,0.425,0.85
+Hindi,80,0.4375,0.4375,0.4625,1.0
+Romanized Hindi,80,0.4375,0.4375,0.425,1.0
+Hinglish,80,0.475,0.4625,0.4625,0.5625
+Punjabi,80,0.6125,0.625,0.525,1.0
+Romanized Punjabi,75,0.5067,0.5467,0.4267,0.3333
+Punjabi-English,80,0.5875,0.6125,0.5375,0.6125

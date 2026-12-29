@@ -1,0 +1,309 @@
+sample_id,language,scenario_topic,true_dept,svc_pred,dnn_pred,svc_ok,dnn_ok,dnn_max_prob,raw_text
+synthetic_university_grievances.csv:0,Hinglish,academic adviser,Academics,Hostel & Maintenance,Hostel & Maintenance,0,0,0.1821,"I already reported this, lekin mere salahkar nahi mil rahe."
+synthetic_university_grievances.csv:1016,Punjabi,section change,Academics,Examination,Examination,0,0,0.5052,ਪਹਿਲਾਂ ਵੀ ਦੱਸਿਆ ਸੀ ਕਿ ਜਮਾਤ ਬਦਲਣ ਦੀ ਬੇਨਤੀ ਅਟਕੀ ਹੈ। ਹਾਲੇ ਹੱਲ ਨਹੀਂ ਹੋਇਆ।
+synthetic_university_grievances.csv:1019,Punjabi-English,scholarship,Finance,Placement,Placement,0,0,0.2841,"Please check the scholarship, mera wazifa nahi milya."
+synthetic_university_grievances.csv:1025,Hinglish,revaluation,Examination,Finance,Finance,0,0,0.2927,"punarmulyankan abhi baki hai, this is affecting my studies."
+synthetic_university_grievances.csv:1031,Hindi,water supply,Hostel & Maintenance,IT Services,IT Services,0,0,0.3815,पानी की आपूर्ति बंद है। कृपया समाधान करें।
+synthetic_university_grievances.csv:1039,Hindi,textbooks,Library,Academics,Academics,0,0,0.2385,जरूरी पाठ्य पुस्तकें नहीं मिलतीं। कृपया समाधान करें।
+synthetic_university_grievances.csv:106,Hindi,scholarship,Finance,IT Services,Finance,0,1,0.264,पहले भी बताया था कि मेरी छात्रवृत्ति नहीं मिली। अभी तक समाधान नहीं हुआ।
+synthetic_university_grievances.csv:1063,Hinglish,scholarship,Finance,Hostel & Maintenance,Hostel & Maintenance,0,0,0.3208,"meri chhatravritti nahi mili, this is affecting my studies."
+synthetic_university_grievances.csv:1071,Punjabi-English,drinking water,Mess & Food Services,Finance,Finance,0,0,0.2305,drinking water bare madad chahidi aa: peen wale paani da swaad ajeeb aa.
+synthetic_university_grievances.csv:1084,English,water supply,Hostel & Maintenance,Placement,Placement,0,0,0.3468,water supply is interrupted. Could someone resolve this?
+synthetic_university_grievances.csv:1124,Punjabi-English,drinking water,Mess & Food Services,Mess & Food Services,Library,1,0,0.2908,ਪੀਣ ਵਾਲੇ ਪਾਣੀ ਦਾ ਸੁਆਦ ਅਜੀਬ ਹੈ। Please resolve this issue.
+synthetic_university_grievances.csv:1136,English,section change,Academics,Finance,Finance,0,0,0.2482,I reported this earlier: my section change is pending. No action yet.
+synthetic_university_grievances.csv:1144,Romanized Punjabi,water supply,Hostel & Maintenance,IT Services,IT Services,0,0,0.5416,"mainu madad chahidi aa, paani di supply band aa."
+synthetic_university_grievances.csv:1151,Punjabi,library catalogue,Library,Academics,Academics,0,0,0.4843,ਸੂਚੀ ਵਿੱਚ ਨਾ ਮਿਲਦੀਆਂ ਕਿਤਾਬਾਂ ਮਿਲਦੀਆਂ ਦਿਸਦੀਆਂ ਹਨ। ਕਿਰਪਾ ਕਰਕੇ ਹੱਲ ਕਰੋ।
+synthetic_university_grievances.csv:1154,Punjabi-English,library catalogue,Library,Academics,Academics,0,0,0.455,"I already reported this, ਪਰ ਸੂਚੀ ਵਿੱਚ ਨਾ ਮਿਲਦੀਆਂ ਕਿਤਾਬਾਂ ਮਿਲਦੀਆਂ ਦਿਸਦੀਆਂ ਹਨ।"
+synthetic_university_grievances.csv:1155,Punjabi,exam schedule,Examination,Examination,Academics,1,0,0.4478,ਪਹਿਲਾਂ ਵੀ ਦੱਸਿਆ ਸੀ ਕਿ ਦੋ ਇਮਤਿਹਾਨ ਇੱਕੋ ਵੇਲੇ ਹਨ। ਹਾਲੇ ਹੱਲ ਨਹੀਂ ਹੋਇਆ।
+synthetic_university_grievances.csv:1157,Romanized Hindi,exam schedule,Examination,Academics,Academics,0,0,0.3999,do parikshaen ek samay par hain. isse meri padhai prabhavit ho rahi hai.
+synthetic_university_grievances.csv:1170,Romanized Punjabi,scholarship,Finance,Placement,Finance,0,1,0.3097,"mainu madad chahidi aa, mera wazifa nahi milya."
+synthetic_university_grievances.csv:1177,Punjabi-English,academic adviser,Academics,Mess & Food Services,Mess & Food Services,0,0,0.2079,"ਮੇਰਾ ਅਕਾਦਮਿਕ ਸਲਾਹਕਾਰ ਨਹੀਂ ਮਿਲਦਾ, this is affecting my studies."
+synthetic_university_grievances.csv:1180,Romanized Punjabi,drinking water,Mess & Food Services,Finance,Library,0,0,0.287,peen wale paani da swaad ajeeb aa. kirpa karke hall karo.
+synthetic_university_grievances.csv:120,Hinglish,textbooks,Library,Placement,Placement,0,0,0.2422,zaroori pathya pustaken nahi milti. Please resolve this issue.
+synthetic_university_grievances.csv:1219,Hindi,scholarship,Finance,IT Services,IT Services,0,0,0.2785,मेरी छात्रवृत्ति नहीं मिली। कृपया समाधान करें।
+synthetic_university_grievances.csv:123,Hinglish,revaluation,Examination,Finance,Finance,0,0,0.2805,punarmulyankan abhi baki hai. Please resolve this issue.
+synthetic_university_grievances.csv:1231,Romanized Punjabi,textbooks,Library,Mess & Food Services,Mess & Food Services,0,0,0.3007,pehlan vi dassya si ke lorindian kitaban nahi mildian. hale hall nahi hoya.
+synthetic_university_grievances.csv:1232,Punjabi,academic adviser,Academics,Mess & Food Services,Mess & Food Services,0,0,0.2726,ਮੇਰਾ ਅਕਾਦਮਿਕ ਸਲਾਹਕਾਰ ਨਹੀਂ ਮਿਲਦਾ। ਕਿਰਪਾ ਕਰਕੇ ਹੱਲ ਕਰੋ।
+synthetic_university_grievances.csv:1238,Hindi,exam schedule,Examination,Academics,Academics,0,0,0.8369,"मुझे सहायता चाहिए, दो परीक्षाएं एक समय पर हैं।"
+synthetic_university_grievances.csv:124,Romanized Punjabi,drinking water,Mess & Food Services,Finance,Finance,0,0,0.2437,kirpa karke cheti dhyaan deo. peen wale paani da swaad ajeeb aa.
+synthetic_university_grievances.csv:1243,Hindi,exam schedule,Examination,Academics,Academics,0,0,0.8337,दो परीक्षाएं एक समय पर हैं। कृपया समाधान करें।
+synthetic_university_grievances.csv:1245,English,ceiling leak,Hostel & Maintenance,Finance,Finance,0,0,0.283,I reported this earlier: my ceiling is leaking. No action yet.
+synthetic_university_grievances.csv:1247,English,drinking water,Mess & Food Services,IT Services,IT Services,0,0,0.252,I reported this earlier: drinking water tastes strange. No action yet.
+synthetic_university_grievances.csv:125,English,drinking water,Mess & Food Services,IT Services,Examination,0,0,0.2564,I need help: drinking water tastes strange.
+synthetic_university_grievances.csv:1254,English,career counselling,Placement,Library,Mess & Food Services,0,0,0.3031,I reported this earlier: career counselling is unavailable. No action yet.
+synthetic_university_grievances.csv:1264,English,water supply,Hostel & Maintenance,Placement,Placement,0,0,0.351,water supply is interrupted; this is affecting my studies.
+synthetic_university_grievances.csv:1299,English,section change,Academics,Finance,Finance,0,0,0.2202,my section change is pending; this is affecting my studies.
+synthetic_university_grievances.csv:1303,Hindi,drinking water,Mess & Food Services,Hostel & Maintenance,Hostel & Maintenance,0,0,0.207,कृपया जल्दी ध्यान दें। पीने के पानी का स्वाद अजीब है।
+synthetic_university_grievances.csv:1343,Hinglish,career counselling,Placement,Academics,IT Services,0,0,0.2267,"Please check the career counselling, rozgar salah nahi mil rahi."
+synthetic_university_grievances.csv:1352,Punjabi-English,section change,Academics,Examination,Examination,0,0,0.5885,section change bare madad chahidi aa: meri jamaat badlan di benti atki aa.
+synthetic_university_grievances.csv:137,Punjabi-English,water supply,Hostel & Maintenance,IT Services,IT Services,0,0,0.6009,"paani di supply band aa, this is affecting my studies."
+synthetic_university_grievances.csv:1380,Romanized Punjabi,water supply,Hostel & Maintenance,IT Services,IT Services,0,0,0.4076,paani di supply band aa. is naal meri parhai te asar pai reha aa.
+synthetic_university_grievances.csv:1381,Hindi,scholarship,Finance,IT Services,IT Services,0,0,0.2527,"मुझे सहायता चाहिए, मेरी छात्रवृत्ति नहीं मिली।"
+synthetic_university_grievances.csv:1386,Punjabi-English,career counselling,Placement,IT Services,IT Services,0,0,0.3103,career counselling bare madad chahidi aa: rozgar di salah nahi mildi.
+synthetic_university_grievances.csv:1388,English,textbooks,Library,Examination,Examination,0,0,0.3123,required textbooks are missing. Could someone resolve this?
+synthetic_university_grievances.csv:1389,Hindi,drinking water,Mess & Food Services,Hostel & Maintenance,Hostel & Maintenance,0,0,0.1965,पीने के पानी का स्वाद अजीब है। इससे मेरी पढ़ाई प्रभावित हो रही है।
+synthetic_university_grievances.csv:1396,English,career counselling,Placement,Mess & Food Services,Library,0,0,0.3286,Please look into this urgently. career counselling is unavailable.
+synthetic_university_grievances.csv:1429,Punjabi-English,section change,Academics,Examination,Examination,0,0,0.7037,"ਜਮਾਤ ਬਦਲਣ ਦੀ ਬੇਨਤੀ ਅਟਕੀ ਹੈ, this is affecting my studies."
+synthetic_university_grievances.csv:1453,Hinglish,exam schedule,Examination,Examination,Academics,1,0,0.3977,"do parikshaen ek samay par hain, this is affecting my studies."
+synthetic_university_grievances.csv:146,Punjabi-English,section change,Academics,Examination,Examination,0,0,0.5938,"Please check the section change, ਜਮਾਤ ਬਦਲਣ ਦੀ ਬੇਨਤੀ ਅਟਕੀ ਹੈ।"
+synthetic_university_grievances.csv:1471,English,recruiter notice,Placement,IT Services,IT Services,0,0,0.344,recruiter notice arrived late. Could someone resolve this?
+synthetic_university_grievances.csv:1476,Hinglish,textbooks,Library,Examination,Library,0,1,0.3089,textbooks ke baare mein help chahiye: zaroori pathya pustaken nahi milti.
+synthetic_university_grievances.csv:1479,Romanized Hindi,water supply,Hostel & Maintenance,IT Services,IT Services,0,0,0.4035,pani ki aapurti band hai. isse meri padhai prabhavit ho rahi hai.
+synthetic_university_grievances.csv:1493,Punjabi-English,career counselling,Placement,IT Services,IT Services,0,0,0.2916,"Please check the career counselling, ਰੁਜ਼ਗਾਰ ਦੀ ਸਲਾਹ ਨਹੀਂ ਮਿਲਦੀ।"
+synthetic_university_grievances.csv:1494,Romanized Punjabi,scholarship,Finance,Placement,Finance,0,1,0.3275,mera wazifa nahi milya. is naal meri parhai te asar pai reha aa.
+synthetic_university_grievances.csv:1495,English,drinking water,Mess & Food Services,IT Services,IT Services,0,0,0.2737,drinking water tastes strange. Could someone resolve this?
+synthetic_university_grievances.csv:1499,Punjabi-English,section change,Academics,Examination,Examination,0,0,0.6507,"I already reported this, par meri jamaat badlan di benti atki aa."
+synthetic_university_grievances.csv:1500,Punjabi,water supply,Hostel & Maintenance,IT Services,IT Services,0,0,0.4697,ਕਿਰਪਾ ਕਰਕੇ ਛੇਤੀ ਧਿਆਨ ਦਿਓ। ਪਾਣੀ ਦੀ ਸਪਲਾਈ ਬੰਦ ਹੈ।
+synthetic_university_grievances.csv:1502,Hindi,revaluation,Examination,Finance,Finance,0,0,0.3348,पुनर्मूल्यांकन अभी बाकी है। इससे मेरी पढ़ाई प्रभावित हो रही है।
+synthetic_university_grievances.csv:1504,Romanized Hindi,serving utensils,Mess & Food Services,Academics,Academics,0,0,0.2492,kripya jaldi dhyan dein. parosne ke bartan gande hain.
+synthetic_university_grievances.csv:1519,Romanized Hindi,scholarship,Finance,Hostel & Maintenance,Hostel & Maintenance,0,0,0.2426,pehle bhi bataya tha ki meri chhatravritti nahi mili. abhi tak samadhan nahi hua.
+synthetic_university_grievances.csv:1521,English,scholarship,Finance,Mess & Food Services,Finance,0,1,0.1797,my scholarship is unpaid; this is affecting my studies.
+synthetic_university_grievances.csv:1532,Punjabi,career counselling,Placement,IT Services,IT Services,0,0,0.2234,ਰੁਜ਼ਗਾਰ ਦੀ ਸਲਾਹ ਨਹੀਂ ਮਿਲਦੀ। ਇਸ ਨਾਲ ਮੇਰੀ ਪੜ੍ਹਾਈ ਪ੍ਰਭਾਵਿਤ ਹੋ ਰਹੀ ਹੈ।
+synthetic_university_grievances.csv:1535,Punjabi-English,career counselling,Placement,IT Services,IT Services,0,0,0.1978,"ਰੁਜ਼ਗਾਰ ਦੀ ਸਲਾਹ ਨਹੀਂ ਮਿਲਦੀ, this is affecting my studies."
+synthetic_university_grievances.csv:1547,Hinglish,academic adviser,Academics,Hostel & Maintenance,Hostel & Maintenance,0,0,0.2133,"Please check the academic adviser, mere salahkar nahi mil rahe."
+synthetic_university_grievances.csv:1580,Romanized Punjabi,library catalogue,Library,Mess & Food Services,Mess & Food Services,0,0,0.613,soochi vich na mildian kitaban mildian disdian ne. kirpa karke hall karo.
+synthetic_university_grievances.csv:1585,Romanized Hindi,academic adviser,Academics,Hostel & Maintenance,Placement,0,0,0.1887,kripya jaldi dhyan dein. mere salahkar nahi mil rahe.
+synthetic_university_grievances.csv:1587,Hindi,drinking water,Mess & Food Services,Hostel & Maintenance,Hostel & Maintenance,0,0,0.2431,"मुझे सहायता चाहिए, पीने के पानी का स्वाद अजीब है।"
+synthetic_university_grievances.csv:1589,Punjabi-English,water supply,Hostel & Maintenance,IT Services,IT Services,0,0,0.6054,paani di supply band aa. Please resolve this issue.
+synthetic_university_grievances.csv:1597,Hinglish,serving utensils,Mess & Food Services,Academics,Academics,0,0,0.2711,"parosne ke bartan gande hain, this is affecting my studies."
+synthetic_university_grievances.csv:1610,English,serving utensils,Mess & Food Services,Mess & Food Services,Placement,1,0,0.2021,the serving utensils are dirty; this is affecting my studies.
+synthetic_university_grievances.csv:1612,Romanized Hindi,drinking water,Mess & Food Services,Finance,Library,0,0,0.1604,peene ke pani ka swad ajeeb hai. kripya samadhan karein.
+synthetic_university_grievances.csv:1619,Hindi,career counselling,Placement,Library,Library,0,0,0.2533,रोजगार सलाह नहीं मिल रही। कृपया समाधान करें।
+synthetic_university_grievances.csv:162,English,exam schedule,Examination,Academics,Academics,0,0,0.3875,Please look into this urgently. two exams clash.
+synthetic_university_grievances.csv:1623,Hindi,water supply,Hostel & Maintenance,IT Services,IT Services,0,0,0.3667,"मुझे सहायता चाहिए, पानी की आपूर्ति बंद है।"
+synthetic_university_grievances.csv:1628,Romanized Hindi,section change,Academics,Examination,Examination,0,0,0.625,mera kaksha badalne ka anurodh atka hai. isse meri padhai prabhavit ho rahi hai.
+synthetic_university_grievances.csv:1630,English,ceiling leak,Hostel & Maintenance,Finance,Finance,0,0,0.2649,I need help: my ceiling is leaking.
+synthetic_university_grievances.csv:1631,Hindi,career counselling,Placement,Library,Library,0,0,0.1951,कृपया जल्दी ध्यान दें। रोजगार सलाह नहीं मिल रही।
+synthetic_university_grievances.csv:1632,Romanized Hindi,water supply,Hostel & Maintenance,IT Services,IT Services,0,0,0.5452,"mujhe sahayata chahiye, pani ki aapurti band hai."
+synthetic_university_grievances.csv:1652,English,exam schedule,Examination,Academics,Academics,0,0,0.531,I need help: two exams clash.
+synthetic_university_grievances.csv:1656,Punjabi-English,scholarship,Finance,Placement,Placement,0,0,0.4277,scholarship ਬਾਰੇ ਮਦਦ ਚਾਹੀਦੀ ਹੈ: ਮੇਰਾ ਵਜ਼ੀਫ਼ਾ ਨਹੀਂ ਮਿਲਿਆ।
+synthetic_university_grievances.csv:1669,Romanized Punjabi,academic adviser,Academics,Mess & Food Services,Mess & Food Services,0,0,0.315,mera salahkaar nahi milda. kirpa karke hall karo.
+synthetic_university_grievances.csv:1674,Punjabi-English,water supply,Hostel & Maintenance,IT Services,IT Services,0,0,0.5548,water supply ਬਾਰੇ ਮਦਦ ਚਾਹੀਦੀ ਹੈ: ਪਾਣੀ ਦੀ ਸਪਲਾਈ ਬੰਦ ਹੈ।
+synthetic_university_grievances.csv:1678,Hinglish,scholarship,Finance,Hostel & Maintenance,Hostel & Maintenance,0,0,0.481,"Please check the scholarship, meri chhatravritti nahi mili."
+synthetic_university_grievances.csv:1680,Romanized Punjabi,textbooks,Library,Library,Mess & Food Services,1,0,0.3345,"mainu madad chahidi aa, lorindian kitaban nahi mildian."
+synthetic_university_grievances.csv:169,Punjabi-English,library catalogue,Library,Mess & Food Services,Mess & Food Services,0,0,0.5461,"soochi vich na mildian kitaban mildian disdian ne, this is affecting my studies."
+synthetic_university_grievances.csv:170,Romanized Hindi,water supply,Hostel & Maintenance,IT Services,IT Services,0,0,0.354,pehle bhi bataya tha ki pani ki aapurti band hai. abhi tak samadhan nahi hua.
+synthetic_university_grievances.csv:1712,English,section change,Academics,Finance,Finance,0,0,0.2316,my section change is pending. Could someone resolve this?
+synthetic_university_grievances.csv:1715,Hinglish,water supply,Hostel & Maintenance,IT Services,IT Services,0,0,0.4651,"I already reported this, lekin pani ki aapurti band hai."
+synthetic_university_grievances.csv:1729,Punjabi,academic adviser,Academics,Mess & Food Services,Mess & Food Services,0,0,0.2246,ਪਹਿਲਾਂ ਵੀ ਦੱਸਿਆ ਸੀ ਕਿ ਮੇਰਾ ਅਕਾਦਮਿਕ ਸਲਾਹਕਾਰ ਨਹੀਂ ਮਿਲਦਾ। ਹਾਲੇ ਹੱਲ ਨਹੀਂ ਹੋਇਆ।
+synthetic_university_grievances.csv:1736,Hindi,career counselling,Placement,Library,Library,0,0,0.205,"मुझे सहायता चाहिए, रोजगार सलाह नहीं मिल रही।"
+synthetic_university_grievances.csv:176,Hinglish,serving utensils,Mess & Food Services,Academics,Academics,0,0,0.3558,"Please check the serving utensils, parosne ke bartan gande hain."
+synthetic_university_grievances.csv:1767,English,exam schedule,Examination,Examination,Academics,1,0,0.3745,two exams clash; this is affecting my studies.
+synthetic_university_grievances.csv:1776,Romanized Punjabi,VPN connection,IT Services,Library,Library,0,0,0.2623,VPN nahi jurda. kirpa karke hall karo.
+synthetic_university_grievances.csv:1791,Hindi,water supply,Hostel & Maintenance,IT Services,IT Services,0,0,0.3422,कृपया जल्दी ध्यान दें। पानी की आपूर्ति बंद है।
+synthetic_university_grievances.csv:1793,Punjabi-English,academic adviser,Academics,IT Services,IT Services,0,0,0.3253,academic adviser bare madad chahidi aa: mera salahkaar nahi milda.
+synthetic_university_grievances.csv:1795,Hindi,textbooks,Library,Academics,Academics,0,0,0.2106,जरूरी पाठ्य पुस्तकें नहीं मिलतीं। इससे मेरी पढ़ाई प्रभावित हो रही है।
+synthetic_university_grievances.csv:1797,English,career counselling,Placement,Mess & Food Services,Mess & Food Services,0,0,0.3353,career counselling is unavailable. Could someone resolve this?
+synthetic_university_grievances.csv:1810,Punjabi,library catalogue,Library,Academics,Academics,0,0,0.4443,"ਮੈਨੂੰ ਮਦਦ ਚਾਹੀਦੀ ਹੈ, ਸੂਚੀ ਵਿੱਚ ਨਾ ਮਿਲਦੀਆਂ ਕਿਤਾਬਾਂ ਮਿਲਦੀਆਂ ਦਿਸਦੀਆਂ ਹਨ।"
+synthetic_university_grievances.csv:1828,Hindi,serving utensils,Mess & Food Services,Academics,Academics,0,0,0.3183,"मुझे सहायता चाहिए, परोसने के बर्तन गंदे हैं।"
+synthetic_university_grievances.csv:1830,Punjabi,drinking water,Mess & Food Services,Mess & Food Services,Library,1,0,0.2891,ਕਿਰਪਾ ਕਰਕੇ ਛੇਤੀ ਧਿਆਨ ਦਿਓ। ਪੀਣ ਵਾਲੇ ਪਾਣੀ ਦਾ ਸੁਆਦ ਅਜੀਬ ਹੈ।
+synthetic_university_grievances.csv:1831,Punjabi-English,serving utensils,Mess & Food Services,Mess & Food Services,Academics,1,0,0.3505,"Please check the serving utensils, ਪਰੋਸਣ ਵਾਲੇ ਭਾਂਡੇ ਗੰਦੇ ਹਨ।"
+synthetic_university_grievances.csv:1849,Romanized Hindi,textbooks,Library,Placement,Placement,0,0,0.2543,zaroori pathya pustaken nahi milti. isse meri padhai prabhavit ho rahi hai.
+synthetic_university_grievances.csv:1852,English,academic adviser,Academics,Library,Library,0,0,0.5487,Please look into this urgently. my academic adviser is unavailable.
+synthetic_university_grievances.csv:1856,English,serving utensils,Mess & Food Services,Mess & Food Services,Examination,1,0,0.1815,the serving utensils are dirty. Could someone resolve this?
+synthetic_university_grievances.csv:1868,Hindi,scholarship,Finance,IT Services,IT Services,0,0,0.2555,कृपया जल्दी ध्यान दें। मेरी छात्रवृत्ति नहीं मिली।
+synthetic_university_grievances.csv:1875,Romanized Punjabi,textbooks,Library,Library,Mess & Food Services,1,0,0.2978,kirpa karke cheti dhyaan deo. lorindian kitaban nahi mildian.
+synthetic_university_grievances.csv:188,English,exam schedule,Examination,Academics,Academics,0,0,0.4037,I reported this earlier: two exams clash. No action yet.
+synthetic_university_grievances.csv:1882,Romanized Hindi,exam schedule,Examination,Examination,Academics,1,0,0.4075,kripya jaldi dhyan dein. do parikshaen ek samay par hain.
+synthetic_university_grievances.csv:1894,Hindi,section change,Academics,Examination,Examination,0,0,0.6704,"मुझे सहायता चाहिए, कक्षा बदलने का अनुरोध लंबित है।"
+synthetic_university_grievances.csv:19,Punjabi,serving utensils,Mess & Food Services,Academics,Mess & Food Services,0,1,0.2746,ਪਹਿਲਾਂ ਵੀ ਦੱਸਿਆ ਸੀ ਕਿ ਪਰੋਸਣ ਵਾਲੇ ਭਾਂਡੇ ਗੰਦੇ ਹਨ। ਹਾਲੇ ਹੱਲ ਨਹੀਂ ਹੋਇਆ।
+synthetic_university_grievances.csv:1900,Romanized Hindi,drinking water,Mess & Food Services,Finance,Finance,0,0,0.184,peene ke pani ka swad ajeeb hai. isse meri padhai prabhavit ho rahi hai.
+synthetic_university_grievances.csv:1904,Romanized Hindi,textbooks,Library,Placement,Placement,0,0,0.2138,pehle bhi bataya tha ki zaroori pathya pustaken nahi milti. abhi tak samadhan nahi hua.
+synthetic_university_grievances.csv:1913,Hinglish,scholarship,Finance,Hostel & Maintenance,Hostel & Maintenance,0,0,0.2898,meri chhatravritti nahi mili. Please resolve this issue.
+synthetic_university_grievances.csv:1915,Romanized Hindi,exam schedule,Examination,Academics,Academics,0,0,0.4416,"mujhe sahayata chahiye, do parikshaen ek samay par hain."
+synthetic_university_grievances.csv:198,Punjabi,career counselling,Placement,IT Services,IT Services,0,0,0.1848,ਪਹਿਲਾਂ ਵੀ ਦੱਸਿਆ ਸੀ ਕਿ ਰੁਜ਼ਗਾਰ ਦੀ ਸਲਾਹ ਨਹੀਂ ਮਿਲਦੀ। ਹਾਲੇ ਹੱਲ ਨਹੀਂ ਹੋਇਆ।
+synthetic_university_grievances.csv:1980,Hinglish,textbooks,Library,Placement,Placement,0,0,0.267,"I already reported this, lekin zaroori pathya pustaken nahi milti."
+synthetic_university_grievances.csv:1998,Romanized Punjabi,exam schedule,Examination,Examination,Academics,1,0,0.4868,"mainu madad chahidi aa, do imtihaan ikko vele ne."
+synthetic_university_grievances.csv:2007,Punjabi-English,career counselling,Placement,IT Services,IT Services,0,0,0.2236,ਰੁਜ਼ਗਾਰ ਦੀ ਸਲਾਹ ਨਹੀਂ ਮਿਲਦੀ। Please resolve this issue.
+synthetic_university_grievances.csv:2013,Punjabi,water supply,Hostel & Maintenance,IT Services,IT Services,0,0,0.436,ਪਾਣੀ ਦੀ ਸਪਲਾਈ ਬੰਦ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਹੱਲ ਕਰੋ।
+synthetic_university_grievances.csv:2015,Romanized Punjabi,exam schedule,Examination,Examination,Academics,1,0,0.4481,do imtihaan ikko vele ne. kirpa karke hall karo.
+synthetic_university_grievances.csv:2047,Punjabi-English,scholarship,Finance,Placement,Placement,0,0,0.3378,mera wazifa nahi milya. Please resolve this issue.
+synthetic_university_grievances.csv:2048,Romanized Hindi,section change,Academics,Examination,Examination,0,0,0.715,kripya jaldi dhyan dein. mera kaksha badalne ka anurodh atka hai.
+synthetic_university_grievances.csv:2053,Romanized Punjabi,academic adviser,Academics,Mess & Food Services,Mess & Food Services,0,0,0.2245,pehlan vi dassya si ke mera salahkaar nahi milda. hale hall nahi hoya.
+synthetic_university_grievances.csv:2056,Punjabi,section change,Academics,Examination,Examination,0,0,0.6402,ਕਿਰਪਾ ਕਰਕੇ ਛੇਤੀ ਧਿਆਨ ਦਿਓ। ਜਮਾਤ ਬਦਲਣ ਦੀ ਬੇਨਤੀ ਅਟਕੀ ਹੈ।
+synthetic_university_grievances.csv:2068,Romanized Hindi,scholarship,Finance,Hostel & Maintenance,Hostel & Maintenance,0,0,0.2504,meri chhatravritti nahi mili. isse meri padhai prabhavit ho rahi hai.
+synthetic_university_grievances.csv:207,Romanized Hindi,revaluation,Examination,Finance,Finance,0,0,0.2754,punarmulyankan abhi baki hai. isse meri padhai prabhavit ho rahi hai.
+synthetic_university_grievances.csv:2097,Hinglish,exam schedule,Examination,Academics,Academics,0,0,0.5103,do parikshaen ek samay par hain. Please resolve this issue.
+synthetic_university_grievances.csv:2100,Romanized Hindi,serving utensils,Mess & Food Services,Academics,Academics,0,0,0.259,parosne ke bartan gande hain. isse meri padhai prabhavit ho rahi hai.
+synthetic_university_grievances.csv:2107,Romanized Hindi,section change,Academics,Examination,Examination,0,0,0.6986,mera kaksha badalne ka anurodh atka hai. kripya samadhan karein.
+synthetic_university_grievances.csv:212,Hinglish,career counselling,Placement,Library,Library,0,0,0.2618,rozgar salah nahi mil rahi. Please resolve this issue.
+synthetic_university_grievances.csv:2123,English,career counselling,Placement,Mess & Food Services,Mess & Food Services,0,0,0.3455,I need help: career counselling is unavailable.
+synthetic_university_grievances.csv:2126,Punjabi-English,serving utensils,Mess & Food Services,Academics,Academics,0,0,0.3753,ਪਰੋਸਣ ਵਾਲੇ ਭਾਂਡੇ ਗੰਦੇ ਹਨ। Please resolve this issue.
+synthetic_university_grievances.csv:2128,Hindi,exam schedule,Examination,Academics,Academics,0,0,0.8269,कृपया जल्दी ध्यान दें। दो परीक्षाएं एक समय पर हैं।
+synthetic_university_grievances.csv:2129,Punjabi,drinking water,Mess & Food Services,Mess & Food Services,Library,1,0,0.2899,"ਮੈਨੂੰ ਮਦਦ ਚਾਹੀਦੀ ਹੈ, ਪੀਣ ਵਾਲੇ ਪਾਣੀ ਦਾ ਸੁਆਦ ਅਜੀਬ ਹੈ।"
+synthetic_university_grievances.csv:2139,Punjabi-English,scholarship,Finance,Placement,Finance,0,1,0.338,"mera wazifa nahi milya, this is affecting my studies."
+synthetic_university_grievances.csv:2144,Hinglish,water supply,Hostel & Maintenance,IT Services,IT Services,0,0,0.5285,pani ki aapurti band hai. Please resolve this issue.
+synthetic_university_grievances.csv:215,Punjabi-English,academic adviser,Academics,Mess & Food Services,Mess & Food Services,0,0,0.242,"Please check the academic adviser, ਮੇਰਾ ਅਕਾਦਮਿਕ ਸਲਾਹਕਾਰ ਨਹੀਂ ਮਿਲਦਾ।"
+synthetic_university_grievances.csv:2155,Romanized Hindi,water supply,Hostel & Maintenance,IT Services,IT Services,0,0,0.4871,kripya jaldi dhyan dein. pani ki aapurti band hai.
+synthetic_university_grievances.csv:2156,English,section change,Academics,Finance,Finance,0,0,0.2216,I need help: my section change is pending.
+synthetic_university_grievances.csv:217,English,scholarship,Finance,Library,Library,0,0,0.1926,Please look into this urgently. my scholarship is unpaid.
+synthetic_university_grievances.csv:2177,Romanized Punjabi,section change,Academics,Examination,Examination,0,0,0.5538,pehlan vi dassya si ke meri jamaat badlan di benti atki aa. hale hall nahi hoya.
+synthetic_university_grievances.csv:2178,Punjabi,drinking water,Mess & Food Services,Mess & Food Services,Library,1,0,0.2431,ਪਹਿਲਾਂ ਵੀ ਦੱਸਿਆ ਸੀ ਕਿ ਪੀਣ ਵਾਲੇ ਪਾਣੀ ਦਾ ਸੁਆਦ ਅਜੀਬ ਹੈ। ਹਾਲੇ ਹੱਲ ਨਹੀਂ ਹੋਇਆ।
+synthetic_university_grievances.csv:219,English,drinking water,Mess & Food Services,IT Services,Examination,0,0,0.2354,Please look into this urgently. drinking water tastes strange.
+synthetic_university_grievances.csv:2206,Romanized Punjabi,textbooks,Library,Library,Mess & Food Services,1,0,0.3082,lorindian kitaban nahi mildian. is naal meri parhai te asar pai reha aa.
+synthetic_university_grievances.csv:2209,Hinglish,drinking water,Mess & Food Services,Finance,Library,0,0,0.1488,"I already reported this, lekin peene ke pani ka swad ajeeb hai."
+synthetic_university_grievances.csv:2215,Hinglish,section change,Academics,Examination,Examination,0,0,0.5618,section change ke baare mein help chahiye: mera kaksha badalne ka anurodh atka hai.
+synthetic_university_grievances.csv:2218,Romanized Punjabi,section change,Academics,Examination,Examination,0,0,0.6115,"mainu madad chahidi aa, meri jamaat badlan di benti atki aa."
+synthetic_university_grievances.csv:2224,Punjabi,scholarship,Finance,Placement,Placement,0,0,0.4014,ਕਿਰਪਾ ਕਰਕੇ ਛੇਤੀ ਧਿਆਨ ਦਿਓ। ਮੇਰਾ ਵਜ਼ੀਫ਼ਾ ਨਹੀਂ ਮਿਲਿਆ।
+synthetic_university_grievances.csv:2230,English,water supply,Hostel & Maintenance,Placement,Placement,0,0,0.3616,I reported this earlier: water supply is interrupted. No action yet.
+synthetic_university_grievances.csv:224,Romanized Hindi,textbooks,Library,Placement,Placement,0,0,0.2779,"mujhe sahayata chahiye, zaroori pathya pustaken nahi milti."
+synthetic_university_grievances.csv:2246,Romanized Punjabi,academic adviser,Academics,Mess & Food Services,Finance,0,0,0.2178,"mainu madad chahidi aa, mera salahkaar nahi milda."
+synthetic_university_grievances.csv:2265,Romanized Hindi,academic adviser,Academics,Finance,Finance,0,0,0.1908,pehle bhi bataya tha ki mere salahkar nahi mil rahe. abhi tak samadhan nahi hua.
+synthetic_university_grievances.csv:2272,Punjabi,library catalogue,Library,Academics,Academics,0,0,0.4375,ਪਹਿਲਾਂ ਵੀ ਦੱਸਿਆ ਸੀ ਕਿ ਸੂਚੀ ਵਿੱਚ ਨਾ ਮਿਲਦੀਆਂ ਕਿਤਾਬਾਂ ਮਿਲਦੀਆਂ ਦਿਸਦੀਆਂ ਹਨ। ਹਾਲੇ ਹੱਲ ਨਹੀਂ ਹੋਇਆ।
+synthetic_university_grievances.csv:2275,Romanized Hindi,serving utensils,Mess & Food Services,Academics,Academics,0,0,0.2515,"mujhe sahayata chahiye, parosne ke bartan gande hain."
+synthetic_university_grievances.csv:2294,English,academic adviser,Academics,Library,Library,0,0,0.483,my academic adviser is unavailable; this is affecting my studies.
+synthetic_university_grievances.csv:2299,English,academic adviser,Academics,Library,Library,0,0,0.5525,I need help: my academic adviser is unavailable.
+synthetic_university_grievances.csv:2300,Hindi,section change,Academics,Examination,Examination,0,0,0.6696,कृपया जल्दी ध्यान दें। कक्षा बदलने का अनुरोध लंबित है।
+synthetic_university_grievances.csv:2301,Romanized Punjabi,library catalogue,Library,Mess & Food Services,Mess & Food Services,0,0,0.5377,soochi vich na mildian kitaban mildian disdian ne. is naal meri parhai te asar pai reha aa.
+synthetic_university_grievances.csv:2308,Hindi,drinking water,Mess & Food Services,Hostel & Maintenance,Hostel & Maintenance,0,0,0.263,पीने के पानी का स्वाद अजीब है। कृपया समाधान करें।
+synthetic_university_grievances.csv:2310,Hinglish,water supply,Hostel & Maintenance,IT Services,IT Services,0,0,0.51,"pani ki aapurti band hai, this is affecting my studies."
+synthetic_university_grievances.csv:2320,Hindi,water supply,Hostel & Maintenance,IT Services,IT Services,0,0,0.3184,पहले भी बताया था कि पानी की आपूर्ति बंद है। अभी तक समाधान नहीं हुआ।
+synthetic_university_grievances.csv:2326,Punjabi-English,academic adviser,Academics,Mess & Food Services,Mess & Food Services,0,0,0.2736,ਮੇਰਾ ਅਕਾਦਮਿਕ ਸਲਾਹਕਾਰ ਨਹੀਂ ਮਿਲਦਾ। Please resolve this issue.
+synthetic_university_grievances.csv:2340,English,section change,Academics,Finance,Finance,0,0,0.224,Please look into this urgently. my section change is pending.
+synthetic_university_grievances.csv:2364,English,water supply,Hostel & Maintenance,Placement,Placement,0,0,0.4264,I need help: water supply is interrupted.
+synthetic_university_grievances.csv:2371,Romanized Punjabi,scholarship,Finance,Placement,Placement,0,0,0.2952,mera wazifa nahi milya. kirpa karke hall karo.
+synthetic_university_grievances.csv:2375,Romanized Hindi,exam schedule,Examination,Academics,Academics,0,0,0.453,do parikshaen ek samay par hain. kripya samadhan karein.
+synthetic_university_grievances.csv:2385,Hinglish,section change,Academics,Examination,Examination,0,0,0.7349,mera kaksha badalne ka anurodh atka hai. Please resolve this issue.
+synthetic_university_grievances.csv:2391,Romanized Hindi,textbooks,Library,Placement,Placement,0,0,0.314,zaroori pathya pustaken nahi milti. kripya samadhan karein.
+synthetic_university_grievances.csv:2397,Romanized Hindi,academic adviser,Academics,Hostel & Maintenance,Finance,0,0,0.188,mere salahkar nahi mil rahe. isse meri padhai prabhavit ho rahi hai.
+synthetic_university_grievances.csv:2408,English,recruiter notice,Placement,IT Services,IT Services,0,0,0.2838,I reported this earlier: recruiter notice arrived late. No action yet.
+synthetic_university_grievances.csv:2411,Hindi,career counselling,Placement,Library,Library,0,0,0.2302,पहले भी बताया था कि रोजगार सलाह नहीं मिल रही। अभी तक समाधान नहीं हुआ।
+synthetic_university_grievances.csv:2415,Romanized Punjabi,exam schedule,Examination,Examination,Academics,1,0,0.4441,kirpa karke cheti dhyaan deo. do imtihaan ikko vele ne.
+synthetic_university_grievances.csv:2424,Punjabi-English,water supply,Hostel & Maintenance,IT Services,IT Services,0,0,0.5826,"I already reported this, ਪਰ ਪਾਣੀ ਦੀ ਸਪਲਾਈ ਬੰਦ ਹੈ।"
+synthetic_university_grievances.csv:2439,Punjabi,section change,Academics,Examination,Examination,0,0,0.6788,"ਮੈਨੂੰ ਮਦਦ ਚਾਹੀਦੀ ਹੈ, ਜਮਾਤ ਬਦਲਣ ਦੀ ਬੇਨਤੀ ਅਟਕੀ ਹੈ।"
+synthetic_university_grievances.csv:246,Romanized Hindi,revaluation,Examination,Mess & Food Services,Finance,0,0,0.2126,pehle bhi bataya tha ki punarmulyankan abhi baki hai. abhi tak samadhan nahi hua.
+synthetic_university_grievances.csv:2467,English,exam schedule,Examination,Examination,Academics,1,0,0.3918,two exams clash. Could someone resolve this?
+synthetic_university_grievances.csv:2478,Punjabi,section change,Academics,Examination,Examination,0,0,0.6434,ਜਮਾਤ ਬਦਲਣ ਦੀ ਬੇਨਤੀ ਅਟਕੀ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਹੱਲ ਕਰੋ।
+synthetic_university_grievances.csv:2480,Punjabi-English,textbooks,Library,Library,Mess & Food Services,1,0,0.3144,lorindian kitaban nahi mildian. Please resolve this issue.
+synthetic_university_grievances.csv:2490,Punjabi,water supply,Hostel & Maintenance,IT Services,IT Services,0,0,0.3836,ਪਹਿਲਾਂ ਵੀ ਦੱਸਿਆ ਸੀ ਕਿ ਪਾਣੀ ਦੀ ਸਪਲਾਈ ਬੰਦ ਹੈ। ਹਾਲੇ ਹੱਲ ਨਹੀਂ ਹੋਇਆ।
+synthetic_university_grievances.csv:2493,Punjabi-English,academic adviser,Academics,Mess & Food Services,Finance,0,0,0.2349,"I already reported this, par mera salahkaar nahi milda."
+synthetic_university_grievances.csv:2501,Hinglish,scholarship,Finance,Hostel & Maintenance,Hostel & Maintenance,0,0,0.3641,scholarship ke baare mein help chahiye: meri chhatravritti nahi mili.
+synthetic_university_grievances.csv:2509,Romanized Punjabi,water supply,Hostel & Maintenance,IT Services,IT Services,0,0,0.505,kirpa karke cheti dhyaan deo. paani di supply band aa.
+synthetic_university_grievances.csv:2518,Hindi,water supply,Hostel & Maintenance,IT Services,IT Services,0,0,0.3062,पानी की आपूर्ति बंद है। इससे मेरी पढ़ाई प्रभावित हो रही है।
+synthetic_university_grievances.csv:2521,Romanized Hindi,drinking water,Mess & Food Services,Finance,Finance,0,0,0.1604,pehle bhi bataya tha ki peene ke pani ka swad ajeeb hai. abhi tak samadhan nahi hua.
+synthetic_university_grievances.csv:253,Romanized Hindi,serving utensils,Mess & Food Services,Academics,Academics,0,0,0.3065,parosne ke bartan gande hain. kripya samadhan karein.
+synthetic_university_grievances.csv:254,Hinglish,serving utensils,Mess & Food Services,Academics,Academics,0,0,0.3624,parosne ke bartan gande hain. Please resolve this issue.
+synthetic_university_grievances.csv:2551,Romanized Hindi,exam schedule,Examination,Academics,Academics,0,0,0.3981,pehle bhi bataya tha ki do parikshaen ek samay par hain. abhi tak samadhan nahi hua.
+synthetic_university_grievances.csv:2555,Hinglish,section change,Academics,Examination,Examination,0,0,0.7278,"mera kaksha badalne ka anurodh atka hai, this is affecting my studies."
+synthetic_university_grievances.csv:2558,Punjabi,section change,Academics,Examination,Examination,0,0,0.5179,ਜਮਾਤ ਬਦਲਣ ਦੀ ਬੇਨਤੀ ਅਟਕੀ ਹੈ। ਇਸ ਨਾਲ ਮੇਰੀ ਪੜ੍ਹਾਈ ਪ੍ਰਭਾਵਿਤ ਹੋ ਰਹੀ ਹੈ।
+synthetic_university_grievances.csv:2561,Punjabi,serving utensils,Mess & Food Services,Mess & Food Services,Academics,1,0,0.2776,ਕਿਰਪਾ ਕਰਕੇ ਛੇਤੀ ਧਿਆਨ ਦਿਓ। ਪਰੋਸਣ ਵਾਲੇ ਭਾਂਡੇ ਗੰਦੇ ਹਨ।
+synthetic_university_grievances.csv:2582,Hinglish,serving utensils,Mess & Food Services,Academics,Academics,0,0,0.2328,serving utensils ke baare mein help chahiye: parosne ke bartan gande hain.
+synthetic_university_grievances.csv:2600,Romanized Punjabi,VPN connection,IT Services,Library,Library,0,0,0.2209,kirpa karke cheti dhyaan deo. VPN nahi jurda.
+synthetic_university_grievances.csv:2616,English,scholarship,Finance,Placement,Finance,0,1,0.1718,I need help: my scholarship is unpaid.
+synthetic_university_grievances.csv:262,English,scholarship,Finance,Mess & Food Services,Mess & Food Services,0,0,0.1756,my scholarship is unpaid. Could someone resolve this?
+synthetic_university_grievances.csv:2622,Hindi,textbooks,Library,Academics,Academics,0,0,0.2276,कृपया जल्दी ध्यान दें। जरूरी पाठ्य पुस्तकें नहीं मिलतीं।
+synthetic_university_grievances.csv:2648,Romanized Hindi,scholarship,Finance,Hostel & Maintenance,Hostel & Maintenance,0,0,0.3096,meri chhatravritti nahi mili. kripya samadhan karein.
+synthetic_university_grievances.csv:2666,Punjabi,academic adviser,Academics,Mess & Food Services,Examination,0,0,0.1791,ਕਿਰਪਾ ਕਰਕੇ ਛੇਤੀ ਧਿਆਨ ਦਿਓ। ਮੇਰਾ ਅਕਾਦਮਿਕ ਸਲਾਹਕਾਰ ਨਹੀਂ ਮਿਲਦਾ।
+synthetic_university_grievances.csv:2676,Romanized Hindi,serving utensils,Mess & Food Services,Academics,Academics,0,0,0.2345,pehle bhi bataya tha ki parosne ke bartan gande hain. abhi tak samadhan nahi hua.
+synthetic_university_grievances.csv:2692,Punjabi-English,textbooks,Library,Mess & Food Services,Mess & Food Services,0,0,0.2997,"Please check the textbooks, lorindian kitaban nahi mildian."
+synthetic_university_grievances.csv:2695,Punjabi-English,section change,Academics,Examination,Examination,0,0,0.7064,ਜਮਾਤ ਬਦਲਣ ਦੀ ਬੇਨਤੀ ਅਟਕੀ ਹੈ। Please resolve this issue.
+synthetic_university_grievances.csv:270,Romanized Hindi,revaluation,Examination,Finance,Finance,0,0,0.2343,"mujhe sahayata chahiye, punarmulyankan abhi baki hai."
+synthetic_university_grievances.csv:2706,Romanized Punjabi,career counselling,Placement,Placement,Mess & Food Services,1,0,0.164,pehlan vi dassya si ke rozgar di salah nahi mildi. hale hall nahi hoya.
+synthetic_university_grievances.csv:2742,English,academic adviser,Academics,Library,Library,0,0,0.4784,my academic adviser is unavailable. Could someone resolve this?
+synthetic_university_grievances.csv:2751,Punjabi,career counselling,Placement,IT Services,IT Services,0,0,0.1925,"ਮੈਨੂੰ ਮਦਦ ਚਾਹੀਦੀ ਹੈ, ਰੁਜ਼ਗਾਰ ਦੀ ਸਲਾਹ ਨਹੀਂ ਮਿਲਦੀ।"
+synthetic_university_grievances.csv:2771,Hinglish,serving utensils,Mess & Food Services,Academics,Academics,0,0,0.2777,"I already reported this, lekin parosne ke bartan gande hain."
+synthetic_university_grievances.csv:2775,Hinglish,academic adviser,Academics,Hostel & Maintenance,Finance,0,0,0.1797,"mere salahkar nahi mil rahe, this is affecting my studies."
+synthetic_university_grievances.csv:278,Romanized Hindi,section change,Academics,Examination,Examination,0,0,0.5607,pehle bhi bataya tha ki mera kaksha badalne ka anurodh atka hai. abhi tak samadhan nahi hua.
+synthetic_university_grievances.csv:2781,Hinglish,section change,Academics,Examination,Examination,0,0,0.6668,"I already reported this, lekin mera kaksha badalne ka anurodh atka hai."
+synthetic_university_grievances.csv:2786,Romanized Punjabi,VPN connection,IT Services,Library,Library,0,0,0.1832,pehlan vi dassya si ke VPN nahi jurda. hale hall nahi hoya.
+synthetic_university_grievances.csv:2790,Punjabi,water supply,Hostel & Maintenance,IT Services,IT Services,0,0,0.4011,ਪਾਣੀ ਦੀ ਸਪਲਾਈ ਬੰਦ ਹੈ। ਇਸ ਨਾਲ ਮੇਰੀ ਪੜ੍ਹਾਈ ਪ੍ਰਭਾਵਿਤ ਹੋ ਰਹੀ ਹੈ।
+synthetic_university_grievances.csv:2797,Hinglish,textbooks,Library,Examination,Examination,0,0,0.3033,"Please check the textbooks, zaroori pathya pustaken nahi milti."
+synthetic_university_grievances.csv:280,Hindi,revaluation,Examination,Finance,Finance,0,0,0.2708,पहले भी बताया था कि पुनर्मूल्यांकन अभी बाकी है। अभी तक समाधान नहीं हुआ।
+synthetic_university_grievances.csv:281,Punjabi,scholarship,Finance,Placement,Placement,0,0,0.3885,"ਮੈਨੂੰ ਮਦਦ ਚਾਹੀਦੀ ਹੈ, ਮੇਰਾ ਵਜ਼ੀਫ਼ਾ ਨਹੀਂ ਮਿਲਿਆ।"
+synthetic_university_grievances.csv:283,Romanized Punjabi,drinking water,Mess & Food Services,Finance,Finance,0,0,0.2877,peen wale paani da swaad ajeeb aa. is naal meri parhai te asar pai reha aa.
+synthetic_university_grievances.csv:284,Romanized Hindi,water supply,Hostel & Maintenance,IT Services,IT Services,0,0,0.5038,pani ki aapurti band hai. kripya samadhan karein.
+synthetic_university_grievances.csv:296,Hindi,section change,Academics,Examination,Examination,0,0,0.644,कक्षा बदलने का अनुरोध लंबित है। इससे मेरी पढ़ाई प्रभावित हो रही है।
+synthetic_university_grievances.csv:298,Romanized Punjabi,water supply,Hostel & Maintenance,IT Services,IT Services,0,0,0.4505,pehlan vi dassya si ke paani di supply band aa. hale hall nahi hoya.
+synthetic_university_grievances.csv:303,English,textbooks,Library,Examination,Examination,0,0,0.3295,Please look into this urgently. required textbooks are missing.
+synthetic_university_grievances.csv:304,Punjabi,academic adviser,Academics,Mess & Food Services,Mess & Food Services,0,0,0.2351,ਮੇਰਾ ਅਕਾਦਮਿਕ ਸਲਾਹਕਾਰ ਨਹੀਂ ਮਿਲਦਾ। ਇਸ ਨਾਲ ਮੇਰੀ ਪੜ੍ਹਾਈ ਪ੍ਰਭਾਵਿਤ ਹੋ ਰਹੀ ਹੈ।
+synthetic_university_grievances.csv:306,Romanized Hindi,revaluation,Examination,Mess & Food Services,Finance,0,0,0.238,punarmulyankan abhi baki hai. kripya samadhan karein.
+synthetic_university_grievances.csv:308,Hinglish,textbooks,Library,Placement,Placement,0,0,0.2352,"zaroori pathya pustaken nahi milti, this is affecting my studies."
+synthetic_university_grievances.csv:323,English,water supply,Hostel & Maintenance,Placement,Placement,0,0,0.3444,Please look into this urgently. water supply is interrupted.
+synthetic_university_grievances.csv:333,Hinglish,scholarship,Finance,Hostel & Maintenance,Hostel & Maintenance,0,0,0.3226,"I already reported this, lekin meri chhatravritti nahi mili."
+synthetic_university_grievances.csv:340,Hindi,serving utensils,Mess & Food Services,Academics,Academics,0,0,0.325,कृपया जल्दी ध्यान दें। परोसने के बर्तन गंदे हैं।
+synthetic_university_grievances.csv:368,English,scholarship,Finance,Mess & Food Services,Finance,0,1,0.1972,I reported this earlier: my scholarship is unpaid. No action yet.
+synthetic_university_grievances.csv:384,English,textbooks,Library,Examination,Examination,0,0,0.294,I reported this earlier: required textbooks are missing. No action yet.
+synthetic_university_grievances.csv:392,Punjabi-English,drinking water,Mess & Food Services,Mess & Food Services,Library,1,0,0.2885,"ਪੀਣ ਵਾਲੇ ਪਾਣੀ ਦਾ ਸੁਆਦ ਅਜੀਬ ਹੈ, this is affecting my studies."
+synthetic_university_grievances.csv:40,Romanized Hindi,drinking water,Mess & Food Services,Finance,Examination,0,0,0.1724,kripya jaldi dhyan dein. peene ke pani ka swad ajeeb hai.
+synthetic_university_grievances.csv:419,Romanized Punjabi,VPN connection,IT Services,Library,Library,0,0,0.1937,VPN nahi jurda. is naal meri parhai te asar pai reha aa.
+synthetic_university_grievances.csv:422,Romanized Punjabi,career counselling,Placement,Placement,Mess & Food Services,1,0,0.1961,"mainu madad chahidi aa, rozgar di salah nahi mildi."
+synthetic_university_grievances.csv:436,Punjabi-English,textbooks,Library,Library,Mess & Food Services,1,0,0.2887,"lorindian kitaban nahi mildian, this is affecting my studies."
+synthetic_university_grievances.csv:44,Hinglish,drinking water,Mess & Food Services,Finance,IT Services,0,0,0.1918,drinking water ke baare mein help chahiye: peene ke pani ka swad ajeeb hai.
+synthetic_university_grievances.csv:45,English,textbooks,Library,Examination,Examination,0,0,0.3358,required textbooks are missing; this is affecting my studies.
+synthetic_university_grievances.csv:451,Hinglish,career counselling,Placement,Placement,IT Services,1,0,0.2324,career counselling ke baare mein help chahiye: rozgar salah nahi mil rahi.
+synthetic_university_grievances.csv:460,Hindi,textbooks,Library,Academics,Academics,0,0,0.1821,पहले भी बताया था कि जरूरी पाठ्य पुस्तकें नहीं मिलतीं। अभी तक समाधान नहीं हुआ।
+synthetic_university_grievances.csv:468,Romanized Punjabi,textbooks,Library,Library,Mess & Food Services,1,0,0.3873,lorindian kitaban nahi mildian. kirpa karke hall karo.
+synthetic_university_grievances.csv:469,Romanized Punjabi,scholarship,Finance,Placement,Finance,0,1,0.3095,kirpa karke cheti dhyaan deo. mera wazifa nahi milya.
+synthetic_university_grievances.csv:493,Punjabi,scholarship,Finance,Placement,Placement,0,0,0.3345,ਪਹਿਲਾਂ ਵੀ ਦੱਸਿਆ ਸੀ ਕਿ ਮੇਰਾ ਵਜ਼ੀਫ਼ਾ ਨਹੀਂ ਮਿਲਿਆ। ਹਾਲੇ ਹੱਲ ਨਹੀਂ ਹੋਇਆ।
+synthetic_university_grievances.csv:51,English,academic adviser,Academics,Library,Library,0,0,0.4214,I reported this earlier: my academic adviser is unavailable. No action yet.
+synthetic_university_grievances.csv:525,English,drinking water,Mess & Food Services,IT Services,IT Services,0,0,0.2503,drinking water tastes strange; this is affecting my studies.
+synthetic_university_grievances.csv:527,English,ceiling leak,Hostel & Maintenance,Finance,Finance,0,0,0.2543,my ceiling is leaking; this is affecting my studies.
+synthetic_university_grievances.csv:528,Romanized Punjabi,drinking water,Mess & Food Services,Finance,Library,0,0,0.2505,"mainu madad chahidi aa, peen wale paani da swaad ajeeb aa."
+synthetic_university_grievances.csv:534,Hindi,exam schedule,Examination,Academics,Academics,0,0,0.7451,दो परीक्षाएं एक समय पर हैं। इससे मेरी पढ़ाई प्रभावित हो रही है।
+synthetic_university_grievances.csv:535,Hinglish,water supply,Hostel & Maintenance,IT Services,IT Services,0,0,0.5563,"Please check the water supply, pani ki aapurti band hai."
+synthetic_university_grievances.csv:537,English,ceiling leak,Hostel & Maintenance,Finance,Finance,0,0,0.2729,my ceiling is leaking. Could someone resolve this?
+synthetic_university_grievances.csv:548,Hindi,career counselling,Placement,Library,Finance,0,0,0.2179,रोजगार सलाह नहीं मिल रही। इससे मेरी पढ़ाई प्रभावित हो रही है।
+synthetic_university_grievances.csv:555,Punjabi-English,drinking water,Mess & Food Services,Finance,Finance,0,0,0.2837,"I already reported this, par peen wale paani da swaad ajeeb aa."
+synthetic_university_grievances.csv:564,Romanized Hindi,academic adviser,Academics,Hostel & Maintenance,Placement,0,0,0.2129,mere salahkar nahi mil rahe. kripya samadhan karein.
+synthetic_university_grievances.csv:565,Romanized Punjabi,academic adviser,Academics,Mess & Food Services,Finance,0,0,0.2258,mera salahkaar nahi milda. is naal meri parhai te asar pai reha aa.
+synthetic_university_grievances.csv:570,Punjabi,career counselling,Placement,IT Services,IT Services,0,0,0.1824,ਕਿਰਪਾ ਕਰਕੇ ਛੇਤੀ ਧਿਆਨ ਦਿਓ। ਰੁਜ਼ਗਾਰ ਦੀ ਸਲਾਹ ਨਹੀਂ ਮਿਲਦੀ।
+synthetic_university_grievances.csv:571,Hinglish,drinking water,Mess & Food Services,Finance,Finance,0,0,0.177,"peene ke pani ka swad ajeeb hai, this is affecting my studies."
+synthetic_university_grievances.csv:578,Hindi,section change,Academics,Examination,Examination,0,0,0.7108,कक्षा बदलने का अनुरोध लंबित है। कृपया समाधान करें।
+synthetic_university_grievances.csv:58,Romanized Punjabi,exam schedule,Examination,Examination,Academics,1,0,0.4673,pehlan vi dassya si ke do imtihaan ikko vele ne. hale hall nahi hoya.
+synthetic_university_grievances.csv:583,Punjabi,scholarship,Finance,Placement,Placement,0,0,0.4594,ਮੇਰਾ ਵਜ਼ੀਫ਼ਾ ਨਹੀਂ ਮਿਲਿਆ। ਕਿਰਪਾ ਕਰਕੇ ਹੱਲ ਕਰੋ।
+synthetic_university_grievances.csv:591,Romanized Punjabi,section change,Academics,Examination,Examination,0,0,0.6786,meri jamaat badlan di benti atki aa. kirpa karke hall karo.
+synthetic_university_grievances.csv:595,Hindi,serving utensils,Mess & Food Services,Academics,Academics,0,0,0.2847,परोसने के बर्तन गंदे हैं। इससे मेरी पढ़ाई प्रभावित हो रही है।
+synthetic_university_grievances.csv:606,Romanized Punjabi,VPN connection,IT Services,Library,Library,0,0,0.2509,"mainu madad chahidi aa, VPN nahi jurda."
+synthetic_university_grievances.csv:608,Romanized Punjabi,scholarship,Finance,Placement,Finance,0,1,0.2827,pehlan vi dassya si ke mera wazifa nahi milya. hale hall nahi hoya.
+synthetic_university_grievances.csv:61,Punjabi,career counselling,Placement,IT Services,IT Services,0,0,0.198,ਰੁਜ਼ਗਾਰ ਦੀ ਸਲਾਹ ਨਹੀਂ ਮਿਲਦੀ। ਕਿਰਪਾ ਕਰਕੇ ਹੱਲ ਕਰੋ।
+synthetic_university_grievances.csv:613,Romanized Punjabi,library catalogue,Library,Mess & Food Services,Mess & Food Services,0,0,0.5853,"mainu madad chahidi aa, soochi vich na mildian kitaban mildian disdian ne."
+synthetic_university_grievances.csv:617,Romanized Punjabi,section change,Academics,Examination,Examination,0,0,0.575,meri jamaat badlan di benti atki aa. is naal meri parhai te asar pai reha aa.
+synthetic_university_grievances.csv:623,Romanized Hindi,drinking water,Mess & Food Services,Finance,Finance,0,0,0.1533,"mujhe sahayata chahiye, peene ke pani ka swad ajeeb hai."
+synthetic_university_grievances.csv:642,Hindi,revaluation,Examination,Finance,Finance,0,0,0.3124,"मुझे सहायता चाहिए, पुनर्मूल्यांकन अभी बाकी है।"
+synthetic_university_grievances.csv:653,Romanized Hindi,section change,Academics,Examination,Examination,0,0,0.6705,"mujhe sahayata chahiye, mera kaksha badalne ka anurodh atka hai."
+synthetic_university_grievances.csv:655,Romanized Punjabi,career counselling,Placement,Library,Mess & Food Services,0,0,0.1934,rozgar di salah nahi mildi. kirpa karke hall karo.
+synthetic_university_grievances.csv:682,Hindi,revaluation,Examination,Finance,Finance,0,0,0.2687,कृपया जल्दी ध्यान दें। पुनर्मूल्यांकन अभी बाकी है।
+synthetic_university_grievances.csv:694,Punjabi,drinking water,Mess & Food Services,Mess & Food Services,Library,1,0,0.2995,ਪੀਣ ਵਾਲੇ ਪਾਣੀ ਦਾ ਸੁਆਦ ਅਜੀਬ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਹੱਲ ਕਰੋ।
+synthetic_university_grievances.csv:695,Romanized Punjabi,library catalogue,Library,Mess & Food Services,Mess & Food Services,0,0,0.55,kirpa karke cheti dhyaan deo. soochi vich na mildian kitaban mildian disdian ne.
+synthetic_university_grievances.csv:70,Hindi,revaluation,Examination,Finance,Finance,0,0,0.306,पुनर्मूल्यांकन अभी बाकी है। कृपया समाधान करें।
+synthetic_university_grievances.csv:701,Hinglish,academic adviser,Academics,IT Services,IT Services,0,0,0.2363,academic adviser ke baare mein help chahiye: mere salahkar nahi mil rahe.
+synthetic_university_grievances.csv:703,Punjabi-English,library catalogue,Library,Mess & Food Services,Mess & Food Services,0,0,0.5409,soochi vich na mildian kitaban mildian disdian ne. Please resolve this issue.
+synthetic_university_grievances.csv:721,Hindi,section change,Academics,Examination,Examination,0,0,0.5147,पहले भी बताया था कि कक्षा बदलने का अनुरोध लंबित है। अभी तक समाधान नहीं हुआ।
+synthetic_university_grievances.csv:730,Romanized Punjabi,drinking water,Mess & Food Services,Finance,Finance,0,0,0.2478,pehlan vi dassya si ke peen wale paani da swaad ajeeb aa. hale hall nahi hoya.
+synthetic_university_grievances.csv:732,Romanized Punjabi,library catalogue,Library,Mess & Food Services,Mess & Food Services,0,0,0.5532,pehlan vi dassya si ke soochi vich na mildian kitaban mildian disdian ne. hale hall nahi hoya.
+synthetic_university_grievances.csv:734,Hindi,textbooks,Library,Academics,Academics,0,0,0.2264,"मुझे सहायता चाहिए, जरूरी पाठ्य पुस्तकें नहीं मिलतीं।"
+synthetic_university_grievances.csv:735,Punjabi,drinking water,Mess & Food Services,Mess & Food Services,Library,1,0,0.2376,ਪੀਣ ਵਾਲੇ ਪਾਣੀ ਦਾ ਸੁਆਦ ਅਜੀਬ ਹੈ। ਇਸ ਨਾਲ ਮੇਰੀ ਪੜ੍ਹਾਈ ਪ੍ਰਭਾਵਿਤ ਹੋ ਰਹੀ ਹੈ।
+synthetic_university_grievances.csv:737,Punjabi,library catalogue,Library,Academics,Academics,0,0,0.46,ਸੂਚੀ ਵਿੱਚ ਨਾ ਮਿਲਦੀਆਂ ਕਿਤਾਬਾਂ ਮਿਲਦੀਆਂ ਦਿਸਦੀਆਂ ਹਨ। ਇਸ ਨਾਲ ਮੇਰੀ ਪੜ੍ਹਾਈ ਪ੍ਰਭਾਵਿਤ ਹੋ ਰਹੀ ਹੈ।
+synthetic_university_grievances.csv:740,Romanized Hindi,scholarship,Finance,Hostel & Maintenance,Hostel & Maintenance,0,0,0.3188,kripya jaldi dhyan dein. meri chhatravritti nahi mili.
+synthetic_university_grievances.csv:750,Punjabi-English,exam schedule,Examination,Academics,Academics,0,0,0.5788,do imtihaan ikko vele ne. Please resolve this issue.
+synthetic_university_grievances.csv:751,Hindi,exam schedule,Examination,Academics,Academics,0,0,0.7489,पहले भी बताया था कि दो परीक्षाएं एक समय पर हैं। अभी तक समाधान नहीं हुआ।
+synthetic_university_grievances.csv:762,Romanized Hindi,academic adviser,Academics,Hostel & Maintenance,Finance,0,0,0.182,"mujhe sahayata chahiye, mere salahkar nahi mil rahe."
+synthetic_university_grievances.csv:774,Romanized Punjabi,water supply,Hostel & Maintenance,IT Services,IT Services,0,0,0.4741,paani di supply band aa. kirpa karke hall karo.
+synthetic_university_grievances.csv:79,Hinglish,revaluation,Examination,Finance,Finance,0,0,0.2252,"I already reported this, lekin punarmulyankan abhi baki hai."
+synthetic_university_grievances.csv:804,Hinglish,section change,Academics,Examination,Examination,0,0,0.6709,"Please check the section change, mera kaksha badalne ka anurodh atka hai."
+synthetic_university_grievances.csv:805,Punjabi,library catalogue,Library,Academics,Academics,0,0,0.4525,ਕਿਰਪਾ ਕਰਕੇ ਛੇਤੀ ਧਿਆਨ ਦਿਓ। ਸੂਚੀ ਵਿੱਚ ਨਾ ਮਿਲਦੀਆਂ ਕਿਤਾਬਾਂ ਮਿਲਦੀਆਂ ਦਿਸਦੀਆਂ ਹਨ।
+synthetic_university_grievances.csv:825,Romanized Punjabi,academic adviser,Academics,Mess & Food Services,Finance,0,0,0.227,kirpa karke cheti dhyaan deo. mera salahkaar nahi milda.
+synthetic_university_grievances.csv:828,Romanized Hindi,career counselling,Placement,Library,Library,0,0,0.2184,pehle bhi bataya tha ki rozgar salah nahi mil rahi. abhi tak samadhan nahi hua.
+synthetic_university_grievances.csv:831,Hinglish,drinking water,Mess & Food Services,Finance,Examination,0,0,0.2368,"Please check the drinking water, peene ke pani ka swad ajeeb hai."
+synthetic_university_grievances.csv:833,English,ceiling leak,Hostel & Maintenance,Finance,Finance,0,0,0.2498,Please look into this urgently. my ceiling is leaking.
+synthetic_university_grievances.csv:846,Romanized Hindi,textbooks,Library,Placement,Placement,0,0,0.28,kripya jaldi dhyan dein. zaroori pathya pustaken nahi milti.
+synthetic_university_grievances.csv:864,Hindi,scholarship,Finance,IT Services,Finance,0,1,0.2507,मेरी छात्रवृत्ति नहीं मिली। इससे मेरी पढ़ाई प्रभावित हो रही है।
+synthetic_university_grievances.csv:870,English,career counselling,Placement,Mess & Food Services,Mess & Food Services,0,0,0.2972,career counselling is unavailable; this is affecting my studies.
+synthetic_university_grievances.csv:871,Punjabi,scholarship,Finance,Placement,Placement,0,0,0.3765,ਮੇਰਾ ਵਜ਼ੀਫ਼ਾ ਨਹੀਂ ਮਿਲਿਆ। ਇਸ ਨਾਲ ਮੇਰੀ ਪੜ੍ਹਾਈ ਪ੍ਰਭਾਵਿਤ ਹੋ ਰਹੀ ਹੈ।
+synthetic_university_grievances.csv:886,Hinglish,drinking water,Mess & Food Services,Finance,Finance,0,0,0.1656,peene ke pani ka swad ajeeb hai. Please resolve this issue.
+synthetic_university_grievances.csv:890,Punjabi-English,water supply,Hostel & Maintenance,IT Services,IT Services,0,0,0.5819,"Please check the water supply, paani di supply band aa."
+synthetic_university_grievances.csv:903,Punjabi,serving utensils,Mess & Food Services,Mess & Food Services,Academics,1,0,0.2717,ਪਰੋਸਣ ਵਾਲੇ ਭਾਂਡੇ ਗੰਦੇ ਹਨ। ਇਸ ਨਾਲ ਮੇਰੀ ਪੜ੍ਹਾਈ ਪ੍ਰਭਾਵਿਤ ਹੋ ਰਹੀ ਹੈ।
+synthetic_university_grievances.csv:922,Romanized Hindi,revaluation,Examination,Mess & Food Services,Finance,0,0,0.2174,kripya jaldi dhyan dein. punarmulyankan abhi baki hai.
+synthetic_university_grievances.csv:928,Hinglish,exam schedule,Examination,Academics,Academics,0,0,0.4547,"I already reported this, lekin do parikshaen ek samay par hain."
+synthetic_university_grievances.csv:929,Romanized Punjabi,section change,Academics,Examination,Examination,0,0,0.6358,kirpa karke cheti dhyaan deo. meri jamaat badlan di benti atki aa.
+synthetic_university_grievances.csv:931,Hinglish,academic adviser,Academics,Hostel & Maintenance,Finance,0,0,0.1704,mere salahkar nahi mil rahe. Please resolve this issue.
+synthetic_university_grievances.csv:939,Hindi,serving utensils,Mess & Food Services,Academics,Academics,0,0,0.3501,परोसने के बर्तन गंदे हैं। कृपया समाधान करें।
+synthetic_university_grievances.csv:945,Punjabi-English,VPN connection,IT Services,Library,Library,0,0,0.2723,"I already reported this, par VPN nahi jurda."
+synthetic_university_grievances.csv:951,Punjabi,water supply,Hostel & Maintenance,IT Services,IT Services,0,0,0.5001,"ਮੈਨੂੰ ਮਦਦ ਚਾਹੀਦੀ ਹੈ, ਪਾਣੀ ਦੀ ਸਪਲਾਈ ਬੰਦ ਹੈ।"
+synthetic_university_grievances.csv:958,Hindi,serving utensils,Mess & Food Services,Academics,Academics,0,0,0.253,पहले भी बताया था कि परोसने के बर्तन गंदे हैं। अभी तक समाधान नहीं हुआ।
+synthetic_university_grievances.csv:971,Romanized Hindi,scholarship,Finance,Hostel & Maintenance,Hostel & Maintenance,0,0,0.3089,"mujhe sahayata chahiye, meri chhatravritti nahi mili."
+synthetic_university_grievances.csv:974,Hindi,drinking water,Mess & Food Services,Hostel & Maintenance,Hostel & Maintenance,0,0,0.2101,पहले भी बताया था कि पीने के पानी का स्वाद अजीब है। अभी तक समाधान नहीं हुआ।
+synthetic_university_grievances.csv:983,Punjabi,academic adviser,Academics,Mess & Food Services,Examination,0,0,0.1976,"ਮੈਨੂੰ ਮਦਦ ਚਾਹੀਦੀ ਹੈ, ਮੇਰਾ ਅਕਾਦਮਿਕ ਸਲਾਹਕਾਰ ਨਹੀਂ ਮਿਲਦਾ।"
+synthetic_university_grievances.csv:99,Hinglish,water supply,Hostel & Maintenance,IT Services,IT Services,0,0,0.5692,water supply ke baare mein help chahiye: pani ki aapurti band hai.
+synthetic_university_grievances.csv:991,English,textbooks,Library,Examination,Examination,0,0,0.3794,I need help: required textbooks are missing.
+synthetic_university_grievances.csv:993,Punjabi-English,scholarship,Finance,Placement,Placement,0,0,0.4568,"I already reported this, ਪਰ ਮੇਰਾ ਵਜ਼ੀਫ਼ਾ ਨਹੀਂ ਮਿਲਿਆ।"

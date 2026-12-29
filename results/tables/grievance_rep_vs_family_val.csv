@@ -1,0 +1,6 @@
+model,macro_f1,accuracy
+NumPy DNN (hybrid_svd 128d),0.3315,0.4048
+LinearSVC (hybrid_svd 128d),0.3439,0.3783
+MultinomialNB (char_tfidf 9685d),0.4033,0.4482
+LinearSVC (char_tfidf 9685d),0.4406,0.4554
+"NumPy DNN (char_tfidf, best)",0.4523,0.4651

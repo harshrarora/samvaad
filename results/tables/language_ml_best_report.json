@@ -1,0 +1,64 @@
+{
+  "best_label": "hybrid | LinearSVC_C1",
+  "val_accuracy": 0.9753190591709735,
+  "val_macro_f1": 0.9739689896228553,
+  "val_weighted_f1": 0.9753332589017223,
+  "val_roc_auc_ovr_macro": 0.9991986039043222,
+  "classification_report": {
+    "English": {
+      "precision": 1.0,
+      "recall": 0.926829268292683,
+      "f1-score": 0.9620253164556962,
+      "support": 123.0
+    },
+    "Hindi": {
+      "precision": 0.9972413793103448,
+      "recall": 1.0,
+      "f1-score": 0.9986187845303868,
+      "support": 1446.0
+    },
+    "Romanized Hindi": {
+      "precision": 0.9356376638855781,
+      "recall": 0.9440769693325316,
+      "f1-score": 0.9398383717449865,
+      "support": 1663.0
+    },
+    "Hinglish": {
+      "precision": 0.9772484891574831,
+      "recall": 0.9793373708585679,
+      "f1-score": 0.9782918149466192,
+      "support": 2807.0
+    },
+    "Punjabi": {
+      "precision": 0.9986422267481331,
+      "recall": 1.0,
+      "f1-score": 0.9993206521739131,
+      "support": 1471.0
+    },
+    "Romanized Punjabi": {
+      "precision": 0.9638069705093834,
+      "recall": 0.9644533869885983,
+      "f1-score": 0.9641300703989273,
+      "support": 1491.0
+    },
+    "Punjabi-English": {
+      "precision": 0.9956616052060737,
+      "recall": 0.95625,
+      "f1-score": 0.975557917109458,
+      "support": 480.0
+    },
+    "accuracy": 0.9753190591709735,
+    "macro avg": {
+      "precision": 0.9811769049738566,
+      "recall": 0.96727814221034,
+      "f1-score": 0.9739689896228553,
+      "support": 9481.0
+    },
+    "weighted avg": {
+      "precision": 0.9754318592621496,
+      "recall": 0.9753190591709735,
+      "f1-score": 0.9753332589017223,
+      "support": 9481.0
+    }
+  }
+}

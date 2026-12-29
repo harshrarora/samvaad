@@ -1,0 +1,39 @@
+{
+  "layer_dims": [
+    9685,
+    64,
+    8
+  ],
+  "activations": [
+    "relu",
+    "softmax"
+  ],
+  "initialization": "he",
+  "loss_name": "cce",
+  "l1_lambda": 0.0,
+  "l2_lambda": 0.01,
+  "dropout_rate": 0.0,
+  "seed": 42,
+  "dtype": "float32",
+  "class_names": [
+    "Academics",
+    "Examination",
+    "Placement",
+    "Finance",
+    "Hostel & Maintenance",
+    "Mess & Food Services",
+    "IT Services",
+    "Library"
+  ],
+  "optimizer": {
+    "name": "adam",
+    "learning_rate": 0.003,
+    "beta": 0.9,
+    "beta1": 0.9,
+    "beta2": 0.999,
+    "eps": 1e-08
+  },
+  "total_updates": 435,
+  "best_epoch": 7,
+  "best_val_loss": 1.5501759052276611
+}

@@ -1,0 +1,5 @@
+activation,init,val_acc,val_macro_f1,val_eng_f1,val_loss,elapsed_sec
+sigmoid,xavier,0.9691,0.9665,0.9544,0.0806,13.212
+tanh,xavier,0.9736,0.9715,0.9544,0.0658,7.08
+relu,he,0.9723,0.968,0.9362,0.0815,9.334
+leaky_relu,he,0.973,0.9662,0.9185,0.0803,8.574

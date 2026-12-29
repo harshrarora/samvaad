@@ -1,0 +1,25 @@
+{
+  "ece_dnn": 0.12012669508715709,
+  "ece_linearsvc": 0.1473882879863441,
+  "paired_ml_vs_dnn": {
+    "both_correct": 177,
+    "both_wrong": 210,
+    "fixed": 16,
+    "introduced": 12,
+    "total": 415
+  },
+  "selected_target_0.65": {
+    "min_prob": 0.3,
+    "min_margin": 0.1,
+    "max_entropy": 3.0,
+    "coverage": 0.5253012048192771,
+    "accepted_accuracy": 0.6513761467889908
+  },
+  "selected_target_0.75": {
+    "min_prob": 0.5,
+    "min_margin": 0.05,
+    "max_entropy": 2.5,
+    "coverage": 0.2987951807228916,
+    "accepted_accuracy": 0.7580645161290323
+  }
+}

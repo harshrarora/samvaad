@@ -286,3 +286,90 @@ def make_synthetic_bundle(
         is_fixture=True,
         metadata={"warning": "Synthetic dry-run fixture only. Do NOT report as project results."},
     )
+
+
+def load_handover_bundle(
+    root_dir: str | Path,
+    task: str = "grievance",
+    representation: str = "hybrid",
+    reduction: str | None = None,
+) -> DatasetBundle:
+    """Load Tanmay's finalized Tasks 1-3 matrices directly with leakage checks.
+
+    Args:
+        root_dir: Path containing data/processed/ (e.g. repo_root / "handover").
+        task: "language" (7 classes) or "grievance" (8 classes).
+        representation: "bow", "word_tfidf", "char_tfidf", "statistical", or "hybrid".
+        reduction: None for full matrix, or "chi2", "mi_presence", "svd", "pca", "lda".
+    """
+    if task not in ("language", "grievance"):
+        raise ValueError("task must be 'language' or 'grievance'.")
+
+    import pandas as pd
+
+    root = Path(root_dir) / "data" / "processed"
+    feat_root = root / "features"
+    task_root = feat_root / task
+    mat_dir = feat_root / "reduced" / task / representation / reduction if reduction else task_root / representation
+
+    label_map = json.loads((root / "label_map.json").read_text(encoding="utf-8"))
+    class_key = "language_order" if task == "language" else "department_order"
+    class_names = [str(c) for c in label_map[class_key]]
+
+    X_tr = _load_matrix(mat_dir, "train")
+    X_va = _load_matrix(mat_dir, "val")
+    X_te = _load_matrix(mat_dir, "test")
+
+    y_tr = np.load(task_root / "y_train.npy", allow_pickle=False)
+    y_va = np.load(task_root / "y_val.npy", allow_pickle=False)
+    y_te = np.load(task_root / "y_test.npy", allow_pickle=False)
+
+    rows_tr = pd.read_csv(task_root / "rows_train.csv", low_memory=False)
+    rows_va = pd.read_csv(task_root / "rows_val.csv", low_memory=False)
+    rows_te = pd.read_csv(task_root / "rows_test.csv", low_memory=False)
+
+    if X_tr.shape[0] != len(y_tr) or len(y_tr) != len(rows_tr):
+        raise ValueError("Train row count mismatch between matrix, labels, and rows_train.csv.")
+    if X_va.shape[0] != len(y_va) or len(y_va) != len(rows_va):
+        raise ValueError("Val row count mismatch between matrix, labels, and rows_val.csv.")
+    if X_te.shape[0] != len(y_te) or len(y_te) != len(rows_te):
+        raise ValueError("Test row count mismatch between matrix, labels, and rows_test.csv.")
+
+    sid_tr = rows_tr["sample_id"].to_numpy()
+    sid_va = rows_va["sample_id"].to_numpy()
+    sid_te = rows_te["sample_id"].to_numpy()
+    gid_col = "paraphrase_group" if "paraphrase_group" in rows_tr.columns else "group_id"
+    gid_tr = rows_tr[gid_col].to_numpy()
+    gid_va = rows_va[gid_col].to_numpy()
+    gid_te = rows_te[gid_col].to_numpy()
+
+    check_split_leakage(sid_tr, sid_va, sid_te, label="sample_id")
+    check_split_leakage(gid_tr, gid_va, gid_te, label=gid_col)
+
+    cv_folds = rows_tr["cv_fold"].to_numpy() if "cv_fold" in rows_tr.columns else None
+
+    return DatasetBundle(
+        task="lang" if task == "language" else "dept",
+        X_train=X_tr,
+        y_train=y_tr,
+        X_val=X_va,
+        y_val=y_va,
+        X_test=X_te,
+        y_test=y_te,
+        class_names=class_names,
+        groups_train=gid_tr,
+        groups_val=gid_va,
+        groups_test=gid_te,
+        sample_ids_train=sid_tr,
+        sample_ids_val=sid_va,
+        sample_ids_test=sid_te,
+        feature_mode=_detect_feature_mode(X_tr),
+        is_fixture=False,
+        metadata={
+            "source_task": task,
+            "representation": representation,
+            "reduction": reduction,
+            "cv_folds_train": cv_folds,
+            "matrix_dir": str(mat_dir),
+        },
+    )

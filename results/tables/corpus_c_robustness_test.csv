@@ -1,0 +1,9 @@
+model,challenge_family,n,stage1_lang_acc,parent_clean_acc,direct_univ_acc,hard_route_pred_acc,oracle_route_acc,text_recovered_pred,text_recovered_oracle,pred_match_parent_direct,pred_match_parent_hard,pred_match_parent_oracle
+LinearSVC_C5,formatting,555,0.7676,0.4991,0.4991,0.4991,0.4991,0.9153,0.9153,1.0,1.0,1.0
+LinearSVC_C5,general_typo,391,0.6931,0.491,0.4808,0.4808,0.4808,0.0,0.0,0.8721,0.8721,0.8721
+LinearSVC_C5,general_abbreviation,171,0.7544,0.5029,0.4678,0.4678,0.4678,0.0,0.0,0.7427,0.7427,0.7427
+LinearSVC_C5,rule_covered,80,0.875,0.4375,0.4625,0.4375,0.4375,0.9875,1.0,0.875,1.0,1.0
+NumPy_DNN_char,formatting,555,0.7676,0.4667,0.4667,0.4667,0.4667,0.9153,0.9153,1.0,1.0,1.0
+NumPy_DNN_char,general_typo,391,0.6931,0.4578,0.4706,0.4706,0.4706,0.0,0.0,0.9028,0.9028,0.9028
+NumPy_DNN_char,general_abbreviation,171,0.7544,0.4912,0.4737,0.4737,0.4737,0.0,0.0,0.8363,0.8363,0.8363
+NumPy_DNN_char,rule_covered,80,0.875,0.4375,0.475,0.4375,0.4375,0.9875,1.0,0.8625,1.0,1.0

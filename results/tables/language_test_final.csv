@@ -1,0 +1,5 @@
+model,test_accuracy,test_macro_f1,test_weighted_f1,test_english_f1,test_punjabi_3way_f1,test_roc_auc_ovr,ece_10bin,train_sec,inf_sec
+LinearSVC_C1 (hybrid 40k),0.9739,0.9695,0.9739,0.96,0.9687,0.9992,0.0211,6.125,0.09014
+LogReg_C1_bal (hybrid 40k),0.9706,0.9668,0.9707,0.944,0.974,0.9994,0.0195,10.486,0.02104
+LinearSVC_C1 (hybrid_svd 128d),0.9657,0.9587,0.9656,0.9255,0.966,0.9986,0.0189,6.663,0.02693
+NumPy DNN (hybrid_svd 128d),0.9724,0.9661,0.9723,0.9383,0.9705,0.9993,0.0051,,0.01367

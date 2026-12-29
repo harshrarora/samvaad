@@ -1,0 +1,46 @@
+{
+  "shared_dims": [
+    9685,
+    64
+  ],
+  "n_lang": 7,
+  "n_dept": 8,
+  "hidden_activation": "relu",
+  "initialization": "he",
+  "task_lambda": 0.0,
+  "l1_lambda": 0.0,
+  "l2_lambda": 0.01,
+  "dropout_rate": 0.0,
+  "seed": 42,
+  "dtype": "float32",
+  "lang_names": [
+    "English",
+    "Hindi",
+    "Romanized Hindi",
+    "Hinglish",
+    "Punjabi",
+    "Romanized Punjabi",
+    "Punjabi-English"
+  ],
+  "dept_names": [
+    "Academics",
+    "Examination",
+    "Placement",
+    "Finance",
+    "Hostel & Maintenance",
+    "Mess & Food Services",
+    "IT Services",
+    "Library"
+  ],
+  "optimizer": {
+    "name": "adam",
+    "learning_rate": 0.003,
+    "beta": 0.9,
+    "beta1": 0.9,
+    "beta2": 0.999,
+    "eps": 1e-08
+  },
+  "total_updates": 435,
+  "best_epoch": 7,
+  "best_val_loss": 1.5685834884643555
+}

@@ -1,0 +1,13 @@
+model,test_accuracy,test_macro_f1,test_weighted_f1,test_roc_auc_ovr,ece_10bin,notes
+V1 Direct LinearSVC_C5 (char),0.4991,0.4844,0.4828,0.7953,0.1465,
+V1 Direct LogReg_C5 (char),0.4667,0.4587,0.4569,0.7942,0.121,
+V1 Direct NumPy DNN (char),0.4667,0.4514,0.4494,0.7914,0.0745,
+V1 Direct NumPy DNN (svd 128d),0.3405,0.3348,0.3335,0.6994,0.0402,
+V2 Hard Route LinearSVC (x-task),0.4991,0.4844,0.4828,0.7953,0.1465,edits=0
+V3 Prob Fusion LinearSVC (x-task),0.5045,0.491,0.4896,0.7964,0.1273,
+V4 Hard Experts 3grp (x-task),0.4775,0.4701,0.4691,0.7871,0.0854,
+V5 Soft MoE 3grp (x-task),0.4811,0.4777,0.4768,0.7923,0.1226,
+V6 MultiTask NumPy DNN (lam=0.0),0.4667,0.4533,0.4514,0.7888,0.0797,
+V7 Oracle Route LinearSVC,0.4991,0.4844,0.4828,0.7953,0.1465,edits=0
+V7 Oracle Fusion LinearSVC,0.4991,0.4839,0.4822,0.7933,0.1313,
+V7 Oracle Experts 3grp,0.4847,0.4728,0.4714,0.7923,0.0845,
