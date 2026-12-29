@@ -20,6 +20,7 @@ from .losses import (
     one_hot_encode,
     regularization_penalty,
 )
+from .multitask import MultiTaskDNN
 from .network import NeuralNetwork
 from .optimizers import Optimizer, SUPPORTED_OPTIMIZERS, resolve_batch_size
 from .tuning import DEFAULT_SEARCH_SPACE, grid_search, random_search
@@ -27,6 +28,7 @@ from .tuning import DEFAULT_SEARCH_SPACE, grid_search, random_search
 __all__ = [
     "ACTIVATIONS",
     "DEFAULT_SEARCH_SPACE",
+    "MultiTaskDNN",
     "NeuralNetwork",
     "Optimizer",
     "SUPPORTED_INITIALIZERS",
