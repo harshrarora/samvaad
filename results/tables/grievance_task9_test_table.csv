@@ -1,0 +1,14 @@
+model,representation,test_accuracy,test_macro_precision,test_macro_recall,test_macro_f1,test_weighted_f1,test_roc_auc_ovr,train_sec,inf_sec
+"KNN (cosine, k=3)",char_tfidf (9685d),0.3099,0.3112,0.312,0.3026,0.3001,0.6877,0.06,0.04804
+Decision Tree,char_tfidf (9685d),0.2613,0.2796,0.2632,0.2542,0.2541,0.5789,0.82,0.00062
+Random Forest,char_tfidf (9685d),0.4613,0.44,0.4633,0.4311,0.4307,0.7902,0.696,0.03586
+Naive Bayes (MultinomialNB),char_tfidf (9685d),0.382,0.3883,0.3849,0.3772,0.3747,0.744,0.006,0.00174
+Logistic Regression,char_tfidf (9685d),0.4667,0.4867,0.4706,0.4587,0.4569,0.7942,0.453,0.00102
+SVM (Calibrated LinearSVC),char_tfidf (9685d),0.4991,0.485,0.5027,0.4844,0.4828,0.7953,0.855,0.00915
+DNN - batch_gd,hybrid_svd (128d),0.164,0.1454,0.1659,0.1277,0.1266,0.5423,0.421,0.00145
+DNN - sgd,hybrid_svd (128d),0.2667,0.4031,0.2705,0.2574,0.2561,0.6967,6.651,0.00074
+DNN - mini_batch_gd,hybrid_svd (128d),0.2847,0.3915,0.2874,0.2923,0.2907,0.696,1.089,0.00075
+DNN - momentum,hybrid_svd (128d),0.2721,0.3799,0.2753,0.2808,0.2792,0.6928,1.213,0.00091
+DNN - rmsprop,hybrid_svd (128d),0.3387,0.3409,0.3412,0.324,0.3223,0.7061,1.106,0.0008
+DNN - adam,hybrid_svd (128d),0.3315,0.3579,0.3342,0.3284,0.3268,0.7189,1.394,0.00073
+DNN - Best (char_tfidf),char_tfidf (9685d),0.4667,0.4555,0.4706,0.4514,0.4494,0.7914,8.882,0.03144

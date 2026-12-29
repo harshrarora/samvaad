@@ -1,0 +1,4 @@
+model,exported_leaked_cv_f1,exported_val_f1,in_fold_clean_cv_f1,in_fold_val_f1,exported_gap,in_fold_gap
+MultinomialNB,0.612,0.2993,0.3606,0.2993,0.3127,0.0613
+LinearSVC,0.6127,0.2708,0.368,0.2708,0.3419,0.0972
+RandomForest,0.6182,0.2867,0.3741,0.2948,0.3315,0.0794

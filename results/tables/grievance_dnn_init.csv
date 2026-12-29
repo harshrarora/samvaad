@@ -1,0 +1,7 @@
+activation,initialization,final_train_loss,final_val_loss,val_accuracy,val_macro_f1,elapsed_sec
+relu,random,0.0009,7.2378,0.3325,0.2638,1.426
+relu,xavier,0.0003,5.1275,0.347,0.2714,1.772
+relu,he,0.0002,4.6173,0.359,0.2862,1.354
+tanh,random,0.001,6.0445,0.3181,0.247,1.595
+tanh,xavier,0.0006,5.243,0.3398,0.2633,1.565
+tanh,he,0.0006,5.0796,0.3349,0.2612,1.601
