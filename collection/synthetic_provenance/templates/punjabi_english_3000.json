@@ -1,0 +1,101 @@
+{
+  "status": "Recovered from the conversation-recorded generation code; not independently archived at generation time",
+  "fields_per_block": [
+    "topic",
+    "pipe_separated_english_slots",
+    "pipe_separated_romanized_frames",
+    "pipe_separated_gurmukhi_frames"
+  ],
+  "blocks": [
+    [
+      "Academics",
+      "assignment|lecture|tutorial|course registration|attendance record|class timetable|lab session|project submission|elective|study material",
+      "mainu {} bare samajh nahi aayi|main {} layi kadon aavan|sada {} hale tak update nahi hoya|{} da ki baneya|main {} bare kis nu puchhan",
+      "ਮੈਨੂੰ {} ਬਾਰੇ ਸਮਝ ਨਹੀਂ ਆਈ|ਮੈਂ {} ਲਈ ਕਦੋਂ ਆਵਾਂ|ਸਾਡਾ {} ਹਾਲੇ ਤੱਕ update ਨਹੀਂ ਹੋਇਆ|{} ਦਾ ਕੀ ਬਣਿਆ|ਮੈਂ {} ਬਾਰੇ ਕਿਸ ਨੂੰ ਪੁੱਛਾਂ"
+    ],
+    [
+      "Examination",
+      "result|admit card|exam schedule|answer sheet|revaluation form|marksheet|exam centre|grade report|practical exam|exam registration",
+      "mera {} hale nahi aaya|{} vich galti lagdi aa|main {} kithon lavaan|{} layi kinni der hor laggu|mainu {} bare dass deo",
+      "ਮੇਰਾ {} ਹਾਲੇ ਨਹੀਂ ਆਇਆ|{} ਵਿੱਚ ਗਲਤੀ ਲੱਗਦੀ ਆ|ਮੈਂ {} ਕਿੱਥੋਂ ਲਵਾਂ|{} ਲਈ ਕਿੰਨੀ ਦੇਰ ਹੋਰ ਲੱਗੂ|ਮੈਨੂੰ {} ਬਾਰੇ ਦੱਸ ਦਿਓ"
+    ],
+    [
+      "Placement",
+      "interview|shortlist|job offer|placement drive|company registration|eligibility list|resume upload|recruitment test|internship|offer letter",
+      "mera {} da ki hoya|main {} layi apply kita si|{} bare mainu koi khabar nahi mili|{} layi hun ki karaan|sade {} di tareekh dass deo",
+      "ਮੇਰਾ {} ਦਾ ਕੀ ਹੋਇਆ|ਮੈਂ {} ਲਈ apply ਕੀਤਾ ਸੀ|{} ਬਾਰੇ ਮੈਨੂੰ ਕੋਈ ਖ਼ਬਰ ਨਹੀਂ ਮਿਲੀ|{} ਲਈ ਹੁਣ ਕੀ ਕਰਾਂ|ਸਾਡੇ {} ਦੀ ਤਾਰੀਖ ਦੱਸ ਦਿਓ"
+    ],
+    [
+      "Finance",
+      "fee receipt|refund|payment|deposit|bank transfer|fee installment|transaction|scholarship payment|invoice|payment confirmation",
+      "mera {} hale tak nahi aaya|{} bare kis naal gall karaan|main {} di udeek kar reha haan|{} da hisaab theek nahi lagda|mainu {} di lod aa",
+      "ਮੇਰਾ {} ਹਾਲੇ ਤੱਕ ਨਹੀਂ ਆਇਆ|{} ਬਾਰੇ ਕਿਸ ਨਾਲ ਗੱਲ ਕਰਾਂ|ਮੈਂ {} ਦੀ ਉਡੀਕ ਕਰ ਰਿਹਾ ਹਾਂ|{} ਦਾ ਹਿਸਾਬ ਠੀਕ ਨਹੀਂ ਲੱਗਦਾ|ਮੈਨੂੰ {} ਦੀ ਲੋੜ ਆ"
+    ],
+    [
+      "Hostel & Maintenance",
+      "room lock|ceiling fan|water heater|window|light switch|door handle|study table|bathroom tap|power socket|room key",
+      "sade kamre da {} kharab aa|{} theek karan wala kadon aauga|main {} bare pehlan vi dassya si|{} karke bahut aukha ho reha|sanu nava {} chahida",
+      "ਸਾਡੇ ਕਮਰੇ ਦਾ {} ਖਰਾਬ ਆ|{} ਠੀਕ ਕਰਨ ਵਾਲਾ ਕਦੋਂ ਆਊਗਾ|ਮੈਂ {} ਬਾਰੇ ਪਹਿਲਾਂ ਵੀ ਦੱਸਿਆ ਸੀ|{} ਕਰਕੇ ਬਹੁਤ ਔਖਾ ਹੋ ਰਿਹਾ|ਸਾਨੂੰ ਨਵਾਂ {} ਚਾਹੀਦਾ"
+    ],
+    [
+      "Mess & Food Services",
+      "meal plan|breakfast|dinner|lunch|food counter|canteen menu|meal coupon|dining hall|food quality|mess subscription",
+      "{} bare ajj fer gall karni paini aa|sanu {} karke dikkat aa rahi|{} da masla hale hal nahi hoya|main {} bare shikayat kitti si|{} layi kis kol jaaiye",
+      "{} ਬਾਰੇ ਅੱਜ ਫੇਰ ਗੱਲ ਕਰਨੀ ਪੈਣੀ ਆ|ਸਾਨੂੰ {} ਕਰਕੇ ਦਿੱਕਤ ਆ ਰਹੀ|{} ਦਾ ਮਸਲਾ ਹਾਲੇ ਹੱਲ ਨਹੀਂ ਹੋਇਆ|ਮੈਂ {} ਬਾਰੇ ਸ਼ਿਕਾਇਤ ਕੀਤੀ ਸੀ|{} ਲਈ ਕਿਸ ਕੋਲ ਜਾਈਏ"
+    ],
+    [
+      "IT Services",
+      "Wi-Fi|email account|password reset|campus login|network connection|student account|VPN|internet access|email service|authentication",
+      "{} ajj fer nahi chal reha|mainu {} naal dikkat aa|{} layi madad chahidi aa|{} da masla kiven hal hovega|sada {} kal ton band aa",
+      "{} ਅੱਜ ਫੇਰ ਨਹੀਂ ਚੱਲ ਰਿਹਾ|ਮੈਨੂੰ {} ਨਾਲ ਦਿੱਕਤ ਆ|{} ਲਈ ਮਦਦ ਚਾਹੀਦੀ ਆ|{} ਦਾ ਮਸਲਾ ਕਿਵੇਂ ਹੱਲ ਹੋਵੇਗਾ|ਸਾਡਾ {} ਕੱਲ੍ਹ ਤੋਂ ਬੰਦ ਆ"
+    ],
+    [
+      "Library",
+      "library card|book return|overdue fine|reading room|book reservation|library account|journal access|borrowed book|library membership|renewal request",
+      "{} bare mainu puchhna si|mera {} da masla hal nahi hoya|{} layi main kithe jaavan|{} di jaankari nahi labh rahi|main {} bare kal vi puchheya si",
+      "{} ਬਾਰੇ ਮੈਨੂੰ ਪੁੱਛਣਾ ਸੀ|ਮੇਰਾ {} ਦਾ ਮਸਲਾ ਹੱਲ ਨਹੀਂ ਹੋਇਆ|{} ਲਈ ਮੈਂ ਕਿੱਥੇ ਜਾਵਾਂ|{} ਦੀ ਜਾਣਕਾਰੀ ਨਹੀਂ ਲੱਭ ਰਹੀ|ਮੈਂ {} ਬਾਰੇ ਕੱਲ੍ਹ ਵੀ ਪੁੱਛਿਆ ਸੀ"
+    ],
+    [
+      "general",
+      "movie|concert|football match|cricket match|podcast|TV show|documentary|music video|comedy show|web series",
+      "tainu {} kiven lagga|assi {} vekhan ja rahe haan|main {} bare suneya si|{} vekh ke maza aa gaya|{} layi mere kol sama nahi",
+      "ਤੈਨੂੰ {} ਕਿਵੇਂ ਲੱਗਾ|ਅਸੀਂ {} ਵੇਖਣ ਜਾ ਰਹੇ ਹਾਂ|ਮੈਂ {} ਬਾਰੇ ਸੁਣਿਆ ਸੀ|{} ਵੇਖ ਕੇ ਮਜ਼ਾ ਆ ਗਿਆ|{} ਲਈ ਮੇਰੇ ਕੋਲ ਸਮਾਂ ਨਹੀਂ"
+    ],
+    [
+      "general",
+      "bus ticket|train ticket|hotel booking|flight ticket|travel pass|taxi booking|return ticket|parking pass|tour package|metro card",
+      "main {} hale nahi leya|{} kinne da milu|{} layi paise kinne lagange|mainu {} chahida si|{} bare ghar gall kar lavaan",
+      "ਮੈਂ {} ਹਾਲੇ ਨਹੀਂ ਲਿਆ|{} ਕਿੰਨੇ ਦਾ ਮਿਲੂ|{} ਲਈ ਪੈਸੇ ਕਿੰਨੇ ਲੱਗਣਗੇ|ਮੈਨੂੰ {} ਚਾਹੀਦਾ ਸੀ|{} ਬਾਰੇ ਘਰ ਗੱਲ ਕਰ ਲਵਾਂ"
+    ],
+    [
+      "general",
+      "phone|laptop|charger|headphones|camera|speaker|keyboard|tablet|printer|remote",
+      "mera {} kithe rakhya aa|{} hun theek chal reha|mainu nava {} laina paina|{} di keemat kinni aa|tera {} mere kol reh gaya",
+      "ਮੇਰਾ {} ਕਿੱਥੇ ਰੱਖਿਆ ਆ|{} ਹੁਣ ਠੀਕ ਚੱਲ ਰਿਹਾ|ਮੈਨੂੰ ਨਵਾਂ {} ਲੈਣਾ ਪੈਣਾ|{} ਦੀ ਕੀਮਤ ਕਿੰਨੀ ਆ|ਤੇਰਾ {} ਮੇਰੇ ਕੋਲ ਰਹਿ ਗਿਆ"
+    ],
+    [
+      "general",
+      "birthday party|family dinner|picnic|wedding reception|weekend trip|office party|school reunion|dance practice|photo shoot|community event",
+      "assi {} te ikathe javaange|{} layi ki pauna aa|{} da sama badal gaya|main {} te nahi aa sakda|{} bare ohnu vi dass deyi",
+      "ਅਸੀਂ {} ਤੇ ਇਕੱਠੇ ਜਾਵਾਂਗੇ|{} ਲਈ ਕੀ ਪਾਉਣਾ ਆ|{} ਦਾ ਸਮਾਂ ਬਦਲ ਗਿਆ|ਮੈਂ {} ਤੇ ਨਹੀਂ ਆ ਸਕਦਾ|{} ਬਾਰੇ ਉਹਨੂੰ ਵੀ ਦੱਸ ਦੇਈਂ"
+    ],
+    [
+      "general",
+      "online order|delivery|shopping list|discount code|return request|parcel|grocery order|gift card|tracking number|exchange request",
+      "mera {} hale nahi aaya|{} bare dukaan wale nu puchh|main {} kal kita si|{} da ki faida hoya|{} layi hor paise nahi dene",
+      "ਮੇਰਾ {} ਹਾਲੇ ਨਹੀਂ ਆਇਆ|{} ਬਾਰੇ ਦੁਕਾਨ ਵਾਲੇ ਨੂੰ ਪੁੱਛ|ਮੈਂ {} ਕੱਲ੍ਹ ਕੀਤਾ ਸੀ|{} ਦਾ ਕੀ ਫਾਇਦਾ ਹੋਇਆ|{} ਲਈ ਹੋਰ ਪੈਸੇ ਨਹੀਂ ਦੇਣੇ"
+    ],
+    [
+      "general",
+      "weather forecast|news update|traffic report|road closure|weather alert|bus schedule|local news|train delay|power cut|rain warning",
+      "{} bare ajj pata lagga|{} karke assi der naal pahunche|{} sun ke fikar ho gayi|{} di khabar sach aa|{} bare tainu pata si",
+      "{} ਬਾਰੇ ਅੱਜ ਪਤਾ ਲੱਗਾ|{} ਕਰਕੇ ਅਸੀਂ ਦੇਰ ਨਾਲ ਪਹੁੰਚੇ|{} ਸੁਣ ਕੇ ਫ਼ਿਕਰ ਹੋ ਗਈ|{} ਦੀ ਖ਼ਬਰ ਸੱਚ ਆ|{} ਬਾਰੇ ਤੈਨੂੰ ਪਤਾ ਸੀ"
+    ],
+    [
+      "general",
+      "recipe|cake|sandwich|pizza|coffee|salad|juice|noodles|soup|ice cream",
+      "mainu {} bahut pasand aa|{} banauna mainu nahi aunda|ajj {} kha laiye|{} layi ki ki chahida|{} da swaad changa si",
+      "ਮੈਨੂੰ {} ਬਹੁਤ ਪਸੰਦ ਆ|{} ਬਣਾਉਣਾ ਮੈਨੂੰ ਨਹੀਂ ਆਉਂਦਾ|ਅੱਜ {} ਖਾ ਲਈਏ|{} ਲਈ ਕੀ ਕੀ ਚਾਹੀਦਾ|{} ਦਾ ਸਵਾਦ ਚੰਗਾ ਸੀ"
+    ]
+  ]
+}

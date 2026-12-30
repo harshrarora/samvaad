@@ -1,19 +1,19 @@
-"""Task 9 Complete Comparison Tables on the Same Independent Test Set + Chi2 Control.
+"""Task 9 Complete Comparison Tables on the Same Independent Test Set.
 
 Strictly reporting-only (zero tuning or winner re-selection on test):
   1. Grievance (test=555):
      - All 4 mandatory ML models (KNN, DecisionTree, RandomForest, MultinomialNB)
        plus LogisticRegression and calibrated LinearSVC on char_tfidf (9,685d).
      - All 6 pure-NumPy DNN optimizers from identical initial weights on
-       hybrid_svd (128d) + frozen best pure-NumPy DNN (char_tfidf 9,685d & svd 128d).
-     - In-fold SelectKBest(chi2, k=512) leakage-free control on hybrid (11,977d)
-       vs exported full-train-fit hybrid_chi2 to verify the inner-CV inflation fix.
+       hybrid_svd (128d) + frozen best pure-NumPy DNN (char_tfidf 9,685d).
   2. Language ID (test=12,639):
      - Mandatory ML models (KNN on hybrid_svd 128d; DecisionTree, RandomForest,
        MultinomialNB on hybrid 40k) + LogisticRegression + calibrated LinearSVC.
      - All 6 pure-NumPy DNN optimizers from identical initial weights on
        hybrid_svd (128d) + frozen best pure-NumPy DNN (hybrid_svd 128d).
   3. Unified ML vs DNN test-set figures for both tasks.
+  4. With --evidence-dir, write to a fresh directory and also capture two
+     supplemental GaussianNB comparisons. No estimator selection is performed.
 """
 
 from __future__ import annotations
@@ -26,13 +26,9 @@ import numpy as np
 import pandas as pd
 from sklearn.calibration import CalibratedClassifierCV
 from sklearn.ensemble import RandomForestClassifier
-from sklearn.feature_selection import SelectKBest, chi2
 from sklearn.linear_model import LogisticRegression
-from sklearn.metrics import f1_score
-from sklearn.model_selection import StratifiedGroupKFold
-from sklearn.naive_bayes import MultinomialNB
+from sklearn.naive_bayes import GaussianNB, MultinomialNB
 from sklearn.neighbors import KNeighborsClassifier
-from sklearn.pipeline import Pipeline
 from sklearn.svm import LinearSVC
 from sklearn.tree import DecisionTreeClassifier
 
@@ -41,6 +37,7 @@ sys.path.insert(0, str(REPO_ROOT))
 
 from src.data_loader import load_handover_bundle
 from src.eval import evaluate_predictions, plot_model_comparison
+from src.eval.evidence import check_order, evidence_directory, save_evidence
 from src.nn import (
     NeuralNetwork,
     SUPPORTED_OPTIMIZERS,
@@ -53,6 +50,9 @@ TABLES = REPO_ROOT / "results" / "tables"
 FIGS = REPO_ROOT / "results" / "figures"
 MODELS = REPO_ROOT / "results" / "models"
 SEED = 42
+EVIDENCE = evidence_directory()
+if EVIDENCE is not None:
+    TABLES = FIGS = EVIDENCE
 
 
 def eval_sklearn(model_name: str, rep_name: str, clf, X_tr, y_tr, X_te, y_te, class_names):
@@ -65,6 +65,7 @@ def eval_sklearn(model_name: str, rep_name: str, clf, X_tr, y_tr, X_te, y_te, cl
     preds = np.argmax(probs, axis=1)
     ev = evaluate_predictions(y_te, preds, probs, class_names)
     return {
+        "_evaluation": ev,
         "model": model_name,
         "representation": rep_name,
         "test_accuracy": round(ev["accuracy"], 4),
@@ -98,6 +99,7 @@ def eval_dnn_opt(opt_name, lr, epochs, batch_size, base_dims, base_params, X_tr,
     preds = np.argmax(probs, axis=1)
     ev = evaluate_predictions(y_te, preds, probs, class_names)
     return {
+        "_evaluation": ev,
         "model": f"DNN - {opt_name}",
         "representation": f"hybrid_svd ({X_tr.shape[1]}d)",
         "test_accuracy": round(ev["accuracy"], 4),
@@ -118,6 +120,7 @@ print("=== GRIEVANCE TASK 9 COMPLETE TEST TABLE (n=555) ===")
 b_gc = load_handover_bundle(HANDOVER, task="grievance", representation="char_tfidf", reduction=None)
 b_gs = load_handover_bundle(HANDOVER, task="grievance", representation="hybrid", reduction="svd")
 
+check_order(b_gc, b_gs)
 g_rows = []
 g_ml_specs = [
     ("KNN (cosine, k=3)", "char_tfidf (9685d)", KNeighborsClassifier(n_neighbors=3, metric="cosine", weights="distance")),
@@ -151,15 +154,27 @@ ev_gd = evaluate_predictions(b_gc.y_test, np.argmax(pg_d, axis=1), pg_d, b_gc.cl
 g_rows.append({
     "model": "DNN - Best (char_tfidf)",
     "representation": "char_tfidf (9685d)",
+    "_evaluation": ev_gd,
     "test_accuracy": round(ev_gd["accuracy"], 4),
     "test_macro_precision": round(ev_gd["macro_precision"], 4),
     "test_macro_recall": round(ev_gd["macro_recall"], 4),
     "test_macro_f1": round(ev_gd["macro_f1"], 4),
     "test_weighted_f1": round(ev_gd["weighted_f1"], 4),
     "test_roc_auc_ovr": round(float(ev_gd["roc_auc_ovr_macro"]), 4),
-    "train_sec": 8.882,
+    "train_sec": pd.read_csv(REPO_ROOT / "results/tables/grievance_dnn_char_val.csv")
+                    .set_index("config").at["mlp64_relu_adam_l2_0.01", "train_sec"].item(),
     "inf_sec": round(inf_gd, 5),
 })
+
+evaluations = [row.pop("_evaluation") for row in g_rows]
+save_evidence(TABLES, "grievance", "task9", g_rows, evaluations, b_gc.y_test, b_gc.class_names)
+if EVIDENCE is not None:
+    # Use float64 on SVD for GaussianNB to avoid float32 probability-sum error.
+    control = eval_sklearn("GaussianNB", "hybrid_svd (128d)", GaussianNB(var_smoothing=1e-9),
+                           np.asarray(b_gs.X_train, dtype=np.float64), b_gs.y_train,
+                           np.asarray(b_gs.X_test, dtype=np.float64), b_gs.y_test, b_gs.class_names)
+    save_evidence(EVIDENCE, "grievance", "supplement", [control], [control["_evaluation"]],
+                  b_gs.y_test, b_gs.class_names)
 
 df_g9 = pd.DataFrame(g_rows)
 df_g9.to_csv(TABLES / "grievance_task9_test_table.csv", index=False)
@@ -173,46 +188,14 @@ plot_model_comparison(
 )
 
 # ==============================================================================
-# 2. IN-FOLD SelectKBest(chi2) LEAKAGE-FREE CONTROL (grievance hybrid 11,977d)
-# ==============================================================================
-print("\n=== IN-FOLD CHI2 LEAKAGE-FREE CONTROL (grievance hybrid) ===")
-b_gh = load_handover_bundle(HANDOVER, task="grievance", representation="hybrid", reduction=None)
-cv = StratifiedGroupKFold(n_splits=3)
-chi_rows = []
-for mname, est in (
-    ("MultinomialNB", MultinomialNB(alpha=0.1)),
-    ("LinearSVC", CalibratedClassifierCV(LinearSVC(C=1.0, max_iter=3000, random_state=SEED), cv=3)),
-    ("RandomForest", RandomForestClassifier(n_estimators=200, max_features="sqrt", n_jobs=-1, random_state=SEED)),
-):
-    pipe = Pipeline([("chi2", SelectKBest(chi2, k=512)), ("clf", est)])
-    cv_scores = []
-    for tr_i, va_i in cv.split(b_gh.X_train, b_gh.y_train, b_gh.groups_train):
-        pipe.fit(b_gh.X_train[tr_i], b_gh.y_train[tr_i])
-        cv_scores.append(f1_score(b_gh.y_train[va_i], pipe.predict(b_gh.X_train[va_i]), average="macro", zero_division=0))
-    pipe.fit(b_gh.X_train, b_gh.y_train)
-    val_f1 = f1_score(b_gh.y_val, pipe.predict(b_gh.X_val), average="macro", zero_division=0)
-    exported_cv = {"MultinomialNB": 0.6120, "LinearSVC": 0.6127, "RandomForest": 0.6182}[mname]
-    exported_val = {"MultinomialNB": 0.2993, "LinearSVC": 0.2708, "RandomForest": 0.2867}[mname]
-    row = {
-        "model": mname,
-        "exported_leaked_cv_f1": exported_cv,
-        "exported_val_f1": exported_val,
-        "in_fold_clean_cv_f1": round(float(np.mean(cv_scores)), 4),
-        "in_fold_val_f1": round(float(val_f1), 4),
-        "exported_gap": round(exported_cv - exported_val, 4),
-        "in_fold_gap": round(float(np.mean(cv_scores)) - float(val_f1), 4),
-    }
-    chi_rows.append(row)
-    print(f"  {mname:14s} | leaked_cv={row['exported_leaked_cv_f1']:.4f} vs clean_cv={row['in_fold_clean_cv_f1']:.4f} | val={row['in_fold_val_f1']:.4f} | gap {row['exported_gap']:.4f} -> {row['in_fold_gap']:.4f}")
-pd.DataFrame(chi_rows).to_csv(TABLES / "chi2_leakage_control_val.csv", index=False)
-
-# ==============================================================================
+# Training-only matched controls live in run_training_cv.py.
 # 3. LANGUAGE ID TASK 9 TABLE (test=12,639)
 # ==============================================================================
 print("\n=== LANGUAGE ID TASK 9 COMPLETE TEST TABLE (n=12,639) ===")
 b_lh = load_handover_bundle(HANDOVER, task="language", representation="hybrid", reduction=None)
 b_ls = load_handover_bundle(HANDOVER, task="language", representation="hybrid", reduction="svd")
 
+check_order(b_lh, b_ls)
 l_rows = []
 l_ml_specs = [
     ("KNN (euclidean, k=5)", "hybrid_svd (128d)", KNeighborsClassifier(n_neighbors=5, metric="euclidean", weights="distance", n_jobs=-1), b_ls),
@@ -247,15 +230,27 @@ ev_ld = evaluate_predictions(b_ls.y_test, np.argmax(pl_d, axis=1), pl_d, b_ls.cl
 l_rows.append({
     "model": "DNN - Best (hybrid_svd 128d)",
     "representation": "hybrid_svd (128d)",
+    "_evaluation": ev_ld,
     "test_accuracy": round(ev_ld["accuracy"], 4),
     "test_macro_precision": round(ev_ld["macro_precision"], 4),
     "test_macro_recall": round(ev_ld["macro_recall"], 4),
     "test_macro_f1": round(ev_ld["macro_f1"], 4),
     "test_weighted_f1": round(ev_ld["weighted_f1"], 4),
     "test_roc_auc_ovr": round(float(ev_ld["roc_auc_ovr_macro"]), 4),
-    "train_sec": 8.574,
+    "train_sec": pd.read_csv(REPO_ROOT / "results/tables/language_dnn_precision.csv")
+                    .set_index("dtype").at["float32", "train_sec"].item(),
     "inf_sec": round(inf_ld, 5),
 })
+
+evaluations = [row.pop("_evaluation") for row in l_rows]
+save_evidence(TABLES, "language", "task9", l_rows, evaluations, b_lh.y_test, b_lh.class_names)
+if EVIDENCE is not None:
+    # Use float64 on SVD for GaussianNB to avoid float32 probability-sum error.
+    control = eval_sklearn("GaussianNB", "hybrid_svd (128d)", GaussianNB(var_smoothing=1e-9),
+                           np.asarray(b_ls.X_train, dtype=np.float64), b_ls.y_train,
+                           np.asarray(b_ls.X_test, dtype=np.float64), b_ls.y_test, b_ls.class_names)
+    save_evidence(EVIDENCE, "language", "supplement", [control], [control["_evaluation"]],
+                  b_ls.y_test, b_ls.class_names)
 
 df_l9 = pd.DataFrame(l_rows)
 df_l9.to_csv(TABLES / "language_task9_test_table.csv", index=False)
@@ -267,4 +262,4 @@ plot_model_comparison(
     save_path=FIGS / "language_test_ml_vs_dnn.png",
 )
 
-print("\n=== ALL TASK 9 TABLES, CHI2 CONTROL, AND UNIFIED TEST PLOTS SAVED ===")
+print("\n=== ALL TASK 9 TABLES, AND UNIFIED TEST PLOTS SAVED ===")

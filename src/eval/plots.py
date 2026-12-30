@@ -147,3 +147,47 @@ def plot_timing_comparison(
     ax.grid(axis="y", alpha=0.3)
     ax.legend()
     return _save_fig(fig, save_path)
+
+
+def plot_regularization(rows, task, save_path=None):
+    """Show the evaluated checkpoint, accuracy gap, macro F1 and loss together."""
+    settings = {
+        "none": "None", "early_stopping": "Early stopping",
+        "L2_0.001_plus_early_stopping": "L2 0.001 + early stopping",
+    }
+    title = {"language": "Language identification", "grievance": "Grievance routing"}[task]
+    ink, muted, teal, blue = "#132d46", "#485f74", "#00766e", "#335698"
+    fig, ax = plt.subplots(figsize=(11.4, 4.25))
+    ax.set_xlim(0, 100)
+    ax.set_ylim(-1.3, 6.35)
+    ax.axis("off")
+
+    def text(x, y, value, size=10, color=ink, weight="normal", align="left"):
+        ax.text(x, y, value, va="center", ha=align, fontsize=size, color=color, weight=weight)
+
+    text(0, 5.98, title + "  /  Regularization", 15, weight="bold")
+    text(0, 5.35, "Scores use the evaluated epoch. Early stopping restores the lowest validation loss.", 10, muted)
+    columns = [(0, "Setting"), (37, "Epoch / run"), (53, "Train acc."), (68, "Val. acc."),
+               (85, "Val. macro F1"), (99, "Val. loss")]
+    for x, label in columns:
+        text(x, 4.54, label, 9, muted, "bold", "right" if x else "left")
+    ax.hlines(4.12, 0, 100, color=ink, lw=1)
+    for i, row in enumerate(rows):
+        y = 3.64 - i * 0.86
+        key = row["setting"]
+        restored = key.endswith("early_stopping")
+        epoch, total = int(row["evaluated_epoch"]), int(row["epochs_run"])
+        if not 1 <= epoch <= total or epoch != (int(row["best_epoch"]) if restored else total):
+            raise ValueError("Inconsistent evaluated epoch")
+        if restored:
+            ax.axhspan(y - .41, y + .41, color="#e2f4f0")
+        text(.4, y, settings.get(key, key.replace("_", " ").capitalize()), 10)
+        text(37, y, f"{epoch} / {total}", 10, teal if restored else ink, "bold", "right")
+        for x, metric in [(53, "train_acc"), (68, "val_acc"), (85, "val_macro_f1"), (99, "val_loss")]:
+            value = float(row[metric])
+            best = ((metric == "val_macro_f1" and value == max(float(r[metric]) for r in rows))
+                    or (metric == "val_loss" and value == min(float(r[metric]) for r in rows)))
+            text(x, y, f"{value:.4f}", 10.5, blue if best else ink, "bold" if best else "normal", "right")
+        ax.hlines(y - .43, 0, 100, color="#d6e3ea", lw=.75)
+    text(0, -.88, "Shading marks the restored checkpoint. Bold scores mark the highest macro F1 and lowest loss.", 9, muted)
+    return _save_fig(fig, save_path)

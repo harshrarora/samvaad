@@ -1,0 +1,67 @@
+{
+  "status": "PASS for available retained-row checks",
+  "documentation_recovery_date": "2026-12-30",
+  "verification_scope": "Replay of recovered generation logic; compare retained rows by original row index against uploaded split_manifest.csv audit_text_sha256 and class IDs.",
+  "not_proven": "Original full CSV byte identity; model identity; semantic label correctness; the older 200-row generation process.",
+  "replay_environment_not_original_generation_environment": {
+    "python": "3.13.5",
+    "pandas": "2.2.3",
+    "numpy": "2.3.5"
+  },
+  "datasets": {
+    "punjabi_english_3000": {
+      "replayed_rows": 3000,
+      "columns": 14,
+      "unique_texts": 3000,
+      "compared_retained_rows": 3000,
+      "normalized_text_hash_matches": 3000,
+      "candidate_label_id_matches": 3000,
+      "not_present_in_frozen_manifest_count": 0,
+      "not_present_original_row_indices": [],
+      "mismatch_ids": []
+    },
+    "grievances_2800": {
+      "replayed_rows": 2800,
+      "columns": 11,
+      "unique_texts": 2800,
+      "compared_retained_rows": 2770,
+      "normalized_text_hash_matches": 2770,
+      "candidate_label_id_matches": 2770,
+      "not_present_in_frozen_manifest_count": 30,
+      "not_present_original_row_indices": [
+        11,
+        39,
+        171,
+        237,
+        334,
+        395,
+        408,
+        423,
+        456,
+        508,
+        614,
+        729,
+        865,
+        1230,
+        1253,
+        1260,
+        1337,
+        1421,
+        1487,
+        1509,
+        1848,
+        1873,
+        2049,
+        2191,
+        2236,
+        2343,
+        2381,
+        2689,
+        2752,
+        2758
+      ],
+      "mismatch_ids": []
+    }
+  },
+  "reference_manifest_sha256": "232ad310470b11cc7b3ced5f25f3f5a3f09eb0dc121b836103c5bba1e20c8c6e"
+}

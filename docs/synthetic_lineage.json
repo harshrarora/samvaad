@@ -1,0 +1,23 @@
+{
+  "grievance_excluded": {
+    "Romanized Hindi": 5,
+    "Romanized Punjabi": 25
+  },
+  "grievance_raw": 2800,
+  "grievance_retained": {
+    "test": 555,
+    "train": 1800,
+    "val": 415
+  },
+  "language_retained": {
+    "test": 640,
+    "train": 2080,
+    "val": 480
+  },
+  "merge_groups": 175,
+  "merge_rows": 3200,
+  "merge_scripts": {
+    "Latin": 1600,
+    "Mixed Latin-Gurmukhi": 1600
+  }
+}

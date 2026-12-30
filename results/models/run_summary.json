@@ -24,7 +24,7 @@
     "test_punjabi_3way_f1": 0.9705,
     "test_roc_auc_ovr": 0.9993,
     "ece_10bin": 0.0051,
-    "train_sec": NaN,
+    "train_sec": null,
     "inf_sec": 0.01367
   },
   "grievance_best_v3_fusion": {

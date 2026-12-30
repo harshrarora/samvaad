@@ -1,0 +1,49 @@
+SAMVAAD: USER-VISIBLE GENERATION REQUESTS RECOVERED FROM THIS CONVERSATION
+Recovery/documentation date: 2026-12-30
+
+These are the user request texts visible in the conversation, not an exported
+model/API request log. Earlier project context also influenced the response.
+No separate API prompt, backend model identifier, decoding-parameter log,
+or complete generation-environment snapshot was recorded.
+
+1. synthetic_punjabi_english.csv (3,000 rows)
+
+User request:
+Okay, since we are not using a script for synthetic data, and that would be too complicated, I am trusting you to make it,  whatever you can do if possible , take a peek at the dataset that we have just researched  And if you can, if it is possible, take examples from that, how they are structured, and then make a proper synthetic dataset according to our needs of this project needs, which is good enough for training and testing and whatever else is required, and give me the final files. Thank you.
+
+Relevant preceding assistant proposal:
+The assistant proposed 3,000 original synthetic examples, Romanized and Gurmukhi
+Punjabi-English, general and university contexts, review flags, and group IDs.
+This proposal is summarized here, not presented as a verbatim backend prompt.
+
+What actually happened:
+The assistant wrote paired sentence frames and English vocabulary slots in
+Python, then expanded the combinations and shuffled the rows. The generation
+code did not download or read the previously discussed external datasets.
+
+2. synthetic_punjabi_english_cleaned.csv (200 rows)
+
+Original generation prompt: unavailable in the current conversation record.
+This file was uploaded as an already existing synthetic dataset from the
+pre-restart work. Subsequent inspection and merging are recorded, but the
+original authoring or cleaning prompts/scripts are not recoverable here.
+Do not substitute the newer 3,000-row prompt for this batch.
+
+3. synthetic_university_grievances.csv (2,800 rows)
+
+Initial user request:
+At this point, rather than making separate notebooks for everything, just make a synthetic dataset yourself, combining the Hugging Face dataset and the Kaggle dataset, taking example from that and the labels, and make a total actual proper grievance sample dataset that we can use directly, with the proper labels and everything that is required for our project. I will inform my team on that, that we cannot make using script, and we will see from that.
+
+Immediate generation instruction:
+Okay, make the synthetic dataset.
+
+Relevant intervening assistant proposal:
+2,800 fictional grievances; eight departments and seven language categories;
+50 rows per department-language cell; scenario groups and provisional labels.
+This proposal is summarized here, not presented as a verbatim backend prompt.
+
+What actually happened:
+The assistant authored 80 issue scenarios and multilingual frames in Python,
+then enumerated seven language categories and five frames per scenario.
+No Hugging Face or Kaggle rows were loaded or merged in the generation code.
+The request to combine external datasets was therefore not the actual method.

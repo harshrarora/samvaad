@@ -14,6 +14,8 @@ LEAKY_RELU_ALPHA = 0.01
 def sigmoid(Z: np.ndarray) -> np.ndarray:
     """Numerically stable sigmoid activation: 1 / (1 + exp(-Z))."""
     Z_arr = np.asarray(Z)
+    if not np.issubdtype(Z_arr.dtype, np.floating):
+        Z_arr = Z_arr.astype(np.float64)
     out = np.empty_like(Z_arr, dtype=Z_arr.dtype)
     pos = Z_arr >= 0
     neg = ~pos

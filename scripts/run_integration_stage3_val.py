@@ -294,6 +294,10 @@ df_var = pd.DataFrame(variant_rows)
 df_var.to_csv(TABLES / "integration_variants_val.csv", index=False)
 
 # Plot key LinearSVC + MultiTaskDNN + Run 1C single-task DNN summary
+best_dnn = NeuralNetwork.load(MODELS / "grievance_dnn_char_best")
+p_dnn_va = best_dnn.predict_proba(X_va)
+pred_dnn_va = np.argmax(p_dnn_va, axis=1)
+single_dnn = evaluate_predictions(y_dept_va, pred_dnn_va, p_dnn_va, dept_names)
 plot_scores = {
     "V1 Direct (LinearSVC)": float(df_var[(df_var.variant == "V1_Direct_Agnostic") & (df_var.backbone == "LinearSVC_C5")].val_macro_f1.iloc[0]),
     "V2 Hard Route (LinearSVC)": float(df_var[(df_var.variant == "V2_Hard_Route_Norm") & (df_var.backbone == "LinearSVC_C5")].val_macro_f1.iloc[0]),
@@ -304,7 +308,7 @@ plot_scores = {
     "V5 Soft MoE (in-dom)": float(df_var[(df_var.variant == "V5_Soft_MoE_3grp") & (df_var.backbone == "LinearSVC_C5") & (df_var.lang_source == "in_dom_oof")].val_macro_f1.iloc[0]),
     f"V6 MultiTask DNN (lam={best_mt_lam:.1f})": round(best_mt_f1, 4),
     "V7 Oracle Fusion (LinearSVC)": float(df_var[(df_var.variant == "V7_Oracle_Prob_Fusion") & (df_var.backbone == "LinearSVC_C5")].val_macro_f1.iloc[0]),
-    "Single-Task DNN (Run 1C)": 0.4523,
+    "Single-Task DNN (Run 1C)": round(single_dnn["macro_f1"], 4),
 }
 plot_model_comparison(
     plot_scores, metric_name="Val Macro F1",
@@ -314,9 +318,6 @@ plot_model_comparison(
 
 # 6. Stage-3 Uncertainty, Calibration (ECE) & Clarification Policy (val only)
 print("\n--- Step 4: Stage-3 Confidence, Calibration & Clarification Policy (val) ---")
-best_dnn = NeuralNetwork.load(MODELS / "grievance_dnn_char_best")
-p_dnn_va = best_dnn.predict_proba(X_va)
-pred_dnn_va = np.argmax(p_dnn_va, axis=1)
 
 # ECE for both DNN and LinearSVC
 ece_dnn = compute_calibration_ece(y_dept_va, p_dnn_va, n_bins=10)

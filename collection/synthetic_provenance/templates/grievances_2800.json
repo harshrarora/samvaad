@@ -1,0 +1,95 @@
+{
+  "status": "Recovered from the conversation-recorded generation code; original wording intentionally retained.",
+  "scenario_field_order": [
+    "english_issue",
+    "romanized_hindi_issue",
+    "romanized_punjabi_issue",
+    "hindi_issue",
+    "punjabi_issue",
+    "english_topic_anchor"
+  ],
+  "department_blocks": {
+    "Academics": "course registration is blocked|course registration ruk gaya hai|course registration ruk gayi aa|पाठ्यक्रम पंजीकरण रुका हुआ है|ਕੋਰਸ ਦੀ ਰਜਿਸਟ੍ਰੇਸ਼ਨ ਰੁਕੀ ਹੋਈ ਹੈ|course registration\nattendance is marked incorrectly|attendance galat lagi hai|attendance galat laggi aa|हाजिरी गलत दर्ज हुई है|ਹਾਜ਼ਰੀ ਗਲਤ ਲੱਗੀ ਹੈ|attendance\n two lectures overlap|do classes ek hi samay hain|do classes ikko vele ne|दो कक्षाएं एक ही समय पर हैं|ਦੋ ਜਮਾਤਾਂ ਇੱਕੋ ਵੇਲੇ ਹਨ|class timetable\nmy elective is missing|mera elective nahi dikh raha|mera elective nahi disda|मेरा वैकल्पिक विषय नहीं दिख रहा|ਮੇਰਾ ਚੋਣਵਾਂ ਵਿਸ਼ਾ ਨਹੀਂ ਦਿਸਦਾ|elective\nassignment instructions are unclear|assignment ke nirdesh saaf nahi hain|assignment dian hadaitaan saaf nahi ne|कार्य के निर्देश स्पष्ट नहीं हैं|ਕੰਮ ਦੀਆਂ ਹਦਾਇਤਾਂ ਸਾਫ਼ ਨਹੀਂ ਹਨ|assignment\nmy academic adviser is unavailable|mere salahkar nahi mil rahe|mera salahkaar nahi milda|मेरे शैक्षणिक सलाहकार उपलब्ध नहीं हैं|ਮੇਰਾ ਅਕਾਦਮਿਕ ਸਲਾਹਕਾਰ ਨਹੀਂ ਮਿਲਦਾ|academic adviser\nlab sessions were cancelled|prayogshala ki kakshaen radd ho gayi hain|prayogshala dian jamaatan radd ho gayian ne|प्रयोगशाला की कक्षाएं रद्द हो गई हैं|ਪ੍ਰਯੋਗਸ਼ਾਲਾ ਦੀਆਂ ਜਮਾਤਾਂ ਰੱਦ ਹੋ ਗਈਆਂ ਹਨ|lab sessions\ncourse credits are incorrect|vishay ke ank galat darj hain|vishe de credit galat ne|विषय के क्रेडिट गलत दर्ज हैं|ਵਿਸ਼ੇ ਦੇ ਕ੍ਰੈਡਿਟ ਗਲਤ ਹਨ|course credits\nlecture notes are unavailable|padhai ki samagri nahi mili|parhai di samagri nahi mili|पढ़ाई की सामग्री नहीं मिली|ਪੜ੍ਹਾਈ ਦੀ ਸਮੱਗਰੀ ਨਹੀਂ ਮਿਲੀ|lecture notes\nmy section change is pending|mera kaksha badalne ka anurodh atka hai|meri jamaat badlan di benti atki aa|कक्षा बदलने का अनुरोध लंबित है|ਜਮਾਤ ਬਦਲਣ ਦੀ ਬੇਨਤੀ ਅਟਕੀ ਹੈ|section change",
+    "Examination": "my admit card is missing|mera pravesh patra nahi mila|mera dakhla patar nahi milya|मेरा प्रवेश पत्र नहीं मिला|ਮੇਰਾ ਦਾਖਲਾ ਪੱਤਰ ਨਹੀਂ ਮਿਲਿਆ|admit card\nmy result is withheld|mera parinam ruka hua hai|mera natija rukya hoya aa|मेरा परिणाम रुका हुआ है|ਮੇਰਾ ਨਤੀਜਾ ਰੁਕਿਆ ਹੋਇਆ ਹੈ|result\n two exams clash|do parikshaen ek samay par hain|do imtihaan ikko vele ne|दो परीक्षाएं एक समय पर हैं|ਦੋ ਇਮਤਿਹਾਨ ਇੱਕੋ ਵੇਲੇ ਹਨ|exam schedule\nrevaluation is pending|punarmulyankan abhi baki hai|dubara janch hale baki aa|पुनर्मूल्यांकन अभी बाकी है|ਦੁਬਾਰਾ ਜਾਂਚ ਹਾਲੇ ਬਾਕੀ ਹੈ|revaluation\nmy marksheet has an error|meri ank talika mein galti hai|meri ank suchi vich galti aa|मेरी अंकतालिका में गलती है|ਮੇਰੀ ਅੰਕ ਸੂਚੀ ਵਿੱਚ ਗਲਤੀ ਹੈ|marksheet\nexam seating is incorrect|pariksha ki baithak galat hai|imtihaan di baithak galat aa|परीक्षा की बैठक व्यवस्था गलत है|ਇਮਤਿਹਾਨ ਦੀ ਬੈਠਕ ਗਲਤ ਹੈ|exam seating\nsupplementary exam registration failed|purak pariksha ka panjikaran nahi hua|dubara imtihaan di registration nahi hoi|पूरक परीक्षा का पंजीकरण नहीं हुआ|ਦੁਬਾਰਾ ਇਮਤਿਹਾਨ ਦੀ ਰਜਿਸਟ੍ਰੇਸ਼ਨ ਨਹੀਂ ਹੋਈ|supplementary exam\nmy answer booklet was not evaluated|meri uttar pustika nahi janchi gayi|meri uttar pustika nahi janchi gayi|मेरी उत्तर पुस्तिका नहीं जांची गई|ਮੇਰੀ ਉੱਤਰ ਪੁਸਤਿਕਾ ਨਹੀਂ ਜਾਂਚੀ ਗਈ|answer booklet\nexam centre details are missing|pariksha kendra ki jankari nahi mili|imtihaan kendar di jaankari nahi mili|परीक्षा केंद्र की जानकारी नहीं मिली|ਇਮਤਿਹਾਨ ਕੇਂਦਰ ਦੀ ਜਾਣਕਾਰੀ ਨਹੀਂ ਮਿਲੀ|exam centre\nmy transcript request is pending|meri ank vivarani ka anurodh atka hai|meri ank verva di benti atki aa|मेरी अंक विवरणी का अनुरोध लंबित है|ਮੇਰੇ ਅੰਕ ਵੇਰਵੇ ਦੀ ਬੇਨਤੀ ਅਟਕੀ ਹੈ|transcript",
+    "Placement": "my placement registration is rejected|naukri ke liye mera panjikaran radd hua|naukri layi meri registration radd hoi|नौकरी के लिए मेरा पंजीकरण रद्द हुआ|ਨੌਕਰੀ ਲਈ ਮੇਰੀ ਰਜਿਸਟ੍ਰੇਸ਼ਨ ਰੱਦ ਹੋਈ|placement registration\nmy interview slot is missing|mera sakshatkar samay nahi mila|mera interview da vela nahi milya|मेरा साक्षात्कार समय नहीं मिला|ਮੇਰਾ ਇੰਟਰਵਿਊ ਦਾ ਵੇਲਾ ਨਹੀਂ ਮਿਲਿਆ|interview slot\ninternship approval is delayed|prashikshan ki anumati mein deri hai|sikhlai di manzoori late aa|प्रशिक्षण की अनुमति में देरी है|ਸਿਖਲਾਈ ਦੀ ਮਨਜ਼ੂਰੀ ਵਿੱਚ ਦੇਰੀ ਹੈ|internship approval\nmy resume verification is pending|mera jeevan vritt satyapan baki hai|mera resume hale check nahi hoya|मेरे जीवनवृत्त का सत्यापन बाकी है|ਮੇਰੇ ਜੀਵਨ ਵੇਰਵੇ ਦੀ ਜਾਂਚ ਬਾਕੀ ਹੈ|resume verification\nrecruitment eligibility is incorrect|bharti ki patrata galat hai|bharti di yogta galat aa|भर्ती की पात्रता गलत है|ਭਰਤੀ ਦੀ ਯੋਗਤਾ ਗਲਤ ਹੈ|recruitment eligibility\ncareer counselling is unavailable|rozgar salah nahi mil rahi|rozgar di salah nahi mildi|रोजगार सलाह नहीं मिल रही|ਰੁਜ਼ਗਾਰ ਦੀ ਸਲਾਹ ਨਹੀਂ ਮਿਲਦੀ|career counselling\njob offer details are missing|naukri ke prastav ki jankari nahi mili|naukri de peshkash da verva nahi milya|नौकरी के प्रस्ताव की जानकारी नहीं मिली|ਨੌਕਰੀ ਦੀ ਪੇਸ਼ਕਸ਼ ਦਾ ਵੇਰਵਾ ਨਹੀਂ ਮਿਲਿਆ|job offer\nmock interview was cancelled|abhyas sakshatkar radd hua|abhyaas interview radd ho gaya|अभ्यास साक्षात्कार रद्द हुआ|ਅਭਿਆਸ ਇੰਟਰਵਿਊ ਰੱਦ ਹੋ ਗਿਆ|mock interview\nrecruiter notice arrived late|bharti ki suchna der se aayi|bharti di soochna late aayi|भर्ती की सूचना देर से आई|ਭਰਤੀ ਦੀ ਸੂਚਨਾ ਦੇਰ ਨਾਲ ਆਈ|recruiter notice\nmy placement application was omitted|mera naukri aavedan chhoot gaya|meri naukri di arzi reh gayi|मेरा नौकरी आवेदन छूट गया|ਮੇਰੀ ਨੌਕਰੀ ਦੀ ਅਰਜ਼ੀ ਰਹਿ ਗਈ|placement application",
+    "Finance": "my fee payment is not recorded|mera shulk bhugtan darj nahi hua|meri fees da bhugtaan darj nahi hoya|मेरा शुल्क भुगतान दर्ज नहीं हुआ|ਮੇਰੀ ਫੀਸ ਦਾ ਭੁਗਤਾਨ ਦਰਜ ਨਹੀਂ ਹੋਇਆ|fee payment\nmy refund is delayed|mera paisa wapas nahi aaya|mere paise wapas nahi aaye|मेरा पैसा वापस नहीं आया|ਮੇਰੇ ਪੈਸੇ ਵਾਪਸ ਨਹੀਂ ਆਏ|refund\nmy scholarship is unpaid|meri chhatravritti nahi mili|mera wazifa nahi milya|मेरी छात्रवृत्ति नहीं मिली|ਮੇਰਾ ਵਜ਼ੀਫ਼ਾ ਨਹੀਂ ਮਿਲਿਆ|scholarship\nmy fee receipt is missing|meri shulk rasid nahi mili|meri fees di raseed nahi mili|मेरी शुल्क रसीद नहीं मिली|ਮੇਰੀ ਫੀਸ ਦੀ ਰਸੀਦ ਨਹੀਂ ਮਿਲੀ|fee receipt\nI was charged twice|mujhse do baar paise liye gaye|mere kolon do vaar paise laye gaye|मुझसे दो बार पैसे लिए गए|ਮੇਰੇ ਕੋਲੋਂ ਦੋ ਵਾਰ ਪੈਸੇ ਲਏ ਗਏ|duplicate payment\nmy late fee is incorrect|mera vilamb shulk galat hai|meri late fees galat aa|मेरा विलंब शुल्क गलत है|ਮੇਰੀ ਦੇਰੀ ਦੀ ਫੀਸ ਗਲਤ ਹੈ|late fee\nmy deposit has not been returned|meri jama rashi wapas nahi mili|meri jama rakam wapas nahi mili|मेरी जमा राशि वापस नहीं मिली|ਮੇਰੀ ਜਮ੍ਹਾਂ ਰਕਮ ਵਾਪਸ ਨਹੀਂ ਮਿਲੀ|security deposit\nmy instalment request is pending|meri kisht ka anurodh baki hai|meri kisht di benti baki aa|मेरी किस्त का अनुरोध बाकी है|ਮੇਰੀ ਕਿਸ਼ਤ ਦੀ ਬੇਨਤੀ ਬਾਕੀ ਹੈ|fee instalment\nmy fee waiver is missing|meri shulk maafi darj nahi hai|meri fees maafi darj nahi hoi|मेरी शुल्क माफी दर्ज नहीं है|ਮੇਰੀ ਫੀਸ ਮਾਫ਼ੀ ਦਰਜ ਨਹੀਂ ਹੋਈ|fee waiver\nmy account balance is wrong|mere khate ki rashi galat hai|mere khaate di rakam galat aa|मेरे खाते की राशि गलत है|ਮੇਰੇ ਖਾਤੇ ਦੀ ਰਕਮ ਗਲਤ ਹੈ|account balance",
+    "Hostel & Maintenance": "my room fan is broken|mere kamre ka pankha kharab hai|mere kamre da pakha kharab aa|मेरे कमरे का पंखा खराब है|ਮੇਰੇ ਕਮਰੇ ਦਾ ਪੱਖਾ ਖਰਾਬ ਹੈ|room fan\n the bathroom tap leaks|snan ghar ka nal tapakta hai|gusalkhane di tooti chondi aa|स्नानघर का नल टपकता है|ਗੁਸਲਖਾਨੇ ਦੀ ਟੂਟੀ ਚੋਂਦੀ ਹੈ|bathroom tap\nmy room has no electricity|mere kamre mein bijli nahi hai|mere kamre vich bijli nahi aa|मेरे कमरे में बिजली नहीं है|ਮੇਰੇ ਕਮਰੇ ਵਿੱਚ ਬਿਜਲੀ ਨਹੀਂ ਹੈ|room electricity\nmy hostel room allocation is pending|mera chhatravas kamra abhi nahi mila|mera hostel kamra hale nahi milya|मेरा छात्रावास कमरा अभी नहीं मिला|ਮੇਰਾ ਹੋਸਟਲ ਕਮਰਾ ਹਾਲੇ ਨਹੀਂ ਮਿਲਿਆ|room allocation\n the corridor lights are broken|galiyare ki battiyan kharab hain|gali dian battian kharab ne|गलियारे की बत्तियां खराब हैं|ਗਲਿਆਰੇ ਦੀਆਂ ਬੱਤੀਆਂ ਖਰਾਬ ਹਨ|corridor lights\nmy door lock is damaged|mere darwaze ka tala kharab hai|mere boohe da jindra kharab aa|मेरे दरवाजे का ताला खराब है|ਮੇਰੇ ਬੂਹੇ ਦਾ ਜਿੰਦਾ ਖਰਾਬ ਹੈ|door lock\nwater supply is interrupted|pani ki aapurti band hai|paani di supply band aa|पानी की आपूर्ति बंद है|ਪਾਣੀ ਦੀ ਸਪਲਾਈ ਬੰਦ ਹੈ|water supply\n the washroom is not cleaned|shauchalay saaf nahi hua|gusalkhana saaf nahi hoya|शौचालय साफ नहीं हुआ|ਗੁਸਲਖਾਨਾ ਸਾਫ਼ ਨਹੀਂ ਹੋਇਆ|washroom cleaning\nmy ceiling is leaking|meri chhat se pani tapakta hai|meri chhat cho paani chonda aa|मेरी छत से पानी टपकता है|ਮੇਰੀ ਛੱਤ ਵਿੱਚੋਂ ਪਾਣੀ ਚੋਂਦਾ ਹੈ|ceiling leak\n the hostel lift is broken|chhatravas ki lift kharab hai|hostel di lift kharab aa|छात्रावास की लिफ्ट खराब है|ਹੋਸਟਲ ਦੀ ਲਿਫਟ ਖਰਾਬ ਹੈ|hostel lift",
+    "Mess & Food Services": " the mess food is cold|bhojan thanda hai|roti thandi aa|भोजन ठंडा है|ਰੋਟੀ ਠੰਡੀ ਹੈ|mess food\n the serving utensils are dirty|parosne ke bartan gande hain|parosan wale bhande gande ne|परोसने के बर्तन गंदे हैं|ਪਰੋਸਣ ਵਾਲੇ ਭਾਂਡੇ ਗੰਦੇ ਹਨ|serving utensils\nbreakfast runs out early|nashta jaldi khatam ho jata hai|nashta cheti muk janda aa|नाश्ता जल्दी खत्म हो जाता है|ਨਾਸ਼ਤਾ ਛੇਤੀ ਮੁੱਕ ਜਾਂਦਾ ਹੈ|breakfast\n the menu is not followed|bhojan suchi ka palan nahi hota|khane di soochi mutabak khana nahi milda|भोजन सूची का पालन नहीं होता|ਖਾਣੇ ਦੀ ਸੂਚੀ ਮੁਤਾਬਕ ਖਾਣਾ ਨਹੀਂ ਮਿਲਦਾ|mess menu\n the rice is undercooked|chawal kachche hain|chaul kacche ne|चावल कच्चे हैं|ਚੌਲ ਕੱਚੇ ਹਨ|rice\nvegetarian meals are unavailable|shakahari bhojan nahi milta|shakahari khana nahi milda|शाकाहारी भोजन नहीं मिलता|ਸ਼ਾਕਾਹਾਰੀ ਖਾਣਾ ਨਹੀਂ ਮਿਲਦਾ|vegetarian meals\n the dining hall is overcrowded|bhojan kaksh mein bahut bheed hai|khane wale haal vich bahut bheer aa|भोजन कक्ष में बहुत भीड़ है|ਖਾਣੇ ਵਾਲੇ ਹਾਲ ਵਿੱਚ ਬਹੁਤ ਭੀੜ ਹੈ|dining hall\n drinking water tastes strange|peene ke pani ka swad ajeeb hai|peen wale paani da swaad ajeeb aa|पीने के पानी का स्वाद अजीब है|ਪੀਣ ਵਾਲੇ ਪਾਣੀ ਦਾ ਸੁਆਦ ਅਜੀਬ ਹੈ|drinking water\nmeal portions are too small|khane ki matra bahut kam hai|khana bahut ghatt milda aa|खाने की मात्रा बहुत कम है|ਖਾਣਾ ਬਹੁਤ ਘੱਟ ਮਿਲਦਾ ਹੈ|meal portions\nfood allergy information is missing|khane se allergy ki jankari nahi hai|khane di allergy bare jaankari nahi aa|खाने से एलर्जी की जानकारी नहीं है|ਖਾਣੇ ਦੀ ਐਲਰਜੀ ਬਾਰੇ ਜਾਣਕਾਰੀ ਨਹੀਂ ਹੈ|food allergy information",
+    "IT Services": "campus Wi-Fi keeps disconnecting|parisar ka internet baar baar band hota hai|campus da internet vaar vaar band hunda aa|परिसर का इंटरनेट बार बार बंद होता है|ਕੈਂਪਸ ਦਾ ਇੰਟਰਨੈੱਟ ਵਾਰ ਵਾਰ ਬੰਦ ਹੁੰਦਾ ਹੈ|campus Wi-Fi\nmy student account is locked|mera chhatra khata band hai|mera vidyarthi khaata band aa|मेरा छात्र खाता बंद है|ਮੇਰਾ ਵਿਦਿਆਰਥੀ ਖਾਤਾ ਬੰਦ ਹੈ|student account\npassword reset does not work|gupt shabd badal nahi raha|password badalya nahi janda|गुप्त शब्द बदल नहीं रहा|ਪਾਸਵਰਡ ਬਦਲਿਆ ਨਹੀਂ ਜਾਂਦਾ|password reset\nmy university email is inaccessible|mera vishwavidyalay email nahi khulta|meri university email nahi khuldi|मेरा विश्वविद्यालय ईमेल नहीं खुलता|ਮੇਰੀ ਯੂਨੀਵਰਸਿਟੀ ਈਮੇਲ ਨਹੀਂ ਖੁੱਲ੍ਹਦੀ|university email\n the student portal crashes|chhatra portal baar baar band hota hai|student portal vaar vaar band hunda aa|छात्र पोर्टल बार बार बंद होता है|ਵਿਦਿਆਰਥੀ ਪੋਰਟਲ ਵਾਰ ਵਾਰ ਬੰਦ ਹੁੰਦਾ ਹੈ|student portal\ncomputer lab machines will not start|computer kaksh ke yantra chalu nahi hote|computer lab de yantra chalu nahi hunde|कंप्यूटर कक्ष के यंत्र चालू नहीं होते|ਕੰਪਿਊਟਰ ਲੈਬ ਦੇ ਯੰਤਰ ਚਾਲੂ ਨਹੀਂ ਹੁੰਦੇ|computer lab\nsoftware access is missing|software ki suvidha nahi mili|software di sahulat nahi mili|सॉफ्टवेयर की सुविधा नहीं मिली|ਸਾਫਟਵੇਅਰ ਦੀ ਸਹੂਲਤ ਨਹੀਂ ਮਿਲੀ|software access\nVPN connection fails|doorasth network nahi judta|VPN nahi jurda|दूरस्थ नेटवर्क नहीं जुड़ता|ਵੀਪੀਐਨ ਨਹੀਂ ਜੁੜਦਾ|VPN connection\nverification codes never arrive|satyapan sanket nahi aate|tasdeek de code nahi aunde|सत्यापन संकेत नहीं आते|ਤਸਦੀਕ ਦੇ ਕੋਡ ਨਹੀਂ ਆਉਂਦੇ|verification codes\nfile uploads keep failing|file jama nahi ho rahi|file jama nahi hundi|फाइल जमा नहीं हो रही|ਫਾਈਲ ਜਮ੍ਹਾਂ ਨਹੀਂ ਹੁੰਦੀ|file upload",
+    "Library": "my borrowed book cannot be renewed|udhar li kitab ki avadhi nahi badh rahi|udhaar layi kitab di miyaad nahi vadhdi|उधार ली किताब की अवधि नहीं बढ़ रही|ਉਧਾਰ ਲਈ ਕਿਤਾਬ ਦੀ ਮਿਆਦ ਨਹੀਂ ਵਧਦੀ|book renewal\nmy library fine is incorrect|pustakalay ka jurmana galat hai|library da jurmana galat aa|पुस्तकालय का जुर्माना गलत है|ਲਾਇਬ੍ਰੇਰੀ ਦਾ ਜੁਰਮਾਨਾ ਗਲਤ ਹੈ|library fine\n the catalogue shows unavailable books as available|suchi mein na milne wali kitaben uplabdh dikh rahi hain|soochi vich na mildian kitaban mildian disdian ne|सूची में न मिलने वाली किताबें उपलब्ध दिख रही हैं|ਸੂਚੀ ਵਿੱਚ ਨਾ ਮਿਲਦੀਆਂ ਕਿਤਾਬਾਂ ਮਿਲਦੀਆਂ ਦਿਸਦੀਆਂ ਹਨ|library catalogue\nmy reserved book was issued to someone else|meri aarakshit kitab kisi aur ko de di gayi|meri rakhi kitab kise hor nu de ditti|मेरी आरक्षित किताब किसी और को दे दी गई|ਮੇਰੀ ਰਾਖਵੀਂ ਕਿਤਾਬ ਕਿਸੇ ਹੋਰ ਨੂੰ ਦੇ ਦਿੱਤੀ|book reservation\njournal access is unavailable|shodh patrika nahi khul rahi|khoj patrika nahi khuldi|शोध पत्रिका नहीं खुल रही|ਖੋਜ ਪੱਤਰਿਕਾ ਨਹੀਂ ਖੁੱਲ੍ਹਦੀ|journal access\n the reading room is too noisy|vachan kaksh mein bahut shor hai|parhan wale kamre vich bahut raula aa|वाचन कक्ष में बहुत शोर है|ਪੜ੍ਹਨ ਵਾਲੇ ਕਮਰੇ ਵਿੱਚ ਬਹੁਤ ਰੌਲਾ ਹੈ|reading room\nmy returned book is still listed as borrowed|wapas ki kitab abhi bhi mere naam par hai|morhi kitab hale mere naa te aa|वापस की किताब अभी भी मेरे नाम पर है|ਮੋੜੀ ਕਿਤਾਬ ਹਾਲੇ ਮੇਰੇ ਨਾਂ ਤੇ ਹੈ|book return\nlibrary opening hours are too short|pustakalay bahut kam samay khulta hai|library bahut ghatt chir khuldi aa|पुस्तकालय बहुत कम समय खुलता है|ਲਾਇਬ੍ਰੇਰੀ ਬਹੁਤ ਘੱਟ ਚਿਰ ਖੁੱਲ੍ਹਦੀ ਹੈ|library hours\nrequired textbooks are missing|zaroori pathya pustaken nahi milti|lorindian kitaban nahi mildian|जरूरी पाठ्य पुस्तकें नहीं मिलतीं|ਲੋੜੀਂਦੀਆਂ ਕਿਤਾਬਾਂ ਨਹੀਂ ਮਿਲਦੀਆਂ|textbooks\nmy library card is inactive|mera pustakalay patra band hai|mera library card band aa|मेरा पुस्तकालय पत्र बंद है|ਮੇਰਾ ਲਾਇਬ੍ਰੇਰੀ ਕਾਰਡ ਬੰਦ ਹੈ|library card"
+  },
+  "language_order": [
+    "English",
+    "Hindi",
+    "Romanized Hindi",
+    "Hinglish",
+    "Punjabi",
+    "Romanized Punjabi",
+    "Punjabi-English"
+  ],
+  "frames": {
+    "English": [
+      "{x}. Could someone resolve this?",
+      "I need help: {x}.",
+      "{x}; this is affecting my studies.",
+      "I reported this earlier: {x}. No action yet.",
+      "Please look into this urgently. {x}."
+    ],
+    "Hindi": [
+      "{x}। कृपया समाधान करें।",
+      "मुझे सहायता चाहिए, {x}।",
+      "{x}। इससे मेरी पढ़ाई प्रभावित हो रही है।",
+      "पहले भी बताया था कि {x}। अभी तक समाधान नहीं हुआ।",
+      "कृपया जल्दी ध्यान दें। {x}।"
+    ],
+    "Romanized Hindi": [
+      "{x}. kripya samadhan karein.",
+      "mujhe sahayata chahiye, {x}.",
+      "{x}. isse meri padhai prabhavit ho rahi hai.",
+      "pehle bhi bataya tha ki {x}. abhi tak samadhan nahi hua.",
+      "kripya jaldi dhyan dein. {x}."
+    ],
+    "Hinglish": [
+      "{x}. Please resolve this issue.",
+      "{a} ke baare mein help chahiye: {x}.",
+      "{x}, this is affecting my studies.",
+      "I already reported this, lekin {x}.",
+      "Please check the {a}, {x}."
+    ],
+    "Punjabi": [
+      "{x}। ਕਿਰਪਾ ਕਰਕੇ ਹੱਲ ਕਰੋ।",
+      "ਮੈਨੂੰ ਮਦਦ ਚਾਹੀਦੀ ਹੈ, {x}।",
+      "{x}। ਇਸ ਨਾਲ ਮੇਰੀ ਪੜ੍ਹਾਈ ਪ੍ਰਭਾਵਿਤ ਹੋ ਰਹੀ ਹੈ।",
+      "ਪਹਿਲਾਂ ਵੀ ਦੱਸਿਆ ਸੀ ਕਿ {x}। ਹਾਲੇ ਹੱਲ ਨਹੀਂ ਹੋਇਆ।",
+      "ਕਿਰਪਾ ਕਰਕੇ ਛੇਤੀ ਧਿਆਨ ਦਿਓ। {x}।"
+    ],
+    "Romanized Punjabi": [
+      "{x}. kirpa karke hall karo.",
+      "mainu madad chahidi aa, {x}.",
+      "{x}. is naal meri parhai te asar pai reha aa.",
+      "pehlan vi dassya si ke {x}. hale hall nahi hoya.",
+      "kirpa karke cheti dhyaan deo. {x}."
+    ],
+    "Punjabi-English": [
+      "{x}. Please resolve this issue.",
+      "{a} ਬਾਰੇ ਮਦਦ ਚਾਹੀਦੀ ਹੈ: {x}।",
+      "{x}, this is affecting my studies.",
+      "I already reported this, ਪਰ {x}।",
+      "Please check the {a}, {x}."
+    ]
+  },
+  "punjabi_english_romanized_frame_overrides": [
+    "{x}. Please resolve this issue.",
+    "{a} bare madad chahidi aa: {x}.",
+    "{x}, this is affecting my studies.",
+    "I already reported this, par {x}.",
+    "Please check the {a}, {x}."
+  ],
+  "punjabi_english_gurmukhi_frame_overrides": [
+    "{x}। Please resolve this issue.",
+    "{a} ਬਾਰੇ ਮਦਦ ਚਾਹੀਦੀ ਹੈ: {x}।",
+    "{x}, this is affecting my studies.",
+    "I already reported this, ਪਰ {x}।",
+    "Please check the {a}, {x}।"
+  ]
+}

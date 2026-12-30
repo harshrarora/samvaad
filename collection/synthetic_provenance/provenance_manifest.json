@@ -1,0 +1,74 @@
+{
+  "documentation_recovered_on": "2026-12-30",
+  "evidence": "Generation code and user-visible requests retained in this conversation; previously uploaded frozen split manifest.",
+  "historical_model_id": null,
+  "historical_model_version": null,
+  "historical_generation_environment_versions": null,
+  "unknown_values_policy": "Null means unrecorded or unavailable, not zero and not a default.",
+  "datasets": [
+    {
+      "filename": "synthetic_punjabi_english.csv",
+      "original_rows": 3000,
+      "workflow": "AI-authored frames and slots, expanded using Python/Pandas in the assistant execution environment",
+      "generation_date_context": "2026-12-28 Asia/Kolkata (conversation context; no precise run timestamp)",
+      "api_model_call_in_generator": false,
+      "temperature": null,
+      "top_p": null,
+      "top_k": null,
+      "model_sampling_seed": null,
+      "row_shuffle": {
+        "operation": "pandas.DataFrame.sample(frac=1, random_state=551)",
+        "seed": 551
+      },
+      "construction": "15 blocks x 5 paired frames x 10 slots x 2 scripts x 2 surface forms",
+      "frame_groups": 75,
+      "external_rows_loaded_by_generator": false,
+      "replay_script": "replay_punjabi_english_3000.py",
+      "template_file": "templates/punjabi_english_3000.json"
+    },
+    {
+      "filename": "synthetic_punjabi_english_cleaned.csv",
+      "original_rows": 200,
+      "workflow": "Imported existing synthetic CSV from pre-restart work; original generation not recorded here",
+      "generation_date_context": null,
+      "api_model_call_in_generator": null,
+      "temperature": null,
+      "top_p": null,
+      "top_k": null,
+      "model_sampling_seed": null,
+      "row_shuffle": null,
+      "construction": null,
+      "recorded_groups_from_prior_inspection": 100,
+      "external_rows_loaded_by_generator": null,
+      "replay_script": null,
+      "template_file": null,
+      "source_metadata_claim_not_verified": "synthetic_ai_authored; SAMVAAD general Punjabi-English supplement v2"
+    },
+    {
+      "filename": "synthetic_university_grievances.csv",
+      "original_rows": 2800,
+      "workflow": "AI-authored scenarios and multilingual frames, expanded using Python/Pandas in the assistant execution environment",
+      "generation_date_context": "2026-12-28 Asia/Kolkata (conversation context; no precise run timestamp)",
+      "api_model_call_in_generator": false,
+      "temperature": null,
+      "top_p": null,
+      "top_k": null,
+      "model_sampling_seed": null,
+      "row_shuffle": {
+        "operation": "random.Random(551).shuffle(rows)",
+        "seed": 551
+      },
+      "construction": "8 departments x 10 scenarios x 7 language categories x 5 frames",
+      "scenario_groups": 80,
+      "external_rows_loaded_by_generator": false,
+      "replay_script": "replay_grievances_2800.py",
+      "template_file": "templates/grievances_2800.json"
+    }
+  ],
+  "human_verification_performed": false,
+  "original_generator_files_present": false,
+  "replay_wrappers_newly_written": true,
+  "original_csv_byte_identity_verified": false,
+  "no_project_data_modified": true,
+  "validation_report": "replay_validation.json"
+}

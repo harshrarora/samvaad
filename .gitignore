@@ -88,3 +88,6 @@ tmp/
 # ============================================================
 # End of SAMVAAD Git Ignore Configuration
 # ============================================================
+
+# Local notebook replay includes private texts and annotation evidence
+/replay-private/

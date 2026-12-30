@@ -26,7 +26,11 @@ def binary_cross_entropy_from_logits(Z: np.ndarray, Y: np.ndarray) -> float:
 def binary_cross_entropy(P: np.ndarray, Y: np.ndarray, eps: float = 1e-12) -> float:
     """Mean Binary Cross-Entropy from probabilities P in [0, 1]."""
     m = Y.shape[1]
-    P_clip = np.clip(P, eps, 1.0 - eps)
+    # float32 rounds 1 - 1e-12 to 1, giving 0 * log(0) for a perfect prediction.
+    if not 0 < eps < 0.5:
+        raise ValueError("eps must lie in (0, 0.5)")
+    bound = max(eps, np.finfo(np.float64).eps)
+    P_clip = np.clip(np.asarray(P, dtype=np.float64), bound, 1.0 - bound)
     return float(-np.sum(Y * np.log(P_clip) + (1.0 - Y) * np.log(1.0 - P_clip)) / m)
 
 
@@ -70,7 +74,10 @@ def regularization_penalty(
 
 def one_hot_encode(y: np.ndarray, num_classes: int, dtype: np.dtype = np.float64) -> np.ndarray:
     """Convert 1D integer class indices (m,) to column-major one-hot (C, m)."""
-    y_int = np.asarray(y, dtype=np.int64).ravel()
+    labels = np.asarray(y)
+    if labels.dtype.kind not in "biuf" or not np.isfinite(labels).all() or np.any(labels != np.floor(labels)):
+        raise ValueError("Class indices must be finite integers.")
+    y_int = labels.astype(np.int64, copy=False).ravel()
     if y_int.size > 0 and (np.min(y_int) < 0 or np.max(y_int) >= num_classes):
         raise ValueError(f"Class indices must be in [0, {num_classes - 1}].")
     Y = np.zeros((num_classes, y_int.size), dtype=dtype)

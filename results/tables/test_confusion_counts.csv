@@ -1,0 +1,2547 @@
+task,scope,model,actual,predicted,count
+language,task9,"KNN (euclidean, k=5)",English,English,158
+language,task9,"KNN (euclidean, k=5)",English,Hindi,0
+language,task9,"KNN (euclidean, k=5)",English,Romanized Hindi,4
+language,task9,"KNN (euclidean, k=5)",English,Hinglish,2
+language,task9,"KNN (euclidean, k=5)",English,Punjabi,0
+language,task9,"KNN (euclidean, k=5)",English,Romanized Punjabi,0
+language,task9,"KNN (euclidean, k=5)",English,Punjabi-English,0
+language,task9,"KNN (euclidean, k=5)",Hindi,English,0
+language,task9,"KNN (euclidean, k=5)",Hindi,Hindi,1927
+language,task9,"KNN (euclidean, k=5)",Hindi,Romanized Hindi,0
+language,task9,"KNN (euclidean, k=5)",Hindi,Hinglish,0
+language,task9,"KNN (euclidean, k=5)",Hindi,Punjabi,0
+language,task9,"KNN (euclidean, k=5)",Hindi,Romanized Punjabi,0
+language,task9,"KNN (euclidean, k=5)",Hindi,Punjabi-English,0
+language,task9,"KNN (euclidean, k=5)",Romanized Hindi,English,6
+language,task9,"KNN (euclidean, k=5)",Romanized Hindi,Hindi,0
+language,task9,"KNN (euclidean, k=5)",Romanized Hindi,Romanized Hindi,2036
+language,task9,"KNN (euclidean, k=5)",Romanized Hindi,Hinglish,121
+language,task9,"KNN (euclidean, k=5)",Romanized Hindi,Punjabi,0
+language,task9,"KNN (euclidean, k=5)",Romanized Hindi,Romanized Punjabi,54
+language,task9,"KNN (euclidean, k=5)",Romanized Hindi,Punjabi-English,0
+language,task9,"KNN (euclidean, k=5)",Hinglish,English,6
+language,task9,"KNN (euclidean, k=5)",Hinglish,Hindi,35
+language,task9,"KNN (euclidean, k=5)",Hinglish,Romanized Hindi,136
+language,task9,"KNN (euclidean, k=5)",Hinglish,Hinglish,3562
+language,task9,"KNN (euclidean, k=5)",Hinglish,Punjabi,0
+language,task9,"KNN (euclidean, k=5)",Hinglish,Romanized Punjabi,3
+language,task9,"KNN (euclidean, k=5)",Hinglish,Punjabi-English,0
+language,task9,"KNN (euclidean, k=5)",Punjabi,English,0
+language,task9,"KNN (euclidean, k=5)",Punjabi,Hindi,0
+language,task9,"KNN (euclidean, k=5)",Punjabi,Romanized Hindi,0
+language,task9,"KNN (euclidean, k=5)",Punjabi,Hinglish,0
+language,task9,"KNN (euclidean, k=5)",Punjabi,Punjabi,1961
+language,task9,"KNN (euclidean, k=5)",Punjabi,Romanized Punjabi,0
+language,task9,"KNN (euclidean, k=5)",Punjabi,Punjabi-English,0
+language,task9,"KNN (euclidean, k=5)",Romanized Punjabi,English,5
+language,task9,"KNN (euclidean, k=5)",Romanized Punjabi,Hindi,0
+language,task9,"KNN (euclidean, k=5)",Romanized Punjabi,Romanized Hindi,113
+language,task9,"KNN (euclidean, k=5)",Romanized Punjabi,Hinglish,5
+language,task9,"KNN (euclidean, k=5)",Romanized Punjabi,Punjabi,0
+language,task9,"KNN (euclidean, k=5)",Romanized Punjabi,Romanized Punjabi,1864
+language,task9,"KNN (euclidean, k=5)",Romanized Punjabi,Punjabi-English,1
+language,task9,"KNN (euclidean, k=5)",Punjabi-English,English,2
+language,task9,"KNN (euclidean, k=5)",Punjabi-English,Hindi,0
+language,task9,"KNN (euclidean, k=5)",Punjabi-English,Romanized Hindi,13
+language,task9,"KNN (euclidean, k=5)",Punjabi-English,Hinglish,3
+language,task9,"KNN (euclidean, k=5)",Punjabi-English,Punjabi,7
+language,task9,"KNN (euclidean, k=5)",Punjabi-English,Romanized Punjabi,108
+language,task9,"KNN (euclidean, k=5)",Punjabi-English,Punjabi-English,507
+language,task9,Decision Tree (d=25),English,English,115
+language,task9,Decision Tree (d=25),English,Hindi,0
+language,task9,Decision Tree (d=25),English,Romanized Hindi,32
+language,task9,Decision Tree (d=25),English,Hinglish,12
+language,task9,Decision Tree (d=25),English,Punjabi,0
+language,task9,Decision Tree (d=25),English,Romanized Punjabi,5
+language,task9,Decision Tree (d=25),English,Punjabi-English,0
+language,task9,Decision Tree (d=25),Hindi,English,0
+language,task9,Decision Tree (d=25),Hindi,Hindi,1927
+language,task9,Decision Tree (d=25),Hindi,Romanized Hindi,0
+language,task9,Decision Tree (d=25),Hindi,Hinglish,0
+language,task9,Decision Tree (d=25),Hindi,Punjabi,0
+language,task9,Decision Tree (d=25),Hindi,Romanized Punjabi,0
+language,task9,Decision Tree (d=25),Hindi,Punjabi-English,0
+language,task9,Decision Tree (d=25),Romanized Hindi,English,7
+language,task9,Decision Tree (d=25),Romanized Hindi,Hindi,0
+language,task9,Decision Tree (d=25),Romanized Hindi,Romanized Hindi,1969
+language,task9,Decision Tree (d=25),Romanized Hindi,Hinglish,124
+language,task9,Decision Tree (d=25),Romanized Hindi,Punjabi,0
+language,task9,Decision Tree (d=25),Romanized Hindi,Romanized Punjabi,107
+language,task9,Decision Tree (d=25),Romanized Hindi,Punjabi-English,10
+language,task9,Decision Tree (d=25),Hinglish,English,6
+language,task9,Decision Tree (d=25),Hinglish,Hindi,1
+language,task9,Decision Tree (d=25),Hinglish,Romanized Hindi,139
+language,task9,Decision Tree (d=25),Hinglish,Hinglish,3584
+language,task9,Decision Tree (d=25),Hinglish,Punjabi,0
+language,task9,Decision Tree (d=25),Hinglish,Romanized Punjabi,9
+language,task9,Decision Tree (d=25),Hinglish,Punjabi-English,3
+language,task9,Decision Tree (d=25),Punjabi,English,0
+language,task9,Decision Tree (d=25),Punjabi,Hindi,0
+language,task9,Decision Tree (d=25),Punjabi,Romanized Hindi,0
+language,task9,Decision Tree (d=25),Punjabi,Hinglish,0
+language,task9,Decision Tree (d=25),Punjabi,Punjabi,1961
+language,task9,Decision Tree (d=25),Punjabi,Romanized Punjabi,0
+language,task9,Decision Tree (d=25),Punjabi,Punjabi-English,0
+language,task9,Decision Tree (d=25),Romanized Punjabi,English,10
+language,task9,Decision Tree (d=25),Romanized Punjabi,Hindi,0
+language,task9,Decision Tree (d=25),Romanized Punjabi,Romanized Hindi,182
+language,task9,Decision Tree (d=25),Romanized Punjabi,Hinglish,12
+language,task9,Decision Tree (d=25),Romanized Punjabi,Punjabi,0
+language,task9,Decision Tree (d=25),Romanized Punjabi,Romanized Punjabi,1779
+language,task9,Decision Tree (d=25),Romanized Punjabi,Punjabi-English,5
+language,task9,Decision Tree (d=25),Punjabi-English,English,2
+language,task9,Decision Tree (d=25),Punjabi-English,Hindi,0
+language,task9,Decision Tree (d=25),Punjabi-English,Romanized Hindi,75
+language,task9,Decision Tree (d=25),Punjabi-English,Hinglish,9
+language,task9,Decision Tree (d=25),Punjabi-English,Punjabi,0
+language,task9,Decision Tree (d=25),Punjabi-English,Romanized Punjabi,71
+language,task9,Decision Tree (d=25),Punjabi-English,Punjabi-English,483
+language,task9,"Random Forest (100, d=25)",English,English,100
+language,task9,"Random Forest (100, d=25)",English,Hindi,0
+language,task9,"Random Forest (100, d=25)",English,Romanized Hindi,57
+language,task9,"Random Forest (100, d=25)",English,Hinglish,2
+language,task9,"Random Forest (100, d=25)",English,Punjabi,0
+language,task9,"Random Forest (100, d=25)",English,Romanized Punjabi,5
+language,task9,"Random Forest (100, d=25)",English,Punjabi-English,0
+language,task9,"Random Forest (100, d=25)",Hindi,English,0
+language,task9,"Random Forest (100, d=25)",Hindi,Hindi,1927
+language,task9,"Random Forest (100, d=25)",Hindi,Romanized Hindi,0
+language,task9,"Random Forest (100, d=25)",Hindi,Hinglish,0
+language,task9,"Random Forest (100, d=25)",Hindi,Punjabi,0
+language,task9,"Random Forest (100, d=25)",Hindi,Romanized Punjabi,0
+language,task9,"Random Forest (100, d=25)",Hindi,Punjabi-English,0
+language,task9,"Random Forest (100, d=25)",Romanized Hindi,English,0
+language,task9,"Random Forest (100, d=25)",Romanized Hindi,Hindi,0
+language,task9,"Random Forest (100, d=25)",Romanized Hindi,Romanized Hindi,2194
+language,task9,"Random Forest (100, d=25)",Romanized Hindi,Hinglish,14
+language,task9,"Random Forest (100, d=25)",Romanized Hindi,Punjabi,0
+language,task9,"Random Forest (100, d=25)",Romanized Hindi,Romanized Punjabi,9
+language,task9,"Random Forest (100, d=25)",Romanized Hindi,Punjabi-English,0
+language,task9,"Random Forest (100, d=25)",Hinglish,English,1
+language,task9,"Random Forest (100, d=25)",Hinglish,Hindi,5
+language,task9,"Random Forest (100, d=25)",Hinglish,Romanized Hindi,298
+language,task9,"Random Forest (100, d=25)",Hinglish,Hinglish,3434
+language,task9,"Random Forest (100, d=25)",Hinglish,Punjabi,0
+language,task9,"Random Forest (100, d=25)",Hinglish,Romanized Punjabi,4
+language,task9,"Random Forest (100, d=25)",Hinglish,Punjabi-English,0
+language,task9,"Random Forest (100, d=25)",Punjabi,English,0
+language,task9,"Random Forest (100, d=25)",Punjabi,Hindi,0
+language,task9,"Random Forest (100, d=25)",Punjabi,Romanized Hindi,0
+language,task9,"Random Forest (100, d=25)",Punjabi,Hinglish,0
+language,task9,"Random Forest (100, d=25)",Punjabi,Punjabi,1961
+language,task9,"Random Forest (100, d=25)",Punjabi,Romanized Punjabi,0
+language,task9,"Random Forest (100, d=25)",Punjabi,Punjabi-English,0
+language,task9,"Random Forest (100, d=25)",Romanized Punjabi,English,0
+language,task9,"Random Forest (100, d=25)",Romanized Punjabi,Hindi,0
+language,task9,"Random Forest (100, d=25)",Romanized Punjabi,Romanized Hindi,177
+language,task9,"Random Forest (100, d=25)",Romanized Punjabi,Hinglish,0
+language,task9,"Random Forest (100, d=25)",Romanized Punjabi,Punjabi,0
+language,task9,"Random Forest (100, d=25)",Romanized Punjabi,Romanized Punjabi,1811
+language,task9,"Random Forest (100, d=25)",Romanized Punjabi,Punjabi-English,0
+language,task9,"Random Forest (100, d=25)",Punjabi-English,English,0
+language,task9,"Random Forest (100, d=25)",Punjabi-English,Hindi,0
+language,task9,"Random Forest (100, d=25)",Punjabi-English,Romanized Hindi,77
+language,task9,"Random Forest (100, d=25)",Punjabi-English,Hinglish,0
+language,task9,"Random Forest (100, d=25)",Punjabi-English,Punjabi,13
+language,task9,"Random Forest (100, d=25)",Punjabi-English,Romanized Punjabi,60
+language,task9,"Random Forest (100, d=25)",Punjabi-English,Punjabi-English,490
+language,task9,Naive Bayes (MultinomialNB),English,English,162
+language,task9,Naive Bayes (MultinomialNB),English,Hindi,0
+language,task9,Naive Bayes (MultinomialNB),English,Romanized Hindi,2
+language,task9,Naive Bayes (MultinomialNB),English,Hinglish,0
+language,task9,Naive Bayes (MultinomialNB),English,Punjabi,0
+language,task9,Naive Bayes (MultinomialNB),English,Romanized Punjabi,0
+language,task9,Naive Bayes (MultinomialNB),English,Punjabi-English,0
+language,task9,Naive Bayes (MultinomialNB),Hindi,English,0
+language,task9,Naive Bayes (MultinomialNB),Hindi,Hindi,1918
+language,task9,Naive Bayes (MultinomialNB),Hindi,Romanized Hindi,0
+language,task9,Naive Bayes (MultinomialNB),Hindi,Hinglish,9
+language,task9,Naive Bayes (MultinomialNB),Hindi,Punjabi,0
+language,task9,Naive Bayes (MultinomialNB),Hindi,Romanized Punjabi,0
+language,task9,Naive Bayes (MultinomialNB),Hindi,Punjabi-English,0
+language,task9,Naive Bayes (MultinomialNB),Romanized Hindi,English,15
+language,task9,Naive Bayes (MultinomialNB),Romanized Hindi,Hindi,0
+language,task9,Naive Bayes (MultinomialNB),Romanized Hindi,Romanized Hindi,2147
+language,task9,Naive Bayes (MultinomialNB),Romanized Hindi,Hinglish,2
+language,task9,Naive Bayes (MultinomialNB),Romanized Hindi,Punjabi,0
+language,task9,Naive Bayes (MultinomialNB),Romanized Hindi,Romanized Punjabi,53
+language,task9,Naive Bayes (MultinomialNB),Romanized Hindi,Punjabi-English,0
+language,task9,Naive Bayes (MultinomialNB),Hinglish,English,8
+language,task9,Naive Bayes (MultinomialNB),Hinglish,Hindi,23
+language,task9,Naive Bayes (MultinomialNB),Hinglish,Romanized Hindi,595
+language,task9,Naive Bayes (MultinomialNB),Hinglish,Hinglish,3116
+language,task9,Naive Bayes (MultinomialNB),Hinglish,Punjabi,0
+language,task9,Naive Bayes (MultinomialNB),Hinglish,Romanized Punjabi,0
+language,task9,Naive Bayes (MultinomialNB),Hinglish,Punjabi-English,0
+language,task9,Naive Bayes (MultinomialNB),Punjabi,English,0
+language,task9,Naive Bayes (MultinomialNB),Punjabi,Hindi,0
+language,task9,Naive Bayes (MultinomialNB),Punjabi,Romanized Hindi,0
+language,task9,Naive Bayes (MultinomialNB),Punjabi,Hinglish,0
+language,task9,Naive Bayes (MultinomialNB),Punjabi,Punjabi,1961
+language,task9,Naive Bayes (MultinomialNB),Punjabi,Romanized Punjabi,0
+language,task9,Naive Bayes (MultinomialNB),Punjabi,Punjabi-English,0
+language,task9,Naive Bayes (MultinomialNB),Romanized Punjabi,English,11
+language,task9,Naive Bayes (MultinomialNB),Romanized Punjabi,Hindi,0
+language,task9,Naive Bayes (MultinomialNB),Romanized Punjabi,Romanized Hindi,41
+language,task9,Naive Bayes (MultinomialNB),Romanized Punjabi,Hinglish,1
+language,task9,Naive Bayes (MultinomialNB),Romanized Punjabi,Punjabi,0
+language,task9,Naive Bayes (MultinomialNB),Romanized Punjabi,Romanized Punjabi,1934
+language,task9,Naive Bayes (MultinomialNB),Romanized Punjabi,Punjabi-English,1
+language,task9,Naive Bayes (MultinomialNB),Punjabi-English,English,3
+language,task9,Naive Bayes (MultinomialNB),Punjabi-English,Hindi,0
+language,task9,Naive Bayes (MultinomialNB),Punjabi-English,Romanized Hindi,1
+language,task9,Naive Bayes (MultinomialNB),Punjabi-English,Hinglish,0
+language,task9,Naive Bayes (MultinomialNB),Punjabi-English,Punjabi,1
+language,task9,Naive Bayes (MultinomialNB),Punjabi-English,Romanized Punjabi,33
+language,task9,Naive Bayes (MultinomialNB),Punjabi-English,Punjabi-English,602
+language,task9,Logistic Regression (bal),English,English,160
+language,task9,Logistic Regression (bal),English,Hindi,0
+language,task9,Logistic Regression (bal),English,Romanized Hindi,3
+language,task9,Logistic Regression (bal),English,Hinglish,1
+language,task9,Logistic Regression (bal),English,Punjabi,0
+language,task9,Logistic Regression (bal),English,Romanized Punjabi,0
+language,task9,Logistic Regression (bal),English,Punjabi-English,0
+language,task9,Logistic Regression (bal),Hindi,English,0
+language,task9,Logistic Regression (bal),Hindi,Hindi,1927
+language,task9,Logistic Regression (bal),Hindi,Romanized Hindi,0
+language,task9,Logistic Regression (bal),Hindi,Hinglish,0
+language,task9,Logistic Regression (bal),Hindi,Punjabi,0
+language,task9,Logistic Regression (bal),Hindi,Romanized Punjabi,0
+language,task9,Logistic Regression (bal),Hindi,Punjabi-English,0
+language,task9,Logistic Regression (bal),Romanized Hindi,English,5
+language,task9,Logistic Regression (bal),Romanized Hindi,Hindi,0
+language,task9,Logistic Regression (bal),Romanized Hindi,Romanized Hindi,2127
+language,task9,Logistic Regression (bal),Romanized Hindi,Hinglish,39
+language,task9,Logistic Regression (bal),Romanized Hindi,Punjabi,0
+language,task9,Logistic Regression (bal),Romanized Hindi,Romanized Punjabi,46
+language,task9,Logistic Regression (bal),Romanized Hindi,Punjabi-English,0
+language,task9,Logistic Regression (bal),Hinglish,English,4
+language,task9,Logistic Regression (bal),Hinglish,Hindi,27
+language,task9,Logistic Regression (bal),Hinglish,Romanized Hindi,130
+language,task9,Logistic Regression (bal),Hinglish,Hinglish,3581
+language,task9,Logistic Regression (bal),Hinglish,Punjabi,0
+language,task9,Logistic Regression (bal),Hinglish,Romanized Punjabi,0
+language,task9,Logistic Regression (bal),Hinglish,Punjabi-English,0
+language,task9,Logistic Regression (bal),Punjabi,English,0
+language,task9,Logistic Regression (bal),Punjabi,Hindi,0
+language,task9,Logistic Regression (bal),Punjabi,Romanized Hindi,0
+language,task9,Logistic Regression (bal),Punjabi,Hinglish,0
+language,task9,Logistic Regression (bal),Punjabi,Punjabi,1961
+language,task9,Logistic Regression (bal),Punjabi,Romanized Punjabi,0
+language,task9,Logistic Regression (bal),Punjabi,Punjabi-English,0
+language,task9,Logistic Regression (bal),Romanized Punjabi,English,5
+language,task9,Logistic Regression (bal),Romanized Punjabi,Hindi,0
+language,task9,Logistic Regression (bal),Romanized Punjabi,Romanized Hindi,63
+language,task9,Logistic Regression (bal),Romanized Punjabi,Hinglish,1
+language,task9,Logistic Regression (bal),Romanized Punjabi,Punjabi,0
+language,task9,Logistic Regression (bal),Romanized Punjabi,Romanized Punjabi,1918
+language,task9,Logistic Regression (bal),Romanized Punjabi,Punjabi-English,1
+language,task9,Logistic Regression (bal),Punjabi-English,English,1
+language,task9,Logistic Regression (bal),Punjabi-English,Hindi,0
+language,task9,Logistic Regression (bal),Punjabi-English,Romanized Hindi,6
+language,task9,Logistic Regression (bal),Punjabi-English,Hinglish,0
+language,task9,Logistic Regression (bal),Punjabi-English,Punjabi,4
+language,task9,Logistic Regression (bal),Punjabi-English,Romanized Punjabi,36
+language,task9,Logistic Regression (bal),Punjabi-English,Punjabi-English,593
+language,task9,SVM (Calibrated LinearSVC),English,English,156
+language,task9,SVM (Calibrated LinearSVC),English,Hindi,0
+language,task9,SVM (Calibrated LinearSVC),English,Romanized Hindi,2
+language,task9,SVM (Calibrated LinearSVC),English,Hinglish,5
+language,task9,SVM (Calibrated LinearSVC),English,Punjabi,0
+language,task9,SVM (Calibrated LinearSVC),English,Romanized Punjabi,1
+language,task9,SVM (Calibrated LinearSVC),English,Punjabi-English,0
+language,task9,SVM (Calibrated LinearSVC),Hindi,English,0
+language,task9,SVM (Calibrated LinearSVC),Hindi,Hindi,1927
+language,task9,SVM (Calibrated LinearSVC),Hindi,Romanized Hindi,0
+language,task9,SVM (Calibrated LinearSVC),Hindi,Hinglish,0
+language,task9,SVM (Calibrated LinearSVC),Hindi,Punjabi,0
+language,task9,SVM (Calibrated LinearSVC),Hindi,Romanized Punjabi,0
+language,task9,SVM (Calibrated LinearSVC),Hindi,Punjabi-English,0
+language,task9,SVM (Calibrated LinearSVC),Romanized Hindi,English,2
+language,task9,SVM (Calibrated LinearSVC),Romanized Hindi,Hindi,0
+language,task9,SVM (Calibrated LinearSVC),Romanized Hindi,Romanized Hindi,2104
+language,task9,SVM (Calibrated LinearSVC),Romanized Hindi,Hinglish,69
+language,task9,SVM (Calibrated LinearSVC),Romanized Hindi,Punjabi,0
+language,task9,SVM (Calibrated LinearSVC),Romanized Hindi,Romanized Punjabi,42
+language,task9,SVM (Calibrated LinearSVC),Romanized Hindi,Punjabi-English,0
+language,task9,SVM (Calibrated LinearSVC),Hinglish,English,0
+language,task9,SVM (Calibrated LinearSVC),Hinglish,Hindi,10
+language,task9,SVM (Calibrated LinearSVC),Hinglish,Romanized Hindi,63
+language,task9,SVM (Calibrated LinearSVC),Hinglish,Hinglish,3668
+language,task9,SVM (Calibrated LinearSVC),Hinglish,Punjabi,0
+language,task9,SVM (Calibrated LinearSVC),Hinglish,Romanized Punjabi,1
+language,task9,SVM (Calibrated LinearSVC),Hinglish,Punjabi-English,0
+language,task9,SVM (Calibrated LinearSVC),Punjabi,English,0
+language,task9,SVM (Calibrated LinearSVC),Punjabi,Hindi,0
+language,task9,SVM (Calibrated LinearSVC),Punjabi,Romanized Hindi,0
+language,task9,SVM (Calibrated LinearSVC),Punjabi,Hinglish,0
+language,task9,SVM (Calibrated LinearSVC),Punjabi,Punjabi,1961
+language,task9,SVM (Calibrated LinearSVC),Punjabi,Romanized Punjabi,0
+language,task9,SVM (Calibrated LinearSVC),Punjabi,Punjabi-English,0
+language,task9,SVM (Calibrated LinearSVC),Romanized Punjabi,English,3
+language,task9,SVM (Calibrated LinearSVC),Romanized Punjabi,Hindi,0
+language,task9,SVM (Calibrated LinearSVC),Romanized Punjabi,Romanized Hindi,67
+language,task9,SVM (Calibrated LinearSVC),Romanized Punjabi,Hinglish,2
+language,task9,SVM (Calibrated LinearSVC),Romanized Punjabi,Punjabi,0
+language,task9,SVM (Calibrated LinearSVC),Romanized Punjabi,Romanized Punjabi,1916
+language,task9,SVM (Calibrated LinearSVC),Romanized Punjabi,Punjabi-English,0
+language,task9,SVM (Calibrated LinearSVC),Punjabi-English,English,0
+language,task9,SVM (Calibrated LinearSVC),Punjabi-English,Hindi,0
+language,task9,SVM (Calibrated LinearSVC),Punjabi-English,Romanized Hindi,11
+language,task9,SVM (Calibrated LinearSVC),Punjabi-English,Hinglish,0
+language,task9,SVM (Calibrated LinearSVC),Punjabi-English,Punjabi,4
+language,task9,SVM (Calibrated LinearSVC),Punjabi-English,Romanized Punjabi,48
+language,task9,SVM (Calibrated LinearSVC),Punjabi-English,Punjabi-English,577
+language,task9,DNN - batch_gd,English,English,0
+language,task9,DNN - batch_gd,English,Hindi,0
+language,task9,DNN - batch_gd,English,Romanized Hindi,0
+language,task9,DNN - batch_gd,English,Hinglish,0
+language,task9,DNN - batch_gd,English,Punjabi,0
+language,task9,DNN - batch_gd,English,Romanized Punjabi,164
+language,task9,DNN - batch_gd,English,Punjabi-English,0
+language,task9,DNN - batch_gd,Hindi,English,0
+language,task9,DNN - batch_gd,Hindi,Hindi,29
+language,task9,DNN - batch_gd,Hindi,Romanized Hindi,0
+language,task9,DNN - batch_gd,Hindi,Hinglish,1898
+language,task9,DNN - batch_gd,Hindi,Punjabi,0
+language,task9,DNN - batch_gd,Hindi,Romanized Punjabi,0
+language,task9,DNN - batch_gd,Hindi,Punjabi-English,0
+language,task9,DNN - batch_gd,Romanized Hindi,English,0
+language,task9,DNN - batch_gd,Romanized Hindi,Hindi,0
+language,task9,DNN - batch_gd,Romanized Hindi,Romanized Hindi,342
+language,task9,DNN - batch_gd,Romanized Hindi,Hinglish,0
+language,task9,DNN - batch_gd,Romanized Hindi,Punjabi,0
+language,task9,DNN - batch_gd,Romanized Hindi,Romanized Punjabi,1875
+language,task9,DNN - batch_gd,Romanized Hindi,Punjabi-English,0
+language,task9,DNN - batch_gd,Hinglish,English,0
+language,task9,DNN - batch_gd,Hinglish,Hindi,0
+language,task9,DNN - batch_gd,Hinglish,Romanized Hindi,11
+language,task9,DNN - batch_gd,Hinglish,Hinglish,3109
+language,task9,DNN - batch_gd,Hinglish,Punjabi,0
+language,task9,DNN - batch_gd,Hinglish,Romanized Punjabi,622
+language,task9,DNN - batch_gd,Hinglish,Punjabi-English,0
+language,task9,DNN - batch_gd,Punjabi,English,0
+language,task9,DNN - batch_gd,Punjabi,Hindi,0
+language,task9,DNN - batch_gd,Punjabi,Romanized Hindi,0
+language,task9,DNN - batch_gd,Punjabi,Hinglish,0
+language,task9,DNN - batch_gd,Punjabi,Punjabi,1961
+language,task9,DNN - batch_gd,Punjabi,Romanized Punjabi,0
+language,task9,DNN - batch_gd,Punjabi,Punjabi-English,0
+language,task9,DNN - batch_gd,Romanized Punjabi,English,0
+language,task9,DNN - batch_gd,Romanized Punjabi,Hindi,0
+language,task9,DNN - batch_gd,Romanized Punjabi,Romanized Hindi,0
+language,task9,DNN - batch_gd,Romanized Punjabi,Hinglish,0
+language,task9,DNN - batch_gd,Romanized Punjabi,Punjabi,0
+language,task9,DNN - batch_gd,Romanized Punjabi,Romanized Punjabi,1988
+language,task9,DNN - batch_gd,Romanized Punjabi,Punjabi-English,0
+language,task9,DNN - batch_gd,Punjabi-English,English,0
+language,task9,DNN - batch_gd,Punjabi-English,Hindi,0
+language,task9,DNN - batch_gd,Punjabi-English,Romanized Hindi,0
+language,task9,DNN - batch_gd,Punjabi-English,Hinglish,98
+language,task9,DNN - batch_gd,Punjabi-English,Punjabi,103
+language,task9,DNN - batch_gd,Punjabi-English,Romanized Punjabi,438
+language,task9,DNN - batch_gd,Punjabi-English,Punjabi-English,1
+language,task9,DNN - sgd,English,English,129
+language,task9,DNN - sgd,English,Hindi,0
+language,task9,DNN - sgd,English,Romanized Hindi,1
+language,task9,DNN - sgd,English,Hinglish,16
+language,task9,DNN - sgd,English,Punjabi,0
+language,task9,DNN - sgd,English,Romanized Punjabi,15
+language,task9,DNN - sgd,English,Punjabi-English,3
+language,task9,DNN - sgd,Hindi,English,0
+language,task9,DNN - sgd,Hindi,Hindi,1927
+language,task9,DNN - sgd,Hindi,Romanized Hindi,0
+language,task9,DNN - sgd,Hindi,Hinglish,0
+language,task9,DNN - sgd,Hindi,Punjabi,0
+language,task9,DNN - sgd,Hindi,Romanized Punjabi,0
+language,task9,DNN - sgd,Hindi,Punjabi-English,0
+language,task9,DNN - sgd,Romanized Hindi,English,5
+language,task9,DNN - sgd,Romanized Hindi,Hindi,0
+language,task9,DNN - sgd,Romanized Hindi,Romanized Hindi,1807
+language,task9,DNN - sgd,Romanized Hindi,Hinglish,259
+language,task9,DNN - sgd,Romanized Hindi,Punjabi,0
+language,task9,DNN - sgd,Romanized Hindi,Romanized Punjabi,131
+language,task9,DNN - sgd,Romanized Hindi,Punjabi-English,15
+language,task9,DNN - sgd,Hinglish,English,0
+language,task9,DNN - sgd,Hinglish,Hindi,42
+language,task9,DNN - sgd,Hinglish,Romanized Hindi,20
+language,task9,DNN - sgd,Hinglish,Hinglish,3678
+language,task9,DNN - sgd,Hinglish,Punjabi,0
+language,task9,DNN - sgd,Hinglish,Romanized Punjabi,2
+language,task9,DNN - sgd,Hinglish,Punjabi-English,0
+language,task9,DNN - sgd,Punjabi,English,0
+language,task9,DNN - sgd,Punjabi,Hindi,0
+language,task9,DNN - sgd,Punjabi,Romanized Hindi,0
+language,task9,DNN - sgd,Punjabi,Hinglish,0
+language,task9,DNN - sgd,Punjabi,Punjabi,1961
+language,task9,DNN - sgd,Punjabi,Romanized Punjabi,0
+language,task9,DNN - sgd,Punjabi,Punjabi-English,0
+language,task9,DNN - sgd,Romanized Punjabi,English,4
+language,task9,DNN - sgd,Romanized Punjabi,Hindi,0
+language,task9,DNN - sgd,Romanized Punjabi,Romanized Hindi,16
+language,task9,DNN - sgd,Romanized Punjabi,Hinglish,5
+language,task9,DNN - sgd,Romanized Punjabi,Punjabi,0
+language,task9,DNN - sgd,Romanized Punjabi,Romanized Punjabi,1946
+language,task9,DNN - sgd,Romanized Punjabi,Punjabi-English,17
+language,task9,DNN - sgd,Punjabi-English,English,2
+language,task9,DNN - sgd,Punjabi-English,Hindi,0
+language,task9,DNN - sgd,Punjabi-English,Romanized Hindi,0
+language,task9,DNN - sgd,Punjabi-English,Hinglish,0
+language,task9,DNN - sgd,Punjabi-English,Punjabi,6
+language,task9,DNN - sgd,Punjabi-English,Romanized Punjabi,48
+language,task9,DNN - sgd,Punjabi-English,Punjabi-English,584
+language,task9,DNN - mini_batch_gd,English,English,132
+language,task9,DNN - mini_batch_gd,English,Hindi,0
+language,task9,DNN - mini_batch_gd,English,Romanized Hindi,7
+language,task9,DNN - mini_batch_gd,English,Hinglish,2
+language,task9,DNN - mini_batch_gd,English,Punjabi,0
+language,task9,DNN - mini_batch_gd,English,Romanized Punjabi,23
+language,task9,DNN - mini_batch_gd,English,Punjabi-English,0
+language,task9,DNN - mini_batch_gd,Hindi,English,0
+language,task9,DNN - mini_batch_gd,Hindi,Hindi,1927
+language,task9,DNN - mini_batch_gd,Hindi,Romanized Hindi,0
+language,task9,DNN - mini_batch_gd,Hindi,Hinglish,0
+language,task9,DNN - mini_batch_gd,Hindi,Punjabi,0
+language,task9,DNN - mini_batch_gd,Hindi,Romanized Punjabi,0
+language,task9,DNN - mini_batch_gd,Hindi,Punjabi-English,0
+language,task9,DNN - mini_batch_gd,Romanized Hindi,English,5
+language,task9,DNN - mini_batch_gd,Romanized Hindi,Hindi,0
+language,task9,DNN - mini_batch_gd,Romanized Hindi,Romanized Hindi,2056
+language,task9,DNN - mini_batch_gd,Romanized Hindi,Hinglish,57
+language,task9,DNN - mini_batch_gd,Romanized Hindi,Punjabi,0
+language,task9,DNN - mini_batch_gd,Romanized Hindi,Romanized Punjabi,97
+language,task9,DNN - mini_batch_gd,Romanized Hindi,Punjabi-English,2
+language,task9,DNN - mini_batch_gd,Hinglish,English,1
+language,task9,DNN - mini_batch_gd,Hinglish,Hindi,18
+language,task9,DNN - mini_batch_gd,Hinglish,Romanized Hindi,165
+language,task9,DNN - mini_batch_gd,Hinglish,Hinglish,3557
+language,task9,DNN - mini_batch_gd,Hinglish,Punjabi,0
+language,task9,DNN - mini_batch_gd,Hinglish,Romanized Punjabi,0
+language,task9,DNN - mini_batch_gd,Hinglish,Punjabi-English,1
+language,task9,DNN - mini_batch_gd,Punjabi,English,0
+language,task9,DNN - mini_batch_gd,Punjabi,Hindi,0
+language,task9,DNN - mini_batch_gd,Punjabi,Romanized Hindi,0
+language,task9,DNN - mini_batch_gd,Punjabi,Hinglish,0
+language,task9,DNN - mini_batch_gd,Punjabi,Punjabi,1961
+language,task9,DNN - mini_batch_gd,Punjabi,Romanized Punjabi,0
+language,task9,DNN - mini_batch_gd,Punjabi,Punjabi-English,0
+language,task9,DNN - mini_batch_gd,Romanized Punjabi,English,2
+language,task9,DNN - mini_batch_gd,Romanized Punjabi,Hindi,0
+language,task9,DNN - mini_batch_gd,Romanized Punjabi,Romanized Hindi,31
+language,task9,DNN - mini_batch_gd,Romanized Punjabi,Hinglish,0
+language,task9,DNN - mini_batch_gd,Romanized Punjabi,Punjabi,0
+language,task9,DNN - mini_batch_gd,Romanized Punjabi,Romanized Punjabi,1954
+language,task9,DNN - mini_batch_gd,Romanized Punjabi,Punjabi-English,1
+language,task9,DNN - mini_batch_gd,Punjabi-English,English,2
+language,task9,DNN - mini_batch_gd,Punjabi-English,Hindi,0
+language,task9,DNN - mini_batch_gd,Punjabi-English,Romanized Hindi,0
+language,task9,DNN - mini_batch_gd,Punjabi-English,Hinglish,0
+language,task9,DNN - mini_batch_gd,Punjabi-English,Punjabi,6
+language,task9,DNN - mini_batch_gd,Punjabi-English,Romanized Punjabi,60
+language,task9,DNN - mini_batch_gd,Punjabi-English,Punjabi-English,572
+language,task9,DNN - momentum,English,English,125
+language,task9,DNN - momentum,English,Hindi,0
+language,task9,DNN - momentum,English,Romanized Hindi,17
+language,task9,DNN - momentum,English,Hinglish,5
+language,task9,DNN - momentum,English,Punjabi,0
+language,task9,DNN - momentum,English,Romanized Punjabi,17
+language,task9,DNN - momentum,English,Punjabi-English,0
+language,task9,DNN - momentum,Hindi,English,0
+language,task9,DNN - momentum,Hindi,Hindi,1927
+language,task9,DNN - momentum,Hindi,Romanized Hindi,0
+language,task9,DNN - momentum,Hindi,Hinglish,0
+language,task9,DNN - momentum,Hindi,Punjabi,0
+language,task9,DNN - momentum,Hindi,Romanized Punjabi,0
+language,task9,DNN - momentum,Hindi,Punjabi-English,0
+language,task9,DNN - momentum,Romanized Hindi,English,4
+language,task9,DNN - momentum,Romanized Hindi,Hindi,0
+language,task9,DNN - momentum,Romanized Hindi,Romanized Hindi,2066
+language,task9,DNN - momentum,Romanized Hindi,Hinglish,92
+language,task9,DNN - momentum,Romanized Hindi,Punjabi,0
+language,task9,DNN - momentum,Romanized Hindi,Romanized Punjabi,49
+language,task9,DNN - momentum,Romanized Hindi,Punjabi-English,6
+language,task9,DNN - momentum,Hinglish,English,0
+language,task9,DNN - momentum,Hinglish,Hindi,25
+language,task9,DNN - momentum,Hinglish,Romanized Hindi,109
+language,task9,DNN - momentum,Hinglish,Hinglish,3608
+language,task9,DNN - momentum,Hinglish,Punjabi,0
+language,task9,DNN - momentum,Hinglish,Romanized Punjabi,0
+language,task9,DNN - momentum,Hinglish,Punjabi-English,0
+language,task9,DNN - momentum,Punjabi,English,0
+language,task9,DNN - momentum,Punjabi,Hindi,0
+language,task9,DNN - momentum,Punjabi,Romanized Hindi,0
+language,task9,DNN - momentum,Punjabi,Hinglish,0
+language,task9,DNN - momentum,Punjabi,Punjabi,1961
+language,task9,DNN - momentum,Punjabi,Romanized Punjabi,0
+language,task9,DNN - momentum,Punjabi,Punjabi-English,0
+language,task9,DNN - momentum,Romanized Punjabi,English,3
+language,task9,DNN - momentum,Romanized Punjabi,Hindi,0
+language,task9,DNN - momentum,Romanized Punjabi,Romanized Hindi,75
+language,task9,DNN - momentum,Romanized Punjabi,Hinglish,1
+language,task9,DNN - momentum,Romanized Punjabi,Punjabi,0
+language,task9,DNN - momentum,Romanized Punjabi,Romanized Punjabi,1904
+language,task9,DNN - momentum,Romanized Punjabi,Punjabi-English,5
+language,task9,DNN - momentum,Punjabi-English,English,3
+language,task9,DNN - momentum,Punjabi-English,Hindi,0
+language,task9,DNN - momentum,Punjabi-English,Romanized Hindi,0
+language,task9,DNN - momentum,Punjabi-English,Hinglish,3
+language,task9,DNN - momentum,Punjabi-English,Punjabi,6
+language,task9,DNN - momentum,Punjabi-English,Romanized Punjabi,59
+language,task9,DNN - momentum,Punjabi-English,Punjabi-English,569
+language,task9,DNN - rmsprop,English,English,148
+language,task9,DNN - rmsprop,English,Hindi,0
+language,task9,DNN - rmsprop,English,Romanized Hindi,12
+language,task9,DNN - rmsprop,English,Hinglish,1
+language,task9,DNN - rmsprop,English,Punjabi,0
+language,task9,DNN - rmsprop,English,Romanized Punjabi,3
+language,task9,DNN - rmsprop,English,Punjabi-English,0
+language,task9,DNN - rmsprop,Hindi,English,0
+language,task9,DNN - rmsprop,Hindi,Hindi,1927
+language,task9,DNN - rmsprop,Hindi,Romanized Hindi,0
+language,task9,DNN - rmsprop,Hindi,Hinglish,0
+language,task9,DNN - rmsprop,Hindi,Punjabi,0
+language,task9,DNN - rmsprop,Hindi,Romanized Punjabi,0
+language,task9,DNN - rmsprop,Hindi,Punjabi-English,0
+language,task9,DNN - rmsprop,Romanized Hindi,English,1
+language,task9,DNN - rmsprop,Romanized Hindi,Hindi,0
+language,task9,DNN - rmsprop,Romanized Hindi,Romanized Hindi,2100
+language,task9,DNN - rmsprop,Romanized Hindi,Hinglish,42
+language,task9,DNN - rmsprop,Romanized Hindi,Punjabi,0
+language,task9,DNN - rmsprop,Romanized Hindi,Romanized Punjabi,74
+language,task9,DNN - rmsprop,Romanized Hindi,Punjabi-English,0
+language,task9,DNN - rmsprop,Hinglish,English,2
+language,task9,DNN - rmsprop,Hinglish,Hindi,4
+language,task9,DNN - rmsprop,Hinglish,Romanized Hindi,126
+language,task9,DNN - rmsprop,Hinglish,Hinglish,3610
+language,task9,DNN - rmsprop,Hinglish,Punjabi,0
+language,task9,DNN - rmsprop,Hinglish,Romanized Punjabi,0
+language,task9,DNN - rmsprop,Hinglish,Punjabi-English,0
+language,task9,DNN - rmsprop,Punjabi,English,0
+language,task9,DNN - rmsprop,Punjabi,Hindi,0
+language,task9,DNN - rmsprop,Punjabi,Romanized Hindi,0
+language,task9,DNN - rmsprop,Punjabi,Hinglish,0
+language,task9,DNN - rmsprop,Punjabi,Punjabi,1961
+language,task9,DNN - rmsprop,Punjabi,Romanized Punjabi,0
+language,task9,DNN - rmsprop,Punjabi,Punjabi-English,0
+language,task9,DNN - rmsprop,Romanized Punjabi,English,1
+language,task9,DNN - rmsprop,Romanized Punjabi,Hindi,0
+language,task9,DNN - rmsprop,Romanized Punjabi,Romanized Hindi,59
+language,task9,DNN - rmsprop,Romanized Punjabi,Hinglish,1
+language,task9,DNN - rmsprop,Romanized Punjabi,Punjabi,0
+language,task9,DNN - rmsprop,Romanized Punjabi,Romanized Punjabi,1927
+language,task9,DNN - rmsprop,Romanized Punjabi,Punjabi-English,0
+language,task9,DNN - rmsprop,Punjabi-English,English,0
+language,task9,DNN - rmsprop,Punjabi-English,Hindi,0
+language,task9,DNN - rmsprop,Punjabi-English,Romanized Hindi,1
+language,task9,DNN - rmsprop,Punjabi-English,Hinglish,0
+language,task9,DNN - rmsprop,Punjabi-English,Punjabi,2
+language,task9,DNN - rmsprop,Punjabi-English,Romanized Punjabi,47
+language,task9,DNN - rmsprop,Punjabi-English,Punjabi-English,590
+language,task9,DNN - adam,English,English,150
+language,task9,DNN - adam,English,Hindi,0
+language,task9,DNN - adam,English,Romanized Hindi,11
+language,task9,DNN - adam,English,Hinglish,1
+language,task9,DNN - adam,English,Punjabi,0
+language,task9,DNN - adam,English,Romanized Punjabi,2
+language,task9,DNN - adam,English,Punjabi-English,0
+language,task9,DNN - adam,Hindi,English,0
+language,task9,DNN - adam,Hindi,Hindi,1926
+language,task9,DNN - adam,Hindi,Romanized Hindi,0
+language,task9,DNN - adam,Hindi,Hinglish,1
+language,task9,DNN - adam,Hindi,Punjabi,0
+language,task9,DNN - adam,Hindi,Romanized Punjabi,0
+language,task9,DNN - adam,Hindi,Punjabi-English,0
+language,task9,DNN - adam,Romanized Hindi,English,1
+language,task9,DNN - adam,Romanized Hindi,Hindi,0
+language,task9,DNN - adam,Romanized Hindi,Romanized Hindi,2061
+language,task9,DNN - adam,Romanized Hindi,Hinglish,92
+language,task9,DNN - adam,Romanized Hindi,Punjabi,0
+language,task9,DNN - adam,Romanized Hindi,Romanized Punjabi,63
+language,task9,DNN - adam,Romanized Hindi,Punjabi-English,0
+language,task9,DNN - adam,Hinglish,English,3
+language,task9,DNN - adam,Hinglish,Hindi,2
+language,task9,DNN - adam,Hinglish,Romanized Hindi,66
+language,task9,DNN - adam,Hinglish,Hinglish,3671
+language,task9,DNN - adam,Hinglish,Punjabi,0
+language,task9,DNN - adam,Hinglish,Romanized Punjabi,0
+language,task9,DNN - adam,Hinglish,Punjabi-English,0
+language,task9,DNN - adam,Punjabi,English,0
+language,task9,DNN - adam,Punjabi,Hindi,0
+language,task9,DNN - adam,Punjabi,Romanized Hindi,0
+language,task9,DNN - adam,Punjabi,Hinglish,0
+language,task9,DNN - adam,Punjabi,Punjabi,1961
+language,task9,DNN - adam,Punjabi,Romanized Punjabi,0
+language,task9,DNN - adam,Punjabi,Punjabi-English,0
+language,task9,DNN - adam,Romanized Punjabi,English,1
+language,task9,DNN - adam,Romanized Punjabi,Hindi,0
+language,task9,DNN - adam,Romanized Punjabi,Romanized Hindi,71
+language,task9,DNN - adam,Romanized Punjabi,Hinglish,1
+language,task9,DNN - adam,Romanized Punjabi,Punjabi,0
+language,task9,DNN - adam,Romanized Punjabi,Romanized Punjabi,1915
+language,task9,DNN - adam,Romanized Punjabi,Punjabi-English,0
+language,task9,DNN - adam,Punjabi-English,English,0
+language,task9,DNN - adam,Punjabi-English,Hindi,0
+language,task9,DNN - adam,Punjabi-English,Romanized Hindi,2
+language,task9,DNN - adam,Punjabi-English,Hinglish,1
+language,task9,DNN - adam,Punjabi-English,Punjabi,1
+language,task9,DNN - adam,Punjabi-English,Romanized Punjabi,45
+language,task9,DNN - adam,Punjabi-English,Punjabi-English,591
+language,task9,DNN - Best (hybrid_svd 128d),English,English,152
+language,task9,DNN - Best (hybrid_svd 128d),English,Hindi,0
+language,task9,DNN - Best (hybrid_svd 128d),English,Romanized Hindi,10
+language,task9,DNN - Best (hybrid_svd 128d),English,Hinglish,1
+language,task9,DNN - Best (hybrid_svd 128d),English,Punjabi,0
+language,task9,DNN - Best (hybrid_svd 128d),English,Romanized Punjabi,1
+language,task9,DNN - Best (hybrid_svd 128d),English,Punjabi-English,0
+language,task9,DNN - Best (hybrid_svd 128d),Hindi,English,0
+language,task9,DNN - Best (hybrid_svd 128d),Hindi,Hindi,1926
+language,task9,DNN - Best (hybrid_svd 128d),Hindi,Romanized Hindi,0
+language,task9,DNN - Best (hybrid_svd 128d),Hindi,Hinglish,1
+language,task9,DNN - Best (hybrid_svd 128d),Hindi,Punjabi,0
+language,task9,DNN - Best (hybrid_svd 128d),Hindi,Romanized Punjabi,0
+language,task9,DNN - Best (hybrid_svd 128d),Hindi,Punjabi-English,0
+language,task9,DNN - Best (hybrid_svd 128d),Romanized Hindi,English,4
+language,task9,DNN - Best (hybrid_svd 128d),Romanized Hindi,Hindi,0
+language,task9,DNN - Best (hybrid_svd 128d),Romanized Hindi,Romanized Hindi,2067
+language,task9,DNN - Best (hybrid_svd 128d),Romanized Hindi,Hinglish,90
+language,task9,DNN - Best (hybrid_svd 128d),Romanized Hindi,Punjabi,0
+language,task9,DNN - Best (hybrid_svd 128d),Romanized Hindi,Romanized Punjabi,55
+language,task9,DNN - Best (hybrid_svd 128d),Romanized Hindi,Punjabi-English,1
+language,task9,DNN - Best (hybrid_svd 128d),Hinglish,English,2
+language,task9,DNN - Best (hybrid_svd 128d),Hinglish,Hindi,6
+language,task9,DNN - Best (hybrid_svd 128d),Hinglish,Romanized Hindi,52
+language,task9,DNN - Best (hybrid_svd 128d),Hinglish,Hinglish,3680
+language,task9,DNN - Best (hybrid_svd 128d),Hinglish,Punjabi,0
+language,task9,DNN - Best (hybrid_svd 128d),Hinglish,Romanized Punjabi,0
+language,task9,DNN - Best (hybrid_svd 128d),Hinglish,Punjabi-English,2
+language,task9,DNN - Best (hybrid_svd 128d),Punjabi,English,0
+language,task9,DNN - Best (hybrid_svd 128d),Punjabi,Hindi,0
+language,task9,DNN - Best (hybrid_svd 128d),Punjabi,Romanized Hindi,0
+language,task9,DNN - Best (hybrid_svd 128d),Punjabi,Hinglish,0
+language,task9,DNN - Best (hybrid_svd 128d),Punjabi,Punjabi,1961
+language,task9,DNN - Best (hybrid_svd 128d),Punjabi,Romanized Punjabi,0
+language,task9,DNN - Best (hybrid_svd 128d),Punjabi,Punjabi-English,0
+language,task9,DNN - Best (hybrid_svd 128d),Romanized Punjabi,English,2
+language,task9,DNN - Best (hybrid_svd 128d),Romanized Punjabi,Hindi,0
+language,task9,DNN - Best (hybrid_svd 128d),Romanized Punjabi,Romanized Hindi,68
+language,task9,DNN - Best (hybrid_svd 128d),Romanized Punjabi,Hinglish,2
+language,task9,DNN - Best (hybrid_svd 128d),Romanized Punjabi,Punjabi,0
+language,task9,DNN - Best (hybrid_svd 128d),Romanized Punjabi,Romanized Punjabi,1913
+language,task9,DNN - Best (hybrid_svd 128d),Romanized Punjabi,Punjabi-English,3
+language,task9,DNN - Best (hybrid_svd 128d),Punjabi-English,English,0
+language,task9,DNN - Best (hybrid_svd 128d),Punjabi-English,Hindi,0
+language,task9,DNN - Best (hybrid_svd 128d),Punjabi-English,Romanized Hindi,4
+language,task9,DNN - Best (hybrid_svd 128d),Punjabi-English,Hinglish,0
+language,task9,DNN - Best (hybrid_svd 128d),Punjabi-English,Punjabi,4
+language,task9,DNN - Best (hybrid_svd 128d),Punjabi-English,Romanized Punjabi,41
+language,task9,DNN - Best (hybrid_svd 128d),Punjabi-English,Punjabi-English,591
+language,final,LinearSVC_C1 (hybrid 40k),English,English,156
+language,final,LinearSVC_C1 (hybrid 40k),English,Hindi,0
+language,final,LinearSVC_C1 (hybrid 40k),English,Romanized Hindi,2
+language,final,LinearSVC_C1 (hybrid 40k),English,Hinglish,5
+language,final,LinearSVC_C1 (hybrid 40k),English,Punjabi,0
+language,final,LinearSVC_C1 (hybrid 40k),English,Romanized Punjabi,1
+language,final,LinearSVC_C1 (hybrid 40k),English,Punjabi-English,0
+language,final,LinearSVC_C1 (hybrid 40k),Hindi,English,0
+language,final,LinearSVC_C1 (hybrid 40k),Hindi,Hindi,1927
+language,final,LinearSVC_C1 (hybrid 40k),Hindi,Romanized Hindi,0
+language,final,LinearSVC_C1 (hybrid 40k),Hindi,Hinglish,0
+language,final,LinearSVC_C1 (hybrid 40k),Hindi,Punjabi,0
+language,final,LinearSVC_C1 (hybrid 40k),Hindi,Romanized Punjabi,0
+language,final,LinearSVC_C1 (hybrid 40k),Hindi,Punjabi-English,0
+language,final,LinearSVC_C1 (hybrid 40k),Romanized Hindi,English,2
+language,final,LinearSVC_C1 (hybrid 40k),Romanized Hindi,Hindi,0
+language,final,LinearSVC_C1 (hybrid 40k),Romanized Hindi,Romanized Hindi,2104
+language,final,LinearSVC_C1 (hybrid 40k),Romanized Hindi,Hinglish,69
+language,final,LinearSVC_C1 (hybrid 40k),Romanized Hindi,Punjabi,0
+language,final,LinearSVC_C1 (hybrid 40k),Romanized Hindi,Romanized Punjabi,42
+language,final,LinearSVC_C1 (hybrid 40k),Romanized Hindi,Punjabi-English,0
+language,final,LinearSVC_C1 (hybrid 40k),Hinglish,English,0
+language,final,LinearSVC_C1 (hybrid 40k),Hinglish,Hindi,10
+language,final,LinearSVC_C1 (hybrid 40k),Hinglish,Romanized Hindi,63
+language,final,LinearSVC_C1 (hybrid 40k),Hinglish,Hinglish,3668
+language,final,LinearSVC_C1 (hybrid 40k),Hinglish,Punjabi,0
+language,final,LinearSVC_C1 (hybrid 40k),Hinglish,Romanized Punjabi,1
+language,final,LinearSVC_C1 (hybrid 40k),Hinglish,Punjabi-English,0
+language,final,LinearSVC_C1 (hybrid 40k),Punjabi,English,0
+language,final,LinearSVC_C1 (hybrid 40k),Punjabi,Hindi,0
+language,final,LinearSVC_C1 (hybrid 40k),Punjabi,Romanized Hindi,0
+language,final,LinearSVC_C1 (hybrid 40k),Punjabi,Hinglish,0
+language,final,LinearSVC_C1 (hybrid 40k),Punjabi,Punjabi,1961
+language,final,LinearSVC_C1 (hybrid 40k),Punjabi,Romanized Punjabi,0
+language,final,LinearSVC_C1 (hybrid 40k),Punjabi,Punjabi-English,0
+language,final,LinearSVC_C1 (hybrid 40k),Romanized Punjabi,English,3
+language,final,LinearSVC_C1 (hybrid 40k),Romanized Punjabi,Hindi,0
+language,final,LinearSVC_C1 (hybrid 40k),Romanized Punjabi,Romanized Hindi,67
+language,final,LinearSVC_C1 (hybrid 40k),Romanized Punjabi,Hinglish,2
+language,final,LinearSVC_C1 (hybrid 40k),Romanized Punjabi,Punjabi,0
+language,final,LinearSVC_C1 (hybrid 40k),Romanized Punjabi,Romanized Punjabi,1916
+language,final,LinearSVC_C1 (hybrid 40k),Romanized Punjabi,Punjabi-English,0
+language,final,LinearSVC_C1 (hybrid 40k),Punjabi-English,English,0
+language,final,LinearSVC_C1 (hybrid 40k),Punjabi-English,Hindi,0
+language,final,LinearSVC_C1 (hybrid 40k),Punjabi-English,Romanized Hindi,11
+language,final,LinearSVC_C1 (hybrid 40k),Punjabi-English,Hinglish,0
+language,final,LinearSVC_C1 (hybrid 40k),Punjabi-English,Punjabi,4
+language,final,LinearSVC_C1 (hybrid 40k),Punjabi-English,Romanized Punjabi,48
+language,final,LinearSVC_C1 (hybrid 40k),Punjabi-English,Punjabi-English,577
+language,final,LogReg_C1_bal (hybrid 40k),English,English,160
+language,final,LogReg_C1_bal (hybrid 40k),English,Hindi,0
+language,final,LogReg_C1_bal (hybrid 40k),English,Romanized Hindi,3
+language,final,LogReg_C1_bal (hybrid 40k),English,Hinglish,1
+language,final,LogReg_C1_bal (hybrid 40k),English,Punjabi,0
+language,final,LogReg_C1_bal (hybrid 40k),English,Romanized Punjabi,0
+language,final,LogReg_C1_bal (hybrid 40k),English,Punjabi-English,0
+language,final,LogReg_C1_bal (hybrid 40k),Hindi,English,0
+language,final,LogReg_C1_bal (hybrid 40k),Hindi,Hindi,1927
+language,final,LogReg_C1_bal (hybrid 40k),Hindi,Romanized Hindi,0
+language,final,LogReg_C1_bal (hybrid 40k),Hindi,Hinglish,0
+language,final,LogReg_C1_bal (hybrid 40k),Hindi,Punjabi,0
+language,final,LogReg_C1_bal (hybrid 40k),Hindi,Romanized Punjabi,0
+language,final,LogReg_C1_bal (hybrid 40k),Hindi,Punjabi-English,0
+language,final,LogReg_C1_bal (hybrid 40k),Romanized Hindi,English,5
+language,final,LogReg_C1_bal (hybrid 40k),Romanized Hindi,Hindi,0
+language,final,LogReg_C1_bal (hybrid 40k),Romanized Hindi,Romanized Hindi,2127
+language,final,LogReg_C1_bal (hybrid 40k),Romanized Hindi,Hinglish,39
+language,final,LogReg_C1_bal (hybrid 40k),Romanized Hindi,Punjabi,0
+language,final,LogReg_C1_bal (hybrid 40k),Romanized Hindi,Romanized Punjabi,46
+language,final,LogReg_C1_bal (hybrid 40k),Romanized Hindi,Punjabi-English,0
+language,final,LogReg_C1_bal (hybrid 40k),Hinglish,English,4
+language,final,LogReg_C1_bal (hybrid 40k),Hinglish,Hindi,27
+language,final,LogReg_C1_bal (hybrid 40k),Hinglish,Romanized Hindi,130
+language,final,LogReg_C1_bal (hybrid 40k),Hinglish,Hinglish,3581
+language,final,LogReg_C1_bal (hybrid 40k),Hinglish,Punjabi,0
+language,final,LogReg_C1_bal (hybrid 40k),Hinglish,Romanized Punjabi,0
+language,final,LogReg_C1_bal (hybrid 40k),Hinglish,Punjabi-English,0
+language,final,LogReg_C1_bal (hybrid 40k),Punjabi,English,0
+language,final,LogReg_C1_bal (hybrid 40k),Punjabi,Hindi,0
+language,final,LogReg_C1_bal (hybrid 40k),Punjabi,Romanized Hindi,0
+language,final,LogReg_C1_bal (hybrid 40k),Punjabi,Hinglish,0
+language,final,LogReg_C1_bal (hybrid 40k),Punjabi,Punjabi,1961
+language,final,LogReg_C1_bal (hybrid 40k),Punjabi,Romanized Punjabi,0
+language,final,LogReg_C1_bal (hybrid 40k),Punjabi,Punjabi-English,0
+language,final,LogReg_C1_bal (hybrid 40k),Romanized Punjabi,English,5
+language,final,LogReg_C1_bal (hybrid 40k),Romanized Punjabi,Hindi,0
+language,final,LogReg_C1_bal (hybrid 40k),Romanized Punjabi,Romanized Hindi,63
+language,final,LogReg_C1_bal (hybrid 40k),Romanized Punjabi,Hinglish,1
+language,final,LogReg_C1_bal (hybrid 40k),Romanized Punjabi,Punjabi,0
+language,final,LogReg_C1_bal (hybrid 40k),Romanized Punjabi,Romanized Punjabi,1918
+language,final,LogReg_C1_bal (hybrid 40k),Romanized Punjabi,Punjabi-English,1
+language,final,LogReg_C1_bal (hybrid 40k),Punjabi-English,English,1
+language,final,LogReg_C1_bal (hybrid 40k),Punjabi-English,Hindi,0
+language,final,LogReg_C1_bal (hybrid 40k),Punjabi-English,Romanized Hindi,6
+language,final,LogReg_C1_bal (hybrid 40k),Punjabi-English,Hinglish,0
+language,final,LogReg_C1_bal (hybrid 40k),Punjabi-English,Punjabi,4
+language,final,LogReg_C1_bal (hybrid 40k),Punjabi-English,Romanized Punjabi,36
+language,final,LogReg_C1_bal (hybrid 40k),Punjabi-English,Punjabi-English,593
+language,final,LinearSVC_C1 (hybrid_svd 128d),English,English,149
+language,final,LinearSVC_C1 (hybrid_svd 128d),English,Hindi,0
+language,final,LinearSVC_C1 (hybrid_svd 128d),English,Romanized Hindi,9
+language,final,LinearSVC_C1 (hybrid_svd 128d),English,Hinglish,2
+language,final,LinearSVC_C1 (hybrid_svd 128d),English,Punjabi,0
+language,final,LinearSVC_C1 (hybrid_svd 128d),English,Romanized Punjabi,4
+language,final,LinearSVC_C1 (hybrid_svd 128d),English,Punjabi-English,0
+language,final,LinearSVC_C1 (hybrid_svd 128d),Hindi,English,0
+language,final,LinearSVC_C1 (hybrid_svd 128d),Hindi,Hindi,1927
+language,final,LinearSVC_C1 (hybrid_svd 128d),Hindi,Romanized Hindi,0
+language,final,LinearSVC_C1 (hybrid_svd 128d),Hindi,Hinglish,0
+language,final,LinearSVC_C1 (hybrid_svd 128d),Hindi,Punjabi,0
+language,final,LinearSVC_C1 (hybrid_svd 128d),Hindi,Romanized Punjabi,0
+language,final,LinearSVC_C1 (hybrid_svd 128d),Hindi,Punjabi-English,0
+language,final,LinearSVC_C1 (hybrid_svd 128d),Romanized Hindi,English,4
+language,final,LinearSVC_C1 (hybrid_svd 128d),Romanized Hindi,Hindi,0
+language,final,LinearSVC_C1 (hybrid_svd 128d),Romanized Hindi,Romanized Hindi,2047
+language,final,LinearSVC_C1 (hybrid_svd 128d),Romanized Hindi,Hinglish,111
+language,final,LinearSVC_C1 (hybrid_svd 128d),Romanized Hindi,Punjabi,0
+language,final,LinearSVC_C1 (hybrid_svd 128d),Romanized Hindi,Romanized Punjabi,49
+language,final,LinearSVC_C1 (hybrid_svd 128d),Romanized Hindi,Punjabi-English,6
+language,final,LinearSVC_C1 (hybrid_svd 128d),Hinglish,English,1
+language,final,LinearSVC_C1 (hybrid_svd 128d),Hinglish,Hindi,17
+language,final,LinearSVC_C1 (hybrid_svd 128d),Hinglish,Romanized Hindi,85
+language,final,LinearSVC_C1 (hybrid_svd 128d),Hinglish,Hinglish,3639
+language,final,LinearSVC_C1 (hybrid_svd 128d),Hinglish,Punjabi,0
+language,final,LinearSVC_C1 (hybrid_svd 128d),Hinglish,Romanized Punjabi,0
+language,final,LinearSVC_C1 (hybrid_svd 128d),Hinglish,Punjabi-English,0
+language,final,LinearSVC_C1 (hybrid_svd 128d),Punjabi,English,0
+language,final,LinearSVC_C1 (hybrid_svd 128d),Punjabi,Hindi,0
+language,final,LinearSVC_C1 (hybrid_svd 128d),Punjabi,Romanized Hindi,0
+language,final,LinearSVC_C1 (hybrid_svd 128d),Punjabi,Hinglish,0
+language,final,LinearSVC_C1 (hybrid_svd 128d),Punjabi,Punjabi,1961
+language,final,LinearSVC_C1 (hybrid_svd 128d),Punjabi,Romanized Punjabi,0
+language,final,LinearSVC_C1 (hybrid_svd 128d),Punjabi,Punjabi-English,0
+language,final,LinearSVC_C1 (hybrid_svd 128d),Romanized Punjabi,English,3
+language,final,LinearSVC_C1 (hybrid_svd 128d),Romanized Punjabi,Hindi,0
+language,final,LinearSVC_C1 (hybrid_svd 128d),Romanized Punjabi,Romanized Hindi,81
+language,final,LinearSVC_C1 (hybrid_svd 128d),Romanized Punjabi,Hinglish,2
+language,final,LinearSVC_C1 (hybrid_svd 128d),Romanized Punjabi,Punjabi,0
+language,final,LinearSVC_C1 (hybrid_svd 128d),Romanized Punjabi,Romanized Punjabi,1901
+language,final,LinearSVC_C1 (hybrid_svd 128d),Romanized Punjabi,Punjabi-English,1
+language,final,LinearSVC_C1 (hybrid_svd 128d),Punjabi-English,English,1
+language,final,LinearSVC_C1 (hybrid_svd 128d),Punjabi-English,Hindi,0
+language,final,LinearSVC_C1 (hybrid_svd 128d),Punjabi-English,Romanized Hindi,5
+language,final,LinearSVC_C1 (hybrid_svd 128d),Punjabi-English,Hinglish,0
+language,final,LinearSVC_C1 (hybrid_svd 128d),Punjabi-English,Punjabi,3
+language,final,LinearSVC_C1 (hybrid_svd 128d),Punjabi-English,Romanized Punjabi,50
+language,final,LinearSVC_C1 (hybrid_svd 128d),Punjabi-English,Punjabi-English,581
+language,final,NumPy DNN (hybrid_svd 128d),English,English,152
+language,final,NumPy DNN (hybrid_svd 128d),English,Hindi,0
+language,final,NumPy DNN (hybrid_svd 128d),English,Romanized Hindi,10
+language,final,NumPy DNN (hybrid_svd 128d),English,Hinglish,1
+language,final,NumPy DNN (hybrid_svd 128d),English,Punjabi,0
+language,final,NumPy DNN (hybrid_svd 128d),English,Romanized Punjabi,1
+language,final,NumPy DNN (hybrid_svd 128d),English,Punjabi-English,0
+language,final,NumPy DNN (hybrid_svd 128d),Hindi,English,0
+language,final,NumPy DNN (hybrid_svd 128d),Hindi,Hindi,1926
+language,final,NumPy DNN (hybrid_svd 128d),Hindi,Romanized Hindi,0
+language,final,NumPy DNN (hybrid_svd 128d),Hindi,Hinglish,1
+language,final,NumPy DNN (hybrid_svd 128d),Hindi,Punjabi,0
+language,final,NumPy DNN (hybrid_svd 128d),Hindi,Romanized Punjabi,0
+language,final,NumPy DNN (hybrid_svd 128d),Hindi,Punjabi-English,0
+language,final,NumPy DNN (hybrid_svd 128d),Romanized Hindi,English,4
+language,final,NumPy DNN (hybrid_svd 128d),Romanized Hindi,Hindi,0
+language,final,NumPy DNN (hybrid_svd 128d),Romanized Hindi,Romanized Hindi,2067
+language,final,NumPy DNN (hybrid_svd 128d),Romanized Hindi,Hinglish,90
+language,final,NumPy DNN (hybrid_svd 128d),Romanized Hindi,Punjabi,0
+language,final,NumPy DNN (hybrid_svd 128d),Romanized Hindi,Romanized Punjabi,55
+language,final,NumPy DNN (hybrid_svd 128d),Romanized Hindi,Punjabi-English,1
+language,final,NumPy DNN (hybrid_svd 128d),Hinglish,English,2
+language,final,NumPy DNN (hybrid_svd 128d),Hinglish,Hindi,6
+language,final,NumPy DNN (hybrid_svd 128d),Hinglish,Romanized Hindi,52
+language,final,NumPy DNN (hybrid_svd 128d),Hinglish,Hinglish,3680
+language,final,NumPy DNN (hybrid_svd 128d),Hinglish,Punjabi,0
+language,final,NumPy DNN (hybrid_svd 128d),Hinglish,Romanized Punjabi,0
+language,final,NumPy DNN (hybrid_svd 128d),Hinglish,Punjabi-English,2
+language,final,NumPy DNN (hybrid_svd 128d),Punjabi,English,0
+language,final,NumPy DNN (hybrid_svd 128d),Punjabi,Hindi,0
+language,final,NumPy DNN (hybrid_svd 128d),Punjabi,Romanized Hindi,0
+language,final,NumPy DNN (hybrid_svd 128d),Punjabi,Hinglish,0
+language,final,NumPy DNN (hybrid_svd 128d),Punjabi,Punjabi,1961
+language,final,NumPy DNN (hybrid_svd 128d),Punjabi,Romanized Punjabi,0
+language,final,NumPy DNN (hybrid_svd 128d),Punjabi,Punjabi-English,0
+language,final,NumPy DNN (hybrid_svd 128d),Romanized Punjabi,English,2
+language,final,NumPy DNN (hybrid_svd 128d),Romanized Punjabi,Hindi,0
+language,final,NumPy DNN (hybrid_svd 128d),Romanized Punjabi,Romanized Hindi,68
+language,final,NumPy DNN (hybrid_svd 128d),Romanized Punjabi,Hinglish,2
+language,final,NumPy DNN (hybrid_svd 128d),Romanized Punjabi,Punjabi,0
+language,final,NumPy DNN (hybrid_svd 128d),Romanized Punjabi,Romanized Punjabi,1913
+language,final,NumPy DNN (hybrid_svd 128d),Romanized Punjabi,Punjabi-English,3
+language,final,NumPy DNN (hybrid_svd 128d),Punjabi-English,English,0
+language,final,NumPy DNN (hybrid_svd 128d),Punjabi-English,Hindi,0
+language,final,NumPy DNN (hybrid_svd 128d),Punjabi-English,Romanized Hindi,4
+language,final,NumPy DNN (hybrid_svd 128d),Punjabi-English,Hinglish,0
+language,final,NumPy DNN (hybrid_svd 128d),Punjabi-English,Punjabi,4
+language,final,NumPy DNN (hybrid_svd 128d),Punjabi-English,Romanized Punjabi,41
+language,final,NumPy DNN (hybrid_svd 128d),Punjabi-English,Punjabi-English,591
+language,supplement,GaussianNB,English,English,141
+language,supplement,GaussianNB,English,Hindi,0
+language,supplement,GaussianNB,English,Romanized Hindi,10
+language,supplement,GaussianNB,English,Hinglish,8
+language,supplement,GaussianNB,English,Punjabi,0
+language,supplement,GaussianNB,English,Romanized Punjabi,5
+language,supplement,GaussianNB,English,Punjabi-English,0
+language,supplement,GaussianNB,Hindi,English,0
+language,supplement,GaussianNB,Hindi,Hindi,1897
+language,supplement,GaussianNB,Hindi,Romanized Hindi,0
+language,supplement,GaussianNB,Hindi,Hinglish,29
+language,supplement,GaussianNB,Hindi,Punjabi,0
+language,supplement,GaussianNB,Hindi,Romanized Punjabi,0
+language,supplement,GaussianNB,Hindi,Punjabi-English,1
+language,supplement,GaussianNB,Romanized Hindi,English,10
+language,supplement,GaussianNB,Romanized Hindi,Hindi,0
+language,supplement,GaussianNB,Romanized Hindi,Romanized Hindi,2092
+language,supplement,GaussianNB,Romanized Hindi,Hinglish,6
+language,supplement,GaussianNB,Romanized Hindi,Punjabi,0
+language,supplement,GaussianNB,Romanized Hindi,Romanized Punjabi,92
+language,supplement,GaussianNB,Romanized Hindi,Punjabi-English,17
+language,supplement,GaussianNB,Hinglish,English,2
+language,supplement,GaussianNB,Hinglish,Hindi,37
+language,supplement,GaussianNB,Hinglish,Romanized Hindi,521
+language,supplement,GaussianNB,Hinglish,Hinglish,3123
+language,supplement,GaussianNB,Hinglish,Punjabi,0
+language,supplement,GaussianNB,Hinglish,Romanized Punjabi,41
+language,supplement,GaussianNB,Hinglish,Punjabi-English,18
+language,supplement,GaussianNB,Punjabi,English,0
+language,supplement,GaussianNB,Punjabi,Hindi,0
+language,supplement,GaussianNB,Punjabi,Romanized Hindi,0
+language,supplement,GaussianNB,Punjabi,Hinglish,0
+language,supplement,GaussianNB,Punjabi,Punjabi,1951
+language,supplement,GaussianNB,Punjabi,Romanized Punjabi,0
+language,supplement,GaussianNB,Punjabi,Punjabi-English,10
+language,supplement,GaussianNB,Romanized Punjabi,English,5
+language,supplement,GaussianNB,Romanized Punjabi,Hindi,0
+language,supplement,GaussianNB,Romanized Punjabi,Romanized Hindi,124
+language,supplement,GaussianNB,Romanized Punjabi,Hinglish,1
+language,supplement,GaussianNB,Romanized Punjabi,Punjabi,0
+language,supplement,GaussianNB,Romanized Punjabi,Romanized Punjabi,1851
+language,supplement,GaussianNB,Romanized Punjabi,Punjabi-English,7
+language,supplement,GaussianNB,Punjabi-English,English,3
+language,supplement,GaussianNB,Punjabi-English,Hindi,0
+language,supplement,GaussianNB,Punjabi-English,Romanized Hindi,23
+language,supplement,GaussianNB,Punjabi-English,Hinglish,13
+language,supplement,GaussianNB,Punjabi-English,Punjabi,2
+language,supplement,GaussianNB,Punjabi-English,Romanized Punjabi,160
+language,supplement,GaussianNB,Punjabi-English,Punjabi-English,439
+grievance,task9,"KNN (cosine, k=3)",Academics,Academics,0
+grievance,task9,"KNN (cosine, k=3)",Academics,Examination,23
+grievance,task9,"KNN (cosine, k=3)",Academics,Placement,9
+grievance,task9,"KNN (cosine, k=3)",Academics,Finance,7
+grievance,task9,"KNN (cosine, k=3)",Academics,Hostel & Maintenance,11
+grievance,task9,"KNN (cosine, k=3)",Academics,Mess & Food Services,15
+grievance,task9,"KNN (cosine, k=3)",Academics,IT Services,0
+grievance,task9,"KNN (cosine, k=3)",Academics,Library,5
+grievance,task9,"KNN (cosine, k=3)",Examination,Academics,24
+grievance,task9,"KNN (cosine, k=3)",Examination,Examination,14
+grievance,task9,"KNN (cosine, k=3)",Examination,Placement,0
+grievance,task9,"KNN (cosine, k=3)",Examination,Finance,20
+grievance,task9,"KNN (cosine, k=3)",Examination,Hostel & Maintenance,8
+grievance,task9,"KNN (cosine, k=3)",Examination,Mess & Food Services,2
+grievance,task9,"KNN (cosine, k=3)",Examination,IT Services,0
+grievance,task9,"KNN (cosine, k=3)",Examination,Library,2
+grievance,task9,"KNN (cosine, k=3)",Placement,Academics,0
+grievance,task9,"KNN (cosine, k=3)",Placement,Examination,1
+grievance,task9,"KNN (cosine, k=3)",Placement,Placement,27
+grievance,task9,"KNN (cosine, k=3)",Placement,Finance,6
+grievance,task9,"KNN (cosine, k=3)",Placement,Hostel & Maintenance,0
+grievance,task9,"KNN (cosine, k=3)",Placement,Mess & Food Services,20
+grievance,task9,"KNN (cosine, k=3)",Placement,IT Services,4
+grievance,task9,"KNN (cosine, k=3)",Placement,Library,12
+grievance,task9,"KNN (cosine, k=3)",Finance,Academics,0
+grievance,task9,"KNN (cosine, k=3)",Finance,Examination,0
+grievance,task9,"KNN (cosine, k=3)",Finance,Placement,7
+grievance,task9,"KNN (cosine, k=3)",Finance,Finance,50
+grievance,task9,"KNN (cosine, k=3)",Finance,Hostel & Maintenance,11
+grievance,task9,"KNN (cosine, k=3)",Finance,Mess & Food Services,2
+grievance,task9,"KNN (cosine, k=3)",Finance,IT Services,0
+grievance,task9,"KNN (cosine, k=3)",Finance,Library,0
+grievance,task9,"KNN (cosine, k=3)",Hostel & Maintenance,Academics,5
+grievance,task9,"KNN (cosine, k=3)",Hostel & Maintenance,Examination,4
+grievance,task9,"KNN (cosine, k=3)",Hostel & Maintenance,Placement,4
+grievance,task9,"KNN (cosine, k=3)",Hostel & Maintenance,Finance,5
+grievance,task9,"KNN (cosine, k=3)",Hostel & Maintenance,Hostel & Maintenance,27
+grievance,task9,"KNN (cosine, k=3)",Hostel & Maintenance,Mess & Food Services,9
+grievance,task9,"KNN (cosine, k=3)",Hostel & Maintenance,IT Services,16
+grievance,task9,"KNN (cosine, k=3)",Hostel & Maintenance,Library,0
+grievance,task9,"KNN (cosine, k=3)",Mess & Food Services,Academics,11
+grievance,task9,"KNN (cosine, k=3)",Mess & Food Services,Examination,10
+grievance,task9,"KNN (cosine, k=3)",Mess & Food Services,Placement,0
+grievance,task9,"KNN (cosine, k=3)",Mess & Food Services,Finance,7
+grievance,task9,"KNN (cosine, k=3)",Mess & Food Services,Hostel & Maintenance,20
+grievance,task9,"KNN (cosine, k=3)",Mess & Food Services,Mess & Food Services,14
+grievance,task9,"KNN (cosine, k=3)",Mess & Food Services,IT Services,0
+grievance,task9,"KNN (cosine, k=3)",Mess & Food Services,Library,8
+grievance,task9,"KNN (cosine, k=3)",IT Services,Academics,0
+grievance,task9,"KNN (cosine, k=3)",IT Services,Examination,3
+grievance,task9,"KNN (cosine, k=3)",IT Services,Placement,1
+grievance,task9,"KNN (cosine, k=3)",IT Services,Finance,5
+grievance,task9,"KNN (cosine, k=3)",IT Services,Hostel & Maintenance,3
+grievance,task9,"KNN (cosine, k=3)",IT Services,Mess & Food Services,18
+grievance,task9,"KNN (cosine, k=3)",IT Services,IT Services,35
+grievance,task9,"KNN (cosine, k=3)",IT Services,Library,0
+grievance,task9,"KNN (cosine, k=3)",Library,Academics,18
+grievance,task9,"KNN (cosine, k=3)",Library,Examination,7
+grievance,task9,"KNN (cosine, k=3)",Library,Placement,0
+grievance,task9,"KNN (cosine, k=3)",Library,Finance,0
+grievance,task9,"KNN (cosine, k=3)",Library,Hostel & Maintenance,21
+grievance,task9,"KNN (cosine, k=3)",Library,Mess & Food Services,19
+grievance,task9,"KNN (cosine, k=3)",Library,IT Services,0
+grievance,task9,"KNN (cosine, k=3)",Library,Library,5
+grievance,task9,Decision Tree,Academics,Academics,5
+grievance,task9,Decision Tree,Academics,Examination,17
+grievance,task9,Decision Tree,Academics,Placement,11
+grievance,task9,Decision Tree,Academics,Finance,7
+grievance,task9,Decision Tree,Academics,Hostel & Maintenance,3
+grievance,task9,Decision Tree,Academics,Mess & Food Services,4
+grievance,task9,Decision Tree,Academics,IT Services,21
+grievance,task9,Decision Tree,Academics,Library,2
+grievance,task9,Decision Tree,Examination,Academics,15
+grievance,task9,Decision Tree,Examination,Examination,27
+grievance,task9,Decision Tree,Examination,Placement,6
+grievance,task9,Decision Tree,Examination,Finance,7
+grievance,task9,Decision Tree,Examination,Hostel & Maintenance,1
+grievance,task9,Decision Tree,Examination,Mess & Food Services,5
+grievance,task9,Decision Tree,Examination,IT Services,2
+grievance,task9,Decision Tree,Examination,Library,7
+grievance,task9,Decision Tree,Placement,Academics,14
+grievance,task9,Decision Tree,Placement,Examination,0
+grievance,task9,Decision Tree,Placement,Placement,17
+grievance,task9,Decision Tree,Placement,Finance,10
+grievance,task9,Decision Tree,Placement,Hostel & Maintenance,2
+grievance,task9,Decision Tree,Placement,Mess & Food Services,4
+grievance,task9,Decision Tree,Placement,IT Services,23
+grievance,task9,Decision Tree,Placement,Library,0
+grievance,task9,Decision Tree,Finance,Academics,14
+grievance,task9,Decision Tree,Finance,Examination,0
+grievance,task9,Decision Tree,Finance,Placement,3
+grievance,task9,Decision Tree,Finance,Finance,30
+grievance,task9,Decision Tree,Finance,Hostel & Maintenance,9
+grievance,task9,Decision Tree,Finance,Mess & Food Services,0
+grievance,task9,Decision Tree,Finance,IT Services,13
+grievance,task9,Decision Tree,Finance,Library,1
+grievance,task9,Decision Tree,Hostel & Maintenance,Academics,0
+grievance,task9,Decision Tree,Hostel & Maintenance,Examination,12
+grievance,task9,Decision Tree,Hostel & Maintenance,Placement,14
+grievance,task9,Decision Tree,Hostel & Maintenance,Finance,0
+grievance,task9,Decision Tree,Hostel & Maintenance,Hostel & Maintenance,5
+grievance,task9,Decision Tree,Hostel & Maintenance,Mess & Food Services,10
+grievance,task9,Decision Tree,Hostel & Maintenance,IT Services,28
+grievance,task9,Decision Tree,Hostel & Maintenance,Library,1
+grievance,task9,Decision Tree,Mess & Food Services,Academics,5
+grievance,task9,Decision Tree,Mess & Food Services,Examination,10
+grievance,task9,Decision Tree,Mess & Food Services,Placement,2
+grievance,task9,Decision Tree,Mess & Food Services,Finance,10
+grievance,task9,Decision Tree,Mess & Food Services,Hostel & Maintenance,2
+grievance,task9,Decision Tree,Mess & Food Services,Mess & Food Services,10
+grievance,task9,Decision Tree,Mess & Food Services,IT Services,24
+grievance,task9,Decision Tree,Mess & Food Services,Library,7
+grievance,task9,Decision Tree,IT Services,Academics,1
+grievance,task9,Decision Tree,IT Services,Examination,16
+grievance,task9,Decision Tree,IT Services,Placement,1
+grievance,task9,Decision Tree,IT Services,Finance,1
+grievance,task9,Decision Tree,IT Services,Hostel & Maintenance,2
+grievance,task9,Decision Tree,IT Services,Mess & Food Services,6
+grievance,task9,Decision Tree,IT Services,IT Services,31
+grievance,task9,Decision Tree,IT Services,Library,7
+grievance,task9,Decision Tree,Library,Academics,16
+grievance,task9,Decision Tree,Library,Examination,5
+grievance,task9,Decision Tree,Library,Placement,1
+grievance,task9,Decision Tree,Library,Finance,0
+grievance,task9,Decision Tree,Library,Hostel & Maintenance,1
+grievance,task9,Decision Tree,Library,Mess & Food Services,0
+grievance,task9,Decision Tree,Library,IT Services,27
+grievance,task9,Decision Tree,Library,Library,20
+grievance,task9,Random Forest,Academics,Academics,5
+grievance,task9,Random Forest,Academics,Examination,30
+grievance,task9,Random Forest,Academics,Placement,16
+grievance,task9,Random Forest,Academics,Finance,5
+grievance,task9,Random Forest,Academics,Hostel & Maintenance,0
+grievance,task9,Random Forest,Academics,Mess & Food Services,3
+grievance,task9,Random Forest,Academics,IT Services,7
+grievance,task9,Random Forest,Academics,Library,4
+grievance,task9,Random Forest,Examination,Academics,6
+grievance,task9,Random Forest,Examination,Examination,34
+grievance,task9,Random Forest,Examination,Placement,0
+grievance,task9,Random Forest,Examination,Finance,14
+grievance,task9,Random Forest,Examination,Hostel & Maintenance,0
+grievance,task9,Random Forest,Examination,Mess & Food Services,5
+grievance,task9,Random Forest,Examination,IT Services,11
+grievance,task9,Random Forest,Examination,Library,0
+grievance,task9,Random Forest,Placement,Academics,4
+grievance,task9,Random Forest,Placement,Examination,0
+grievance,task9,Random Forest,Placement,Placement,40
+grievance,task9,Random Forest,Placement,Finance,0
+grievance,task9,Random Forest,Placement,Hostel & Maintenance,0
+grievance,task9,Random Forest,Placement,Mess & Food Services,10
+grievance,task9,Random Forest,Placement,IT Services,11
+grievance,task9,Random Forest,Placement,Library,5
+grievance,task9,Random Forest,Finance,Academics,6
+grievance,task9,Random Forest,Finance,Examination,0
+grievance,task9,Random Forest,Finance,Placement,6
+grievance,task9,Random Forest,Finance,Finance,48
+grievance,task9,Random Forest,Finance,Hostel & Maintenance,0
+grievance,task9,Random Forest,Finance,Mess & Food Services,5
+grievance,task9,Random Forest,Finance,IT Services,5
+grievance,task9,Random Forest,Finance,Library,0
+grievance,task9,Random Forest,Hostel & Maintenance,Academics,1
+grievance,task9,Random Forest,Hostel & Maintenance,Examination,1
+grievance,task9,Random Forest,Hostel & Maintenance,Placement,5
+grievance,task9,Random Forest,Hostel & Maintenance,Finance,18
+grievance,task9,Random Forest,Hostel & Maintenance,Hostel & Maintenance,3
+grievance,task9,Random Forest,Hostel & Maintenance,Mess & Food Services,9
+grievance,task9,Random Forest,Hostel & Maintenance,IT Services,33
+grievance,task9,Random Forest,Hostel & Maintenance,Library,0
+grievance,task9,Random Forest,Mess & Food Services,Academics,17
+grievance,task9,Random Forest,Mess & Food Services,Examination,1
+grievance,task9,Random Forest,Mess & Food Services,Placement,0
+grievance,task9,Random Forest,Mess & Food Services,Finance,6
+grievance,task9,Random Forest,Mess & Food Services,Hostel & Maintenance,8
+grievance,task9,Random Forest,Mess & Food Services,Mess & Food Services,30
+grievance,task9,Random Forest,Mess & Food Services,IT Services,8
+grievance,task9,Random Forest,Mess & Food Services,Library,0
+grievance,task9,Random Forest,IT Services,Academics,0
+grievance,task9,Random Forest,IT Services,Examination,0
+grievance,task9,Random Forest,IT Services,Placement,0
+grievance,task9,Random Forest,IT Services,Finance,2
+grievance,task9,Random Forest,IT Services,Hostel & Maintenance,0
+grievance,task9,Random Forest,IT Services,Mess & Food Services,18
+grievance,task9,Random Forest,IT Services,IT Services,45
+grievance,task9,Random Forest,IT Services,Library,0
+grievance,task9,Random Forest,Library,Academics,0
+grievance,task9,Random Forest,Library,Examination,5
+grievance,task9,Random Forest,Library,Placement,5
+grievance,task9,Random Forest,Library,Finance,0
+grievance,task9,Random Forest,Library,Hostel & Maintenance,0
+grievance,task9,Random Forest,Library,Mess & Food Services,3
+grievance,task9,Random Forest,Library,IT Services,6
+grievance,task9,Random Forest,Library,Library,51
+grievance,task9,Naive Bayes (MultinomialNB),Academics,Academics,5
+grievance,task9,Naive Bayes (MultinomialNB),Academics,Examination,30
+grievance,task9,Naive Bayes (MultinomialNB),Academics,Placement,1
+grievance,task9,Naive Bayes (MultinomialNB),Academics,Finance,16
+grievance,task9,Naive Bayes (MultinomialNB),Academics,Hostel & Maintenance,3
+grievance,task9,Naive Bayes (MultinomialNB),Academics,Mess & Food Services,10
+grievance,task9,Naive Bayes (MultinomialNB),Academics,IT Services,0
+grievance,task9,Naive Bayes (MultinomialNB),Academics,Library,5
+grievance,task9,Naive Bayes (MultinomialNB),Examination,Academics,31
+grievance,task9,Naive Bayes (MultinomialNB),Examination,Examination,26
+grievance,task9,Naive Bayes (MultinomialNB),Examination,Placement,0
+grievance,task9,Naive Bayes (MultinomialNB),Examination,Finance,10
+grievance,task9,Naive Bayes (MultinomialNB),Examination,Hostel & Maintenance,0
+grievance,task9,Naive Bayes (MultinomialNB),Examination,Mess & Food Services,3
+grievance,task9,Naive Bayes (MultinomialNB),Examination,IT Services,0
+grievance,task9,Naive Bayes (MultinomialNB),Examination,Library,0
+grievance,task9,Naive Bayes (MultinomialNB),Placement,Academics,0
+grievance,task9,Naive Bayes (MultinomialNB),Placement,Examination,0
+grievance,task9,Naive Bayes (MultinomialNB),Placement,Placement,39
+grievance,task9,Naive Bayes (MultinomialNB),Placement,Finance,8
+grievance,task9,Naive Bayes (MultinomialNB),Placement,Hostel & Maintenance,0
+grievance,task9,Naive Bayes (MultinomialNB),Placement,Mess & Food Services,18
+grievance,task9,Naive Bayes (MultinomialNB),Placement,IT Services,3
+grievance,task9,Naive Bayes (MultinomialNB),Placement,Library,2
+grievance,task9,Naive Bayes (MultinomialNB),Finance,Academics,0
+grievance,task9,Naive Bayes (MultinomialNB),Finance,Examination,0
+grievance,task9,Naive Bayes (MultinomialNB),Finance,Placement,14
+grievance,task9,Naive Bayes (MultinomialNB),Finance,Finance,39
+grievance,task9,Naive Bayes (MultinomialNB),Finance,Hostel & Maintenance,16
+grievance,task9,Naive Bayes (MultinomialNB),Finance,Mess & Food Services,1
+grievance,task9,Naive Bayes (MultinomialNB),Finance,IT Services,0
+grievance,task9,Naive Bayes (MultinomialNB),Finance,Library,0
+grievance,task9,Naive Bayes (MultinomialNB),Hostel & Maintenance,Academics,0
+grievance,task9,Naive Bayes (MultinomialNB),Hostel & Maintenance,Examination,8
+grievance,task9,Naive Bayes (MultinomialNB),Hostel & Maintenance,Placement,4
+grievance,task9,Naive Bayes (MultinomialNB),Hostel & Maintenance,Finance,5
+grievance,task9,Naive Bayes (MultinomialNB),Hostel & Maintenance,Hostel & Maintenance,30
+grievance,task9,Naive Bayes (MultinomialNB),Hostel & Maintenance,Mess & Food Services,0
+grievance,task9,Naive Bayes (MultinomialNB),Hostel & Maintenance,IT Services,23
+grievance,task9,Naive Bayes (MultinomialNB),Hostel & Maintenance,Library,0
+grievance,task9,Naive Bayes (MultinomialNB),Mess & Food Services,Academics,13
+grievance,task9,Naive Bayes (MultinomialNB),Mess & Food Services,Examination,12
+grievance,task9,Naive Bayes (MultinomialNB),Mess & Food Services,Placement,0
+grievance,task9,Naive Bayes (MultinomialNB),Mess & Food Services,Finance,6
+grievance,task9,Naive Bayes (MultinomialNB),Mess & Food Services,Hostel & Maintenance,11
+grievance,task9,Naive Bayes (MultinomialNB),Mess & Food Services,Mess & Food Services,16
+grievance,task9,Naive Bayes (MultinomialNB),Mess & Food Services,IT Services,4
+grievance,task9,Naive Bayes (MultinomialNB),Mess & Food Services,Library,8
+grievance,task9,Naive Bayes (MultinomialNB),IT Services,Academics,1
+grievance,task9,Naive Bayes (MultinomialNB),IT Services,Examination,0
+grievance,task9,Naive Bayes (MultinomialNB),IT Services,Placement,0
+grievance,task9,Naive Bayes (MultinomialNB),IT Services,Finance,2
+grievance,task9,Naive Bayes (MultinomialNB),IT Services,Hostel & Maintenance,1
+grievance,task9,Naive Bayes (MultinomialNB),IT Services,Mess & Food Services,13
+grievance,task9,Naive Bayes (MultinomialNB),IT Services,IT Services,46
+grievance,task9,Naive Bayes (MultinomialNB),IT Services,Library,2
+grievance,task9,Naive Bayes (MultinomialNB),Library,Academics,5
+grievance,task9,Naive Bayes (MultinomialNB),Library,Examination,17
+grievance,task9,Naive Bayes (MultinomialNB),Library,Placement,1
+grievance,task9,Naive Bayes (MultinomialNB),Library,Finance,0
+grievance,task9,Naive Bayes (MultinomialNB),Library,Hostel & Maintenance,6
+grievance,task9,Naive Bayes (MultinomialNB),Library,Mess & Food Services,30
+grievance,task9,Naive Bayes (MultinomialNB),Library,IT Services,0
+grievance,task9,Naive Bayes (MultinomialNB),Library,Library,11
+grievance,task9,Logistic Regression,Academics,Academics,7
+grievance,task9,Logistic Regression,Academics,Examination,30
+grievance,task9,Logistic Regression,Academics,Placement,6
+grievance,task9,Logistic Regression,Academics,Finance,9
+grievance,task9,Logistic Regression,Academics,Hostel & Maintenance,0
+grievance,task9,Logistic Regression,Academics,Mess & Food Services,10
+grievance,task9,Logistic Regression,Academics,IT Services,3
+grievance,task9,Logistic Regression,Academics,Library,5
+grievance,task9,Logistic Regression,Examination,Academics,26
+grievance,task9,Logistic Regression,Examination,Examination,30
+grievance,task9,Logistic Regression,Examination,Placement,0
+grievance,task9,Logistic Regression,Examination,Finance,7
+grievance,task9,Logistic Regression,Examination,Hostel & Maintenance,0
+grievance,task9,Logistic Regression,Examination,Mess & Food Services,7
+grievance,task9,Logistic Regression,Examination,IT Services,0
+grievance,task9,Logistic Regression,Examination,Library,0
+grievance,task9,Logistic Regression,Placement,Academics,0
+grievance,task9,Logistic Regression,Placement,Examination,0
+grievance,task9,Logistic Regression,Placement,Placement,43
+grievance,task9,Logistic Regression,Placement,Finance,2
+grievance,task9,Logistic Regression,Placement,Hostel & Maintenance,0
+grievance,task9,Logistic Regression,Placement,Mess & Food Services,8
+grievance,task9,Logistic Regression,Placement,IT Services,14
+grievance,task9,Logistic Regression,Placement,Library,3
+grievance,task9,Logistic Regression,Finance,Academics,0
+grievance,task9,Logistic Regression,Finance,Examination,0
+grievance,task9,Logistic Regression,Finance,Placement,26
+grievance,task9,Logistic Regression,Finance,Finance,38
+grievance,task9,Logistic Regression,Finance,Hostel & Maintenance,1
+grievance,task9,Logistic Regression,Finance,Mess & Food Services,2
+grievance,task9,Logistic Regression,Finance,IT Services,3
+grievance,task9,Logistic Regression,Finance,Library,0
+grievance,task9,Logistic Regression,Hostel & Maintenance,Academics,0
+grievance,task9,Logistic Regression,Hostel & Maintenance,Examination,0
+grievance,task9,Logistic Regression,Hostel & Maintenance,Placement,5
+grievance,task9,Logistic Regression,Hostel & Maintenance,Finance,5
+grievance,task9,Logistic Regression,Hostel & Maintenance,Hostel & Maintenance,30
+grievance,task9,Logistic Regression,Hostel & Maintenance,Mess & Food Services,0
+grievance,task9,Logistic Regression,Hostel & Maintenance,IT Services,30
+grievance,task9,Logistic Regression,Hostel & Maintenance,Library,0
+grievance,task9,Logistic Regression,Mess & Food Services,Academics,19
+grievance,task9,Logistic Regression,Mess & Food Services,Examination,0
+grievance,task9,Logistic Regression,Mess & Food Services,Placement,1
+grievance,task9,Logistic Regression,Mess & Food Services,Finance,15
+grievance,task9,Logistic Regression,Mess & Food Services,Hostel & Maintenance,5
+grievance,task9,Logistic Regression,Mess & Food Services,Mess & Food Services,22
+grievance,task9,Logistic Regression,Mess & Food Services,IT Services,6
+grievance,task9,Logistic Regression,Mess & Food Services,Library,2
+grievance,task9,Logistic Regression,IT Services,Academics,0
+grievance,task9,Logistic Regression,IT Services,Examination,0
+grievance,task9,Logistic Regression,IT Services,Placement,0
+grievance,task9,Logistic Regression,IT Services,Finance,0
+grievance,task9,Logistic Regression,IT Services,Hostel & Maintenance,0
+grievance,task9,Logistic Regression,IT Services,Mess & Food Services,2
+grievance,task9,Logistic Regression,IT Services,IT Services,59
+grievance,task9,Logistic Regression,IT Services,Library,4
+grievance,task9,Logistic Regression,Library,Academics,7
+grievance,task9,Logistic Regression,Library,Examination,8
+grievance,task9,Logistic Regression,Library,Placement,10
+grievance,task9,Logistic Regression,Library,Finance,0
+grievance,task9,Logistic Regression,Library,Hostel & Maintenance,0
+grievance,task9,Logistic Regression,Library,Mess & Food Services,15
+grievance,task9,Logistic Regression,Library,IT Services,0
+grievance,task9,Logistic Regression,Library,Library,30
+grievance,task9,SVM (Calibrated LinearSVC),Academics,Academics,5
+grievance,task9,SVM (Calibrated LinearSVC),Academics,Examination,30
+grievance,task9,SVM (Calibrated LinearSVC),Academics,Placement,0
+grievance,task9,SVM (Calibrated LinearSVC),Academics,Finance,6
+grievance,task9,SVM (Calibrated LinearSVC),Academics,Hostel & Maintenance,8
+grievance,task9,SVM (Calibrated LinearSVC),Academics,Mess & Food Services,14
+grievance,task9,SVM (Calibrated LinearSVC),Academics,IT Services,2
+grievance,task9,SVM (Calibrated LinearSVC),Academics,Library,5
+grievance,task9,SVM (Calibrated LinearSVC),Examination,Academics,15
+grievance,task9,SVM (Calibrated LinearSVC),Examination,Examination,42
+grievance,task9,SVM (Calibrated LinearSVC),Examination,Placement,0
+grievance,task9,SVM (Calibrated LinearSVC),Examination,Finance,10
+grievance,task9,SVM (Calibrated LinearSVC),Examination,Hostel & Maintenance,0
+grievance,task9,SVM (Calibrated LinearSVC),Examination,Mess & Food Services,3
+grievance,task9,SVM (Calibrated LinearSVC),Examination,IT Services,0
+grievance,task9,SVM (Calibrated LinearSVC),Examination,Library,0
+grievance,task9,SVM (Calibrated LinearSVC),Placement,Academics,1
+grievance,task9,SVM (Calibrated LinearSVC),Placement,Examination,0
+grievance,task9,SVM (Calibrated LinearSVC),Placement,Placement,45
+grievance,task9,SVM (Calibrated LinearSVC),Placement,Finance,0
+grievance,task9,SVM (Calibrated LinearSVC),Placement,Hostel & Maintenance,0
+grievance,task9,SVM (Calibrated LinearSVC),Placement,Mess & Food Services,4
+grievance,task9,SVM (Calibrated LinearSVC),Placement,IT Services,11
+grievance,task9,SVM (Calibrated LinearSVC),Placement,Library,9
+grievance,task9,SVM (Calibrated LinearSVC),Finance,Academics,0
+grievance,task9,SVM (Calibrated LinearSVC),Finance,Examination,0
+grievance,task9,SVM (Calibrated LinearSVC),Finance,Placement,16
+grievance,task9,SVM (Calibrated LinearSVC),Finance,Finance,35
+grievance,task9,SVM (Calibrated LinearSVC),Finance,Hostel & Maintenance,10
+grievance,task9,SVM (Calibrated LinearSVC),Finance,Mess & Food Services,3
+grievance,task9,SVM (Calibrated LinearSVC),Finance,IT Services,5
+grievance,task9,SVM (Calibrated LinearSVC),Finance,Library,1
+grievance,task9,SVM (Calibrated LinearSVC),Hostel & Maintenance,Academics,0
+grievance,task9,SVM (Calibrated LinearSVC),Hostel & Maintenance,Examination,0
+grievance,task9,SVM (Calibrated LinearSVC),Hostel & Maintenance,Placement,5
+grievance,task9,SVM (Calibrated LinearSVC),Hostel & Maintenance,Finance,5
+grievance,task9,SVM (Calibrated LinearSVC),Hostel & Maintenance,Hostel & Maintenance,30
+grievance,task9,SVM (Calibrated LinearSVC),Hostel & Maintenance,Mess & Food Services,0
+grievance,task9,SVM (Calibrated LinearSVC),Hostel & Maintenance,IT Services,30
+grievance,task9,SVM (Calibrated LinearSVC),Hostel & Maintenance,Library,0
+grievance,task9,SVM (Calibrated LinearSVC),Mess & Food Services,Academics,17
+grievance,task9,SVM (Calibrated LinearSVC),Mess & Food Services,Examination,0
+grievance,task9,SVM (Calibrated LinearSVC),Mess & Food Services,Placement,0
+grievance,task9,SVM (Calibrated LinearSVC),Mess & Food Services,Finance,17
+grievance,task9,SVM (Calibrated LinearSVC),Mess & Food Services,Hostel & Maintenance,5
+grievance,task9,SVM (Calibrated LinearSVC),Mess & Food Services,Mess & Food Services,26
+grievance,task9,SVM (Calibrated LinearSVC),Mess & Food Services,IT Services,5
+grievance,task9,SVM (Calibrated LinearSVC),Mess & Food Services,Library,0
+grievance,task9,SVM (Calibrated LinearSVC),IT Services,Academics,0
+grievance,task9,SVM (Calibrated LinearSVC),IT Services,Examination,0
+grievance,task9,SVM (Calibrated LinearSVC),IT Services,Placement,0
+grievance,task9,SVM (Calibrated LinearSVC),IT Services,Finance,0
+grievance,task9,SVM (Calibrated LinearSVC),IT Services,Hostel & Maintenance,0
+grievance,task9,SVM (Calibrated LinearSVC),IT Services,Mess & Food Services,0
+grievance,task9,SVM (Calibrated LinearSVC),IT Services,IT Services,59
+grievance,task9,SVM (Calibrated LinearSVC),IT Services,Library,6
+grievance,task9,SVM (Calibrated LinearSVC),Library,Academics,11
+grievance,task9,SVM (Calibrated LinearSVC),Library,Examination,7
+grievance,task9,SVM (Calibrated LinearSVC),Library,Placement,8
+grievance,task9,SVM (Calibrated LinearSVC),Library,Finance,0
+grievance,task9,SVM (Calibrated LinearSVC),Library,Hostel & Maintenance,0
+grievance,task9,SVM (Calibrated LinearSVC),Library,Mess & Food Services,9
+grievance,task9,SVM (Calibrated LinearSVC),Library,IT Services,0
+grievance,task9,SVM (Calibrated LinearSVC),Library,Library,35
+grievance,task9,DNN - batch_gd,Academics,Academics,10
+grievance,task9,DNN - batch_gd,Academics,Examination,2
+grievance,task9,DNN - batch_gd,Academics,Placement,6
+grievance,task9,DNN - batch_gd,Academics,Finance,22
+grievance,task9,DNN - batch_gd,Academics,Hostel & Maintenance,16
+grievance,task9,DNN - batch_gd,Academics,Mess & Food Services,0
+grievance,task9,DNN - batch_gd,Academics,IT Services,12
+grievance,task9,DNN - batch_gd,Academics,Library,2
+grievance,task9,DNN - batch_gd,Examination,Academics,15
+grievance,task9,DNN - batch_gd,Examination,Examination,2
+grievance,task9,DNN - batch_gd,Examination,Placement,3
+grievance,task9,DNN - batch_gd,Examination,Finance,20
+grievance,task9,DNN - batch_gd,Examination,Hostel & Maintenance,21
+grievance,task9,DNN - batch_gd,Examination,Mess & Food Services,0
+grievance,task9,DNN - batch_gd,Examination,IT Services,9
+grievance,task9,DNN - batch_gd,Examination,Library,0
+grievance,task9,DNN - batch_gd,Placement,Academics,12
+grievance,task9,DNN - batch_gd,Placement,Examination,2
+grievance,task9,DNN - batch_gd,Placement,Placement,3
+grievance,task9,DNN - batch_gd,Placement,Finance,24
+grievance,task9,DNN - batch_gd,Placement,Hostel & Maintenance,10
+grievance,task9,DNN - batch_gd,Placement,Mess & Food Services,1
+grievance,task9,DNN - batch_gd,Placement,IT Services,17
+grievance,task9,DNN - batch_gd,Placement,Library,1
+grievance,task9,DNN - batch_gd,Finance,Academics,8
+grievance,task9,DNN - batch_gd,Finance,Examination,0
+grievance,task9,DNN - batch_gd,Finance,Placement,5
+grievance,task9,DNN - batch_gd,Finance,Finance,31
+grievance,task9,DNN - batch_gd,Finance,Hostel & Maintenance,7
+grievance,task9,DNN - batch_gd,Finance,Mess & Food Services,0
+grievance,task9,DNN - batch_gd,Finance,IT Services,16
+grievance,task9,DNN - batch_gd,Finance,Library,3
+grievance,task9,DNN - batch_gd,Hostel & Maintenance,Academics,8
+grievance,task9,DNN - batch_gd,Hostel & Maintenance,Examination,1
+grievance,task9,DNN - batch_gd,Hostel & Maintenance,Placement,1
+grievance,task9,DNN - batch_gd,Hostel & Maintenance,Finance,36
+grievance,task9,DNN - batch_gd,Hostel & Maintenance,Hostel & Maintenance,16
+grievance,task9,DNN - batch_gd,Hostel & Maintenance,Mess & Food Services,1
+grievance,task9,DNN - batch_gd,Hostel & Maintenance,IT Services,5
+grievance,task9,DNN - batch_gd,Hostel & Maintenance,Library,2
+grievance,task9,DNN - batch_gd,Mess & Food Services,Academics,10
+grievance,task9,DNN - batch_gd,Mess & Food Services,Examination,3
+grievance,task9,DNN - batch_gd,Mess & Food Services,Placement,2
+grievance,task9,DNN - batch_gd,Mess & Food Services,Finance,17
+grievance,task9,DNN - batch_gd,Mess & Food Services,Hostel & Maintenance,26
+grievance,task9,DNN - batch_gd,Mess & Food Services,Mess & Food Services,0
+grievance,task9,DNN - batch_gd,Mess & Food Services,IT Services,10
+grievance,task9,DNN - batch_gd,Mess & Food Services,Library,2
+grievance,task9,DNN - batch_gd,IT Services,Academics,9
+grievance,task9,DNN - batch_gd,IT Services,Examination,1
+grievance,task9,DNN - batch_gd,IT Services,Placement,3
+grievance,task9,DNN - batch_gd,IT Services,Finance,16
+grievance,task9,DNN - batch_gd,IT Services,Hostel & Maintenance,9
+grievance,task9,DNN - batch_gd,IT Services,Mess & Food Services,0
+grievance,task9,DNN - batch_gd,IT Services,IT Services,25
+grievance,task9,DNN - batch_gd,IT Services,Library,2
+grievance,task9,DNN - batch_gd,Library,Academics,9
+grievance,task9,DNN - batch_gd,Library,Examination,1
+grievance,task9,DNN - batch_gd,Library,Placement,4
+grievance,task9,DNN - batch_gd,Library,Finance,6
+grievance,task9,DNN - batch_gd,Library,Hostel & Maintenance,10
+grievance,task9,DNN - batch_gd,Library,Mess & Food Services,0
+grievance,task9,DNN - batch_gd,Library,IT Services,36
+grievance,task9,DNN - batch_gd,Library,Library,4
+grievance,task9,DNN - sgd,Academics,Academics,0
+grievance,task9,DNN - sgd,Academics,Examination,29
+grievance,task9,DNN - sgd,Academics,Placement,0
+grievance,task9,DNN - sgd,Academics,Finance,1
+grievance,task9,DNN - sgd,Academics,Hostel & Maintenance,0
+grievance,task9,DNN - sgd,Academics,Mess & Food Services,16
+grievance,task9,DNN - sgd,Academics,IT Services,11
+grievance,task9,DNN - sgd,Academics,Library,13
+grievance,task9,DNN - sgd,Examination,Academics,29
+grievance,task9,DNN - sgd,Examination,Examination,23
+grievance,task9,DNN - sgd,Examination,Placement,2
+grievance,task9,DNN - sgd,Examination,Finance,1
+grievance,task9,DNN - sgd,Examination,Hostel & Maintenance,0
+grievance,task9,DNN - sgd,Examination,Mess & Food Services,11
+grievance,task9,DNN - sgd,Examination,IT Services,1
+grievance,task9,DNN - sgd,Examination,Library,3
+grievance,task9,DNN - sgd,Placement,Academics,5
+grievance,task9,DNN - sgd,Placement,Examination,4
+grievance,task9,DNN - sgd,Placement,Placement,21
+grievance,task9,DNN - sgd,Placement,Finance,1
+grievance,task9,DNN - sgd,Placement,Hostel & Maintenance,0
+grievance,task9,DNN - sgd,Placement,Mess & Food Services,5
+grievance,task9,DNN - sgd,Placement,IT Services,22
+grievance,task9,DNN - sgd,Placement,Library,12
+grievance,task9,DNN - sgd,Finance,Academics,0
+grievance,task9,DNN - sgd,Finance,Examination,9
+grievance,task9,DNN - sgd,Finance,Placement,10
+grievance,task9,DNN - sgd,Finance,Finance,40
+grievance,task9,DNN - sgd,Finance,Hostel & Maintenance,0
+grievance,task9,DNN - sgd,Finance,Mess & Food Services,0
+grievance,task9,DNN - sgd,Finance,IT Services,11
+grievance,task9,DNN - sgd,Finance,Library,0
+grievance,task9,DNN - sgd,Hostel & Maintenance,Academics,1
+grievance,task9,DNN - sgd,Hostel & Maintenance,Examination,8
+grievance,task9,DNN - sgd,Hostel & Maintenance,Placement,0
+grievance,task9,DNN - sgd,Hostel & Maintenance,Finance,5
+grievance,task9,DNN - sgd,Hostel & Maintenance,Hostel & Maintenance,2
+grievance,task9,DNN - sgd,Hostel & Maintenance,Mess & Food Services,10
+grievance,task9,DNN - sgd,Hostel & Maintenance,IT Services,24
+grievance,task9,DNN - sgd,Hostel & Maintenance,Library,20
+grievance,task9,DNN - sgd,Mess & Food Services,Academics,26
+grievance,task9,DNN - sgd,Mess & Food Services,Examination,7
+grievance,task9,DNN - sgd,Mess & Food Services,Placement,0
+grievance,task9,DNN - sgd,Mess & Food Services,Finance,0
+grievance,task9,DNN - sgd,Mess & Food Services,Hostel & Maintenance,0
+grievance,task9,DNN - sgd,Mess & Food Services,Mess & Food Services,2
+grievance,task9,DNN - sgd,Mess & Food Services,IT Services,3
+grievance,task9,DNN - sgd,Mess & Food Services,Library,32
+grievance,task9,DNN - sgd,IT Services,Academics,3
+grievance,task9,DNN - sgd,IT Services,Examination,0
+grievance,task9,DNN - sgd,IT Services,Placement,0
+grievance,task9,DNN - sgd,IT Services,Finance,0
+grievance,task9,DNN - sgd,IT Services,Hostel & Maintenance,0
+grievance,task9,DNN - sgd,IT Services,Mess & Food Services,16
+grievance,task9,DNN - sgd,IT Services,IT Services,45
+grievance,task9,DNN - sgd,IT Services,Library,1
+grievance,task9,DNN - sgd,Library,Academics,6
+grievance,task9,DNN - sgd,Library,Examination,1
+grievance,task9,DNN - sgd,Library,Placement,0
+grievance,task9,DNN - sgd,Library,Finance,0
+grievance,task9,DNN - sgd,Library,Hostel & Maintenance,0
+grievance,task9,DNN - sgd,Library,Mess & Food Services,7
+grievance,task9,DNN - sgd,Library,IT Services,41
+grievance,task9,DNN - sgd,Library,Library,15
+grievance,task9,DNN - mini_batch_gd,Academics,Academics,0
+grievance,task9,DNN - mini_batch_gd,Academics,Examination,28
+grievance,task9,DNN - mini_batch_gd,Academics,Placement,1
+grievance,task9,DNN - mini_batch_gd,Academics,Finance,2
+grievance,task9,DNN - mini_batch_gd,Academics,Hostel & Maintenance,0
+grievance,task9,DNN - mini_batch_gd,Academics,Mess & Food Services,25
+grievance,task9,DNN - mini_batch_gd,Academics,IT Services,2
+grievance,task9,DNN - mini_batch_gd,Academics,Library,12
+grievance,task9,DNN - mini_batch_gd,Examination,Academics,26
+grievance,task9,DNN - mini_batch_gd,Examination,Examination,15
+grievance,task9,DNN - mini_batch_gd,Examination,Placement,4
+grievance,task9,DNN - mini_batch_gd,Examination,Finance,2
+grievance,task9,DNN - mini_batch_gd,Examination,Hostel & Maintenance,0
+grievance,task9,DNN - mini_batch_gd,Examination,Mess & Food Services,21
+grievance,task9,DNN - mini_batch_gd,Examination,IT Services,0
+grievance,task9,DNN - mini_batch_gd,Examination,Library,2
+grievance,task9,DNN - mini_batch_gd,Placement,Academics,4
+grievance,task9,DNN - mini_batch_gd,Placement,Examination,2
+grievance,task9,DNN - mini_batch_gd,Placement,Placement,19
+grievance,task9,DNN - mini_batch_gd,Placement,Finance,0
+grievance,task9,DNN - mini_batch_gd,Placement,Hostel & Maintenance,0
+grievance,task9,DNN - mini_batch_gd,Placement,Mess & Food Services,33
+grievance,task9,DNN - mini_batch_gd,Placement,IT Services,7
+grievance,task9,DNN - mini_batch_gd,Placement,Library,5
+grievance,task9,DNN - mini_batch_gd,Finance,Academics,0
+grievance,task9,DNN - mini_batch_gd,Finance,Examination,5
+grievance,task9,DNN - mini_batch_gd,Finance,Placement,19
+grievance,task9,DNN - mini_batch_gd,Finance,Finance,41
+grievance,task9,DNN - mini_batch_gd,Finance,Hostel & Maintenance,0
+grievance,task9,DNN - mini_batch_gd,Finance,Mess & Food Services,4
+grievance,task9,DNN - mini_batch_gd,Finance,IT Services,1
+grievance,task9,DNN - mini_batch_gd,Finance,Library,0
+grievance,task9,DNN - mini_batch_gd,Hostel & Maintenance,Academics,0
+grievance,task9,DNN - mini_batch_gd,Hostel & Maintenance,Examination,1
+grievance,task9,DNN - mini_batch_gd,Hostel & Maintenance,Placement,1
+grievance,task9,DNN - mini_batch_gd,Hostel & Maintenance,Finance,5
+grievance,task9,DNN - mini_batch_gd,Hostel & Maintenance,Hostel & Maintenance,12
+grievance,task9,DNN - mini_batch_gd,Hostel & Maintenance,Mess & Food Services,22
+grievance,task9,DNN - mini_batch_gd,Hostel & Maintenance,IT Services,19
+grievance,task9,DNN - mini_batch_gd,Hostel & Maintenance,Library,10
+grievance,task9,DNN - mini_batch_gd,Mess & Food Services,Academics,15
+grievance,task9,DNN - mini_batch_gd,Mess & Food Services,Examination,12
+grievance,task9,DNN - mini_batch_gd,Mess & Food Services,Placement,1
+grievance,task9,DNN - mini_batch_gd,Mess & Food Services,Finance,0
+grievance,task9,DNN - mini_batch_gd,Mess & Food Services,Hostel & Maintenance,0
+grievance,task9,DNN - mini_batch_gd,Mess & Food Services,Mess & Food Services,21
+grievance,task9,DNN - mini_batch_gd,Mess & Food Services,IT Services,0
+grievance,task9,DNN - mini_batch_gd,Mess & Food Services,Library,21
+grievance,task9,DNN - mini_batch_gd,IT Services,Academics,1
+grievance,task9,DNN - mini_batch_gd,IT Services,Examination,0
+grievance,task9,DNN - mini_batch_gd,IT Services,Placement,0
+grievance,task9,DNN - mini_batch_gd,IT Services,Finance,0
+grievance,task9,DNN - mini_batch_gd,IT Services,Hostel & Maintenance,0
+grievance,task9,DNN - mini_batch_gd,IT Services,Mess & Food Services,25
+grievance,task9,DNN - mini_batch_gd,IT Services,IT Services,38
+grievance,task9,DNN - mini_batch_gd,IT Services,Library,1
+grievance,task9,DNN - mini_batch_gd,Library,Academics,4
+grievance,task9,DNN - mini_batch_gd,Library,Examination,7
+grievance,task9,DNN - mini_batch_gd,Library,Placement,4
+grievance,task9,DNN - mini_batch_gd,Library,Finance,0
+grievance,task9,DNN - mini_batch_gd,Library,Hostel & Maintenance,0
+grievance,task9,DNN - mini_batch_gd,Library,Mess & Food Services,13
+grievance,task9,DNN - mini_batch_gd,Library,IT Services,30
+grievance,task9,DNN - mini_batch_gd,Library,Library,12
+grievance,task9,DNN - momentum,Academics,Academics,0
+grievance,task9,DNN - momentum,Academics,Examination,30
+grievance,task9,DNN - momentum,Academics,Placement,2
+grievance,task9,DNN - momentum,Academics,Finance,0
+grievance,task9,DNN - momentum,Academics,Hostel & Maintenance,0
+grievance,task9,DNN - momentum,Academics,Mess & Food Services,22
+grievance,task9,DNN - momentum,Academics,IT Services,3
+grievance,task9,DNN - momentum,Academics,Library,13
+grievance,task9,DNN - momentum,Examination,Academics,31
+grievance,task9,DNN - momentum,Examination,Examination,17
+grievance,task9,DNN - momentum,Examination,Placement,5
+grievance,task9,DNN - momentum,Examination,Finance,1
+grievance,task9,DNN - momentum,Examination,Hostel & Maintenance,0
+grievance,task9,DNN - momentum,Examination,Mess & Food Services,12
+grievance,task9,DNN - momentum,Examination,IT Services,0
+grievance,task9,DNN - momentum,Examination,Library,4
+grievance,task9,DNN - momentum,Placement,Academics,5
+grievance,task9,DNN - momentum,Placement,Examination,3
+grievance,task9,DNN - momentum,Placement,Placement,23
+grievance,task9,DNN - momentum,Placement,Finance,0
+grievance,task9,DNN - momentum,Placement,Hostel & Maintenance,0
+grievance,task9,DNN - momentum,Placement,Mess & Food Services,21
+grievance,task9,DNN - momentum,Placement,IT Services,12
+grievance,task9,DNN - momentum,Placement,Library,6
+grievance,task9,DNN - momentum,Finance,Academics,0
+grievance,task9,DNN - momentum,Finance,Examination,8
+grievance,task9,DNN - momentum,Finance,Placement,21
+grievance,task9,DNN - momentum,Finance,Finance,39
+grievance,task9,DNN - momentum,Finance,Hostel & Maintenance,0
+grievance,task9,DNN - momentum,Finance,Mess & Food Services,1
+grievance,task9,DNN - momentum,Finance,IT Services,1
+grievance,task9,DNN - momentum,Finance,Library,0
+grievance,task9,DNN - momentum,Hostel & Maintenance,Academics,0
+grievance,task9,DNN - momentum,Hostel & Maintenance,Examination,5
+grievance,task9,DNN - momentum,Hostel & Maintenance,Placement,1
+grievance,task9,DNN - momentum,Hostel & Maintenance,Finance,4
+grievance,task9,DNN - momentum,Hostel & Maintenance,Hostel & Maintenance,9
+grievance,task9,DNN - momentum,Hostel & Maintenance,Mess & Food Services,14
+grievance,task9,DNN - momentum,Hostel & Maintenance,IT Services,23
+grievance,task9,DNN - momentum,Hostel & Maintenance,Library,14
+grievance,task9,DNN - momentum,Mess & Food Services,Academics,27
+grievance,task9,DNN - momentum,Mess & Food Services,Examination,7
+grievance,task9,DNN - momentum,Mess & Food Services,Placement,0
+grievance,task9,DNN - momentum,Mess & Food Services,Finance,0
+grievance,task9,DNN - momentum,Mess & Food Services,Hostel & Maintenance,1
+grievance,task9,DNN - momentum,Mess & Food Services,Mess & Food Services,11
+grievance,task9,DNN - momentum,Mess & Food Services,IT Services,1
+grievance,task9,DNN - momentum,Mess & Food Services,Library,23
+grievance,task9,DNN - momentum,IT Services,Academics,3
+grievance,task9,DNN - momentum,IT Services,Examination,0
+grievance,task9,DNN - momentum,IT Services,Placement,0
+grievance,task9,DNN - momentum,IT Services,Finance,0
+grievance,task9,DNN - momentum,IT Services,Hostel & Maintenance,0
+grievance,task9,DNN - momentum,IT Services,Mess & Food Services,20
+grievance,task9,DNN - momentum,IT Services,IT Services,41
+grievance,task9,DNN - momentum,IT Services,Library,1
+grievance,task9,DNN - momentum,Library,Academics,9
+grievance,task9,DNN - momentum,Library,Examination,5
+grievance,task9,DNN - momentum,Library,Placement,4
+grievance,task9,DNN - momentum,Library,Finance,0
+grievance,task9,DNN - momentum,Library,Hostel & Maintenance,0
+grievance,task9,DNN - momentum,Library,Mess & Food Services,9
+grievance,task9,DNN - momentum,Library,IT Services,32
+grievance,task9,DNN - momentum,Library,Library,11
+grievance,task9,DNN - rmsprop,Academics,Academics,1
+grievance,task9,DNN - rmsprop,Academics,Examination,29
+grievance,task9,DNN - rmsprop,Academics,Placement,0
+grievance,task9,DNN - rmsprop,Academics,Finance,8
+grievance,task9,DNN - rmsprop,Academics,Hostel & Maintenance,3
+grievance,task9,DNN - rmsprop,Academics,Mess & Food Services,8
+grievance,task9,DNN - rmsprop,Academics,IT Services,9
+grievance,task9,DNN - rmsprop,Academics,Library,12
+grievance,task9,DNN - rmsprop,Examination,Academics,16
+grievance,task9,DNN - rmsprop,Examination,Examination,26
+grievance,task9,DNN - rmsprop,Examination,Placement,8
+grievance,task9,DNN - rmsprop,Examination,Finance,4
+grievance,task9,DNN - rmsprop,Examination,Hostel & Maintenance,1
+grievance,task9,DNN - rmsprop,Examination,Mess & Food Services,9
+grievance,task9,DNN - rmsprop,Examination,IT Services,0
+grievance,task9,DNN - rmsprop,Examination,Library,6
+grievance,task9,DNN - rmsprop,Placement,Academics,3
+grievance,task9,DNN - rmsprop,Placement,Examination,3
+grievance,task9,DNN - rmsprop,Placement,Placement,44
+grievance,task9,DNN - rmsprop,Placement,Finance,7
+grievance,task9,DNN - rmsprop,Placement,Hostel & Maintenance,0
+grievance,task9,DNN - rmsprop,Placement,Mess & Food Services,3
+grievance,task9,DNN - rmsprop,Placement,IT Services,3
+grievance,task9,DNN - rmsprop,Placement,Library,7
+grievance,task9,DNN - rmsprop,Finance,Academics,0
+grievance,task9,DNN - rmsprop,Finance,Examination,4
+grievance,task9,DNN - rmsprop,Finance,Placement,21
+grievance,task9,DNN - rmsprop,Finance,Finance,44
+grievance,task9,DNN - rmsprop,Finance,Hostel & Maintenance,0
+grievance,task9,DNN - rmsprop,Finance,Mess & Food Services,0
+grievance,task9,DNN - rmsprop,Finance,IT Services,1
+grievance,task9,DNN - rmsprop,Finance,Library,0
+grievance,task9,DNN - rmsprop,Hostel & Maintenance,Academics,1
+grievance,task9,DNN - rmsprop,Hostel & Maintenance,Examination,2
+grievance,task9,DNN - rmsprop,Hostel & Maintenance,Placement,7
+grievance,task9,DNN - rmsprop,Hostel & Maintenance,Finance,10
+grievance,task9,DNN - rmsprop,Hostel & Maintenance,Hostel & Maintenance,10
+grievance,task9,DNN - rmsprop,Hostel & Maintenance,Mess & Food Services,9
+grievance,task9,DNN - rmsprop,Hostel & Maintenance,IT Services,25
+grievance,task9,DNN - rmsprop,Hostel & Maintenance,Library,6
+grievance,task9,DNN - rmsprop,Mess & Food Services,Academics,19
+grievance,task9,DNN - rmsprop,Mess & Food Services,Examination,12
+grievance,task9,DNN - rmsprop,Mess & Food Services,Placement,0
+grievance,task9,DNN - rmsprop,Mess & Food Services,Finance,0
+grievance,task9,DNN - rmsprop,Mess & Food Services,Hostel & Maintenance,5
+grievance,task9,DNN - rmsprop,Mess & Food Services,Mess & Food Services,10
+grievance,task9,DNN - rmsprop,Mess & Food Services,IT Services,0
+grievance,task9,DNN - rmsprop,Mess & Food Services,Library,24
+grievance,task9,DNN - rmsprop,IT Services,Academics,2
+grievance,task9,DNN - rmsprop,IT Services,Examination,2
+grievance,task9,DNN - rmsprop,IT Services,Placement,0
+grievance,task9,DNN - rmsprop,IT Services,Finance,0
+grievance,task9,DNN - rmsprop,IT Services,Hostel & Maintenance,0
+grievance,task9,DNN - rmsprop,IT Services,Mess & Food Services,21
+grievance,task9,DNN - rmsprop,IT Services,IT Services,40
+grievance,task9,DNN - rmsprop,IT Services,Library,0
+grievance,task9,DNN - rmsprop,Library,Academics,21
+grievance,task9,DNN - rmsprop,Library,Examination,13
+grievance,task9,DNN - rmsprop,Library,Placement,8
+grievance,task9,DNN - rmsprop,Library,Finance,0
+grievance,task9,DNN - rmsprop,Library,Hostel & Maintenance,0
+grievance,task9,DNN - rmsprop,Library,Mess & Food Services,4
+grievance,task9,DNN - rmsprop,Library,IT Services,11
+grievance,task9,DNN - rmsprop,Library,Library,13
+grievance,task9,DNN - adam,Academics,Academics,1
+grievance,task9,DNN - adam,Academics,Examination,29
+grievance,task9,DNN - adam,Academics,Placement,1
+grievance,task9,DNN - adam,Academics,Finance,6
+grievance,task9,DNN - adam,Academics,Hostel & Maintenance,2
+grievance,task9,DNN - adam,Academics,Mess & Food Services,13
+grievance,task9,DNN - adam,Academics,IT Services,8
+grievance,task9,DNN - adam,Academics,Library,10
+grievance,task9,DNN - adam,Examination,Academics,24
+grievance,task9,DNN - adam,Examination,Examination,19
+grievance,task9,DNN - adam,Examination,Placement,5
+grievance,task9,DNN - adam,Examination,Finance,7
+grievance,task9,DNN - adam,Examination,Hostel & Maintenance,1
+grievance,task9,DNN - adam,Examination,Mess & Food Services,8
+grievance,task9,DNN - adam,Examination,IT Services,2
+grievance,task9,DNN - adam,Examination,Library,4
+grievance,task9,DNN - adam,Placement,Academics,1
+grievance,task9,DNN - adam,Placement,Examination,1
+grievance,task9,DNN - adam,Placement,Placement,38
+grievance,task9,DNN - adam,Placement,Finance,2
+grievance,task9,DNN - adam,Placement,Hostel & Maintenance,0
+grievance,task9,DNN - adam,Placement,Mess & Food Services,10
+grievance,task9,DNN - adam,Placement,IT Services,8
+grievance,task9,DNN - adam,Placement,Library,10
+grievance,task9,DNN - adam,Finance,Academics,0
+grievance,task9,DNN - adam,Finance,Examination,2
+grievance,task9,DNN - adam,Finance,Placement,14
+grievance,task9,DNN - adam,Finance,Finance,43
+grievance,task9,DNN - adam,Finance,Hostel & Maintenance,0
+grievance,task9,DNN - adam,Finance,Mess & Food Services,1
+grievance,task9,DNN - adam,Finance,IT Services,10
+grievance,task9,DNN - adam,Finance,Library,0
+grievance,task9,DNN - adam,Hostel & Maintenance,Academics,0
+grievance,task9,DNN - adam,Hostel & Maintenance,Examination,3
+grievance,task9,DNN - adam,Hostel & Maintenance,Placement,7
+grievance,task9,DNN - adam,Hostel & Maintenance,Finance,10
+grievance,task9,DNN - adam,Hostel & Maintenance,Hostel & Maintenance,13
+grievance,task9,DNN - adam,Hostel & Maintenance,Mess & Food Services,13
+grievance,task9,DNN - adam,Hostel & Maintenance,IT Services,18
+grievance,task9,DNN - adam,Hostel & Maintenance,Library,6
+grievance,task9,DNN - adam,Mess & Food Services,Academics,22
+grievance,task9,DNN - adam,Mess & Food Services,Examination,8
+grievance,task9,DNN - adam,Mess & Food Services,Placement,0
+grievance,task9,DNN - adam,Mess & Food Services,Finance,1
+grievance,task9,DNN - adam,Mess & Food Services,Hostel & Maintenance,5
+grievance,task9,DNN - adam,Mess & Food Services,Mess & Food Services,10
+grievance,task9,DNN - adam,Mess & Food Services,IT Services,0
+grievance,task9,DNN - adam,Mess & Food Services,Library,24
+grievance,task9,DNN - adam,IT Services,Academics,3
+grievance,task9,DNN - adam,IT Services,Examination,1
+grievance,task9,DNN - adam,IT Services,Placement,0
+grievance,task9,DNN - adam,IT Services,Finance,0
+grievance,task9,DNN - adam,IT Services,Hostel & Maintenance,0
+grievance,task9,DNN - adam,IT Services,Mess & Food Services,20
+grievance,task9,DNN - adam,IT Services,IT Services,41
+grievance,task9,DNN - adam,IT Services,Library,0
+grievance,task9,DNN - adam,Library,Academics,17
+grievance,task9,DNN - adam,Library,Examination,12
+grievance,task9,DNN - adam,Library,Placement,3
+grievance,task9,DNN - adam,Library,Finance,0
+grievance,task9,DNN - adam,Library,Hostel & Maintenance,0
+grievance,task9,DNN - adam,Library,Mess & Food Services,6
+grievance,task9,DNN - adam,Library,IT Services,13
+grievance,task9,DNN - adam,Library,Library,19
+grievance,task9,DNN - Best (char_tfidf),Academics,Academics,5
+grievance,task9,DNN - Best (char_tfidf),Academics,Examination,32
+grievance,task9,DNN - Best (char_tfidf),Academics,Placement,2
+grievance,task9,DNN - Best (char_tfidf),Academics,Finance,14
+grievance,task9,DNN - Best (char_tfidf),Academics,Hostel & Maintenance,2
+grievance,task9,DNN - Best (char_tfidf),Academics,Mess & Food Services,8
+grievance,task9,DNN - Best (char_tfidf),Academics,IT Services,2
+grievance,task9,DNN - Best (char_tfidf),Academics,Library,5
+grievance,task9,DNN - Best (char_tfidf),Examination,Academics,24
+grievance,task9,DNN - Best (char_tfidf),Examination,Examination,33
+grievance,task9,DNN - Best (char_tfidf),Examination,Placement,0
+grievance,task9,DNN - Best (char_tfidf),Examination,Finance,13
+grievance,task9,DNN - Best (char_tfidf),Examination,Hostel & Maintenance,0
+grievance,task9,DNN - Best (char_tfidf),Examination,Mess & Food Services,0
+grievance,task9,DNN - Best (char_tfidf),Examination,IT Services,0
+grievance,task9,DNN - Best (char_tfidf),Examination,Library,0
+grievance,task9,DNN - Best (char_tfidf),Placement,Academics,0
+grievance,task9,DNN - Best (char_tfidf),Placement,Examination,0
+grievance,task9,DNN - Best (char_tfidf),Placement,Placement,42
+grievance,task9,DNN - Best (char_tfidf),Placement,Finance,1
+grievance,task9,DNN - Best (char_tfidf),Placement,Hostel & Maintenance,0
+grievance,task9,DNN - Best (char_tfidf),Placement,Mess & Food Services,7
+grievance,task9,DNN - Best (char_tfidf),Placement,IT Services,13
+grievance,task9,DNN - Best (char_tfidf),Placement,Library,7
+grievance,task9,DNN - Best (char_tfidf),Finance,Academics,0
+grievance,task9,DNN - Best (char_tfidf),Finance,Examination,0
+grievance,task9,DNN - Best (char_tfidf),Finance,Placement,10
+grievance,task9,DNN - Best (char_tfidf),Finance,Finance,45
+grievance,task9,DNN - Best (char_tfidf),Finance,Hostel & Maintenance,10
+grievance,task9,DNN - Best (char_tfidf),Finance,Mess & Food Services,1
+grievance,task9,DNN - Best (char_tfidf),Finance,IT Services,3
+grievance,task9,DNN - Best (char_tfidf),Finance,Library,1
+grievance,task9,DNN - Best (char_tfidf),Hostel & Maintenance,Academics,0
+grievance,task9,DNN - Best (char_tfidf),Hostel & Maintenance,Examination,0
+grievance,task9,DNN - Best (char_tfidf),Hostel & Maintenance,Placement,5
+grievance,task9,DNN - Best (char_tfidf),Hostel & Maintenance,Finance,5
+grievance,task9,DNN - Best (char_tfidf),Hostel & Maintenance,Hostel & Maintenance,30
+grievance,task9,DNN - Best (char_tfidf),Hostel & Maintenance,Mess & Food Services,0
+grievance,task9,DNN - Best (char_tfidf),Hostel & Maintenance,IT Services,30
+grievance,task9,DNN - Best (char_tfidf),Hostel & Maintenance,Library,0
+grievance,task9,DNN - Best (char_tfidf),Mess & Food Services,Academics,19
+grievance,task9,DNN - Best (char_tfidf),Mess & Food Services,Examination,5
+grievance,task9,DNN - Best (char_tfidf),Mess & Food Services,Placement,1
+grievance,task9,DNN - Best (char_tfidf),Mess & Food Services,Finance,10
+grievance,task9,DNN - Best (char_tfidf),Mess & Food Services,Hostel & Maintenance,5
+grievance,task9,DNN - Best (char_tfidf),Mess & Food Services,Mess & Food Services,15
+grievance,task9,DNN - Best (char_tfidf),Mess & Food Services,IT Services,4
+grievance,task9,DNN - Best (char_tfidf),Mess & Food Services,Library,11
+grievance,task9,DNN - Best (char_tfidf),IT Services,Academics,0
+grievance,task9,DNN - Best (char_tfidf),IT Services,Examination,0
+grievance,task9,DNN - Best (char_tfidf),IT Services,Placement,0
+grievance,task9,DNN - Best (char_tfidf),IT Services,Finance,0
+grievance,task9,DNN - Best (char_tfidf),IT Services,Hostel & Maintenance,0
+grievance,task9,DNN - Best (char_tfidf),IT Services,Mess & Food Services,0
+grievance,task9,DNN - Best (char_tfidf),IT Services,IT Services,59
+grievance,task9,DNN - Best (char_tfidf),IT Services,Library,6
+grievance,task9,DNN - Best (char_tfidf),Library,Academics,11
+grievance,task9,DNN - Best (char_tfidf),Library,Examination,6
+grievance,task9,DNN - Best (char_tfidf),Library,Placement,8
+grievance,task9,DNN - Best (char_tfidf),Library,Finance,0
+grievance,task9,DNN - Best (char_tfidf),Library,Hostel & Maintenance,0
+grievance,task9,DNN - Best (char_tfidf),Library,Mess & Food Services,15
+grievance,task9,DNN - Best (char_tfidf),Library,IT Services,0
+grievance,task9,DNN - Best (char_tfidf),Library,Library,30
+grievance,final,V1 Direct LinearSVC_C5 (char),Academics,Academics,5
+grievance,final,V1 Direct LinearSVC_C5 (char),Academics,Examination,30
+grievance,final,V1 Direct LinearSVC_C5 (char),Academics,Placement,0
+grievance,final,V1 Direct LinearSVC_C5 (char),Academics,Finance,6
+grievance,final,V1 Direct LinearSVC_C5 (char),Academics,Hostel & Maintenance,8
+grievance,final,V1 Direct LinearSVC_C5 (char),Academics,Mess & Food Services,14
+grievance,final,V1 Direct LinearSVC_C5 (char),Academics,IT Services,2
+grievance,final,V1 Direct LinearSVC_C5 (char),Academics,Library,5
+grievance,final,V1 Direct LinearSVC_C5 (char),Examination,Academics,15
+grievance,final,V1 Direct LinearSVC_C5 (char),Examination,Examination,42
+grievance,final,V1 Direct LinearSVC_C5 (char),Examination,Placement,0
+grievance,final,V1 Direct LinearSVC_C5 (char),Examination,Finance,10
+grievance,final,V1 Direct LinearSVC_C5 (char),Examination,Hostel & Maintenance,0
+grievance,final,V1 Direct LinearSVC_C5 (char),Examination,Mess & Food Services,3
+grievance,final,V1 Direct LinearSVC_C5 (char),Examination,IT Services,0
+grievance,final,V1 Direct LinearSVC_C5 (char),Examination,Library,0
+grievance,final,V1 Direct LinearSVC_C5 (char),Placement,Academics,1
+grievance,final,V1 Direct LinearSVC_C5 (char),Placement,Examination,0
+grievance,final,V1 Direct LinearSVC_C5 (char),Placement,Placement,45
+grievance,final,V1 Direct LinearSVC_C5 (char),Placement,Finance,0
+grievance,final,V1 Direct LinearSVC_C5 (char),Placement,Hostel & Maintenance,0
+grievance,final,V1 Direct LinearSVC_C5 (char),Placement,Mess & Food Services,4
+grievance,final,V1 Direct LinearSVC_C5 (char),Placement,IT Services,11
+grievance,final,V1 Direct LinearSVC_C5 (char),Placement,Library,9
+grievance,final,V1 Direct LinearSVC_C5 (char),Finance,Academics,0
+grievance,final,V1 Direct LinearSVC_C5 (char),Finance,Examination,0
+grievance,final,V1 Direct LinearSVC_C5 (char),Finance,Placement,16
+grievance,final,V1 Direct LinearSVC_C5 (char),Finance,Finance,35
+grievance,final,V1 Direct LinearSVC_C5 (char),Finance,Hostel & Maintenance,10
+grievance,final,V1 Direct LinearSVC_C5 (char),Finance,Mess & Food Services,3
+grievance,final,V1 Direct LinearSVC_C5 (char),Finance,IT Services,5
+grievance,final,V1 Direct LinearSVC_C5 (char),Finance,Library,1
+grievance,final,V1 Direct LinearSVC_C5 (char),Hostel & Maintenance,Academics,0
+grievance,final,V1 Direct LinearSVC_C5 (char),Hostel & Maintenance,Examination,0
+grievance,final,V1 Direct LinearSVC_C5 (char),Hostel & Maintenance,Placement,5
+grievance,final,V1 Direct LinearSVC_C5 (char),Hostel & Maintenance,Finance,5
+grievance,final,V1 Direct LinearSVC_C5 (char),Hostel & Maintenance,Hostel & Maintenance,30
+grievance,final,V1 Direct LinearSVC_C5 (char),Hostel & Maintenance,Mess & Food Services,0
+grievance,final,V1 Direct LinearSVC_C5 (char),Hostel & Maintenance,IT Services,30
+grievance,final,V1 Direct LinearSVC_C5 (char),Hostel & Maintenance,Library,0
+grievance,final,V1 Direct LinearSVC_C5 (char),Mess & Food Services,Academics,17
+grievance,final,V1 Direct LinearSVC_C5 (char),Mess & Food Services,Examination,0
+grievance,final,V1 Direct LinearSVC_C5 (char),Mess & Food Services,Placement,0
+grievance,final,V1 Direct LinearSVC_C5 (char),Mess & Food Services,Finance,17
+grievance,final,V1 Direct LinearSVC_C5 (char),Mess & Food Services,Hostel & Maintenance,5
+grievance,final,V1 Direct LinearSVC_C5 (char),Mess & Food Services,Mess & Food Services,26
+grievance,final,V1 Direct LinearSVC_C5 (char),Mess & Food Services,IT Services,5
+grievance,final,V1 Direct LinearSVC_C5 (char),Mess & Food Services,Library,0
+grievance,final,V1 Direct LinearSVC_C5 (char),IT Services,Academics,0
+grievance,final,V1 Direct LinearSVC_C5 (char),IT Services,Examination,0
+grievance,final,V1 Direct LinearSVC_C5 (char),IT Services,Placement,0
+grievance,final,V1 Direct LinearSVC_C5 (char),IT Services,Finance,0
+grievance,final,V1 Direct LinearSVC_C5 (char),IT Services,Hostel & Maintenance,0
+grievance,final,V1 Direct LinearSVC_C5 (char),IT Services,Mess & Food Services,0
+grievance,final,V1 Direct LinearSVC_C5 (char),IT Services,IT Services,59
+grievance,final,V1 Direct LinearSVC_C5 (char),IT Services,Library,6
+grievance,final,V1 Direct LinearSVC_C5 (char),Library,Academics,11
+grievance,final,V1 Direct LinearSVC_C5 (char),Library,Examination,7
+grievance,final,V1 Direct LinearSVC_C5 (char),Library,Placement,8
+grievance,final,V1 Direct LinearSVC_C5 (char),Library,Finance,0
+grievance,final,V1 Direct LinearSVC_C5 (char),Library,Hostel & Maintenance,0
+grievance,final,V1 Direct LinearSVC_C5 (char),Library,Mess & Food Services,9
+grievance,final,V1 Direct LinearSVC_C5 (char),Library,IT Services,0
+grievance,final,V1 Direct LinearSVC_C5 (char),Library,Library,35
+grievance,final,V1 Direct LogReg_C5 (char),Academics,Academics,7
+grievance,final,V1 Direct LogReg_C5 (char),Academics,Examination,30
+grievance,final,V1 Direct LogReg_C5 (char),Academics,Placement,6
+grievance,final,V1 Direct LogReg_C5 (char),Academics,Finance,9
+grievance,final,V1 Direct LogReg_C5 (char),Academics,Hostel & Maintenance,0
+grievance,final,V1 Direct LogReg_C5 (char),Academics,Mess & Food Services,10
+grievance,final,V1 Direct LogReg_C5 (char),Academics,IT Services,3
+grievance,final,V1 Direct LogReg_C5 (char),Academics,Library,5
+grievance,final,V1 Direct LogReg_C5 (char),Examination,Academics,26
+grievance,final,V1 Direct LogReg_C5 (char),Examination,Examination,30
+grievance,final,V1 Direct LogReg_C5 (char),Examination,Placement,0
+grievance,final,V1 Direct LogReg_C5 (char),Examination,Finance,7
+grievance,final,V1 Direct LogReg_C5 (char),Examination,Hostel & Maintenance,0
+grievance,final,V1 Direct LogReg_C5 (char),Examination,Mess & Food Services,7
+grievance,final,V1 Direct LogReg_C5 (char),Examination,IT Services,0
+grievance,final,V1 Direct LogReg_C5 (char),Examination,Library,0
+grievance,final,V1 Direct LogReg_C5 (char),Placement,Academics,0
+grievance,final,V1 Direct LogReg_C5 (char),Placement,Examination,0
+grievance,final,V1 Direct LogReg_C5 (char),Placement,Placement,43
+grievance,final,V1 Direct LogReg_C5 (char),Placement,Finance,2
+grievance,final,V1 Direct LogReg_C5 (char),Placement,Hostel & Maintenance,0
+grievance,final,V1 Direct LogReg_C5 (char),Placement,Mess & Food Services,8
+grievance,final,V1 Direct LogReg_C5 (char),Placement,IT Services,14
+grievance,final,V1 Direct LogReg_C5 (char),Placement,Library,3
+grievance,final,V1 Direct LogReg_C5 (char),Finance,Academics,0
+grievance,final,V1 Direct LogReg_C5 (char),Finance,Examination,0
+grievance,final,V1 Direct LogReg_C5 (char),Finance,Placement,26
+grievance,final,V1 Direct LogReg_C5 (char),Finance,Finance,38
+grievance,final,V1 Direct LogReg_C5 (char),Finance,Hostel & Maintenance,1
+grievance,final,V1 Direct LogReg_C5 (char),Finance,Mess & Food Services,2
+grievance,final,V1 Direct LogReg_C5 (char),Finance,IT Services,3
+grievance,final,V1 Direct LogReg_C5 (char),Finance,Library,0
+grievance,final,V1 Direct LogReg_C5 (char),Hostel & Maintenance,Academics,0
+grievance,final,V1 Direct LogReg_C5 (char),Hostel & Maintenance,Examination,0
+grievance,final,V1 Direct LogReg_C5 (char),Hostel & Maintenance,Placement,5
+grievance,final,V1 Direct LogReg_C5 (char),Hostel & Maintenance,Finance,5
+grievance,final,V1 Direct LogReg_C5 (char),Hostel & Maintenance,Hostel & Maintenance,30
+grievance,final,V1 Direct LogReg_C5 (char),Hostel & Maintenance,Mess & Food Services,0
+grievance,final,V1 Direct LogReg_C5 (char),Hostel & Maintenance,IT Services,30
+grievance,final,V1 Direct LogReg_C5 (char),Hostel & Maintenance,Library,0
+grievance,final,V1 Direct LogReg_C5 (char),Mess & Food Services,Academics,19
+grievance,final,V1 Direct LogReg_C5 (char),Mess & Food Services,Examination,0
+grievance,final,V1 Direct LogReg_C5 (char),Mess & Food Services,Placement,1
+grievance,final,V1 Direct LogReg_C5 (char),Mess & Food Services,Finance,15
+grievance,final,V1 Direct LogReg_C5 (char),Mess & Food Services,Hostel & Maintenance,5
+grievance,final,V1 Direct LogReg_C5 (char),Mess & Food Services,Mess & Food Services,22
+grievance,final,V1 Direct LogReg_C5 (char),Mess & Food Services,IT Services,6
+grievance,final,V1 Direct LogReg_C5 (char),Mess & Food Services,Library,2
+grievance,final,V1 Direct LogReg_C5 (char),IT Services,Academics,0
+grievance,final,V1 Direct LogReg_C5 (char),IT Services,Examination,0
+grievance,final,V1 Direct LogReg_C5 (char),IT Services,Placement,0
+grievance,final,V1 Direct LogReg_C5 (char),IT Services,Finance,0
+grievance,final,V1 Direct LogReg_C5 (char),IT Services,Hostel & Maintenance,0
+grievance,final,V1 Direct LogReg_C5 (char),IT Services,Mess & Food Services,2
+grievance,final,V1 Direct LogReg_C5 (char),IT Services,IT Services,59
+grievance,final,V1 Direct LogReg_C5 (char),IT Services,Library,4
+grievance,final,V1 Direct LogReg_C5 (char),Library,Academics,7
+grievance,final,V1 Direct LogReg_C5 (char),Library,Examination,8
+grievance,final,V1 Direct LogReg_C5 (char),Library,Placement,10
+grievance,final,V1 Direct LogReg_C5 (char),Library,Finance,0
+grievance,final,V1 Direct LogReg_C5 (char),Library,Hostel & Maintenance,0
+grievance,final,V1 Direct LogReg_C5 (char),Library,Mess & Food Services,15
+grievance,final,V1 Direct LogReg_C5 (char),Library,IT Services,0
+grievance,final,V1 Direct LogReg_C5 (char),Library,Library,30
+grievance,final,V1 Direct NumPy DNN (char),Academics,Academics,5
+grievance,final,V1 Direct NumPy DNN (char),Academics,Examination,32
+grievance,final,V1 Direct NumPy DNN (char),Academics,Placement,2
+grievance,final,V1 Direct NumPy DNN (char),Academics,Finance,14
+grievance,final,V1 Direct NumPy DNN (char),Academics,Hostel & Maintenance,2
+grievance,final,V1 Direct NumPy DNN (char),Academics,Mess & Food Services,8
+grievance,final,V1 Direct NumPy DNN (char),Academics,IT Services,2
+grievance,final,V1 Direct NumPy DNN (char),Academics,Library,5
+grievance,final,V1 Direct NumPy DNN (char),Examination,Academics,24
+grievance,final,V1 Direct NumPy DNN (char),Examination,Examination,33
+grievance,final,V1 Direct NumPy DNN (char),Examination,Placement,0
+grievance,final,V1 Direct NumPy DNN (char),Examination,Finance,13
+grievance,final,V1 Direct NumPy DNN (char),Examination,Hostel & Maintenance,0
+grievance,final,V1 Direct NumPy DNN (char),Examination,Mess & Food Services,0
+grievance,final,V1 Direct NumPy DNN (char),Examination,IT Services,0
+grievance,final,V1 Direct NumPy DNN (char),Examination,Library,0
+grievance,final,V1 Direct NumPy DNN (char),Placement,Academics,0
+grievance,final,V1 Direct NumPy DNN (char),Placement,Examination,0
+grievance,final,V1 Direct NumPy DNN (char),Placement,Placement,42
+grievance,final,V1 Direct NumPy DNN (char),Placement,Finance,1
+grievance,final,V1 Direct NumPy DNN (char),Placement,Hostel & Maintenance,0
+grievance,final,V1 Direct NumPy DNN (char),Placement,Mess & Food Services,7
+grievance,final,V1 Direct NumPy DNN (char),Placement,IT Services,13
+grievance,final,V1 Direct NumPy DNN (char),Placement,Library,7
+grievance,final,V1 Direct NumPy DNN (char),Finance,Academics,0
+grievance,final,V1 Direct NumPy DNN (char),Finance,Examination,0
+grievance,final,V1 Direct NumPy DNN (char),Finance,Placement,10
+grievance,final,V1 Direct NumPy DNN (char),Finance,Finance,45
+grievance,final,V1 Direct NumPy DNN (char),Finance,Hostel & Maintenance,10
+grievance,final,V1 Direct NumPy DNN (char),Finance,Mess & Food Services,1
+grievance,final,V1 Direct NumPy DNN (char),Finance,IT Services,3
+grievance,final,V1 Direct NumPy DNN (char),Finance,Library,1
+grievance,final,V1 Direct NumPy DNN (char),Hostel & Maintenance,Academics,0
+grievance,final,V1 Direct NumPy DNN (char),Hostel & Maintenance,Examination,0
+grievance,final,V1 Direct NumPy DNN (char),Hostel & Maintenance,Placement,5
+grievance,final,V1 Direct NumPy DNN (char),Hostel & Maintenance,Finance,5
+grievance,final,V1 Direct NumPy DNN (char),Hostel & Maintenance,Hostel & Maintenance,30
+grievance,final,V1 Direct NumPy DNN (char),Hostel & Maintenance,Mess & Food Services,0
+grievance,final,V1 Direct NumPy DNN (char),Hostel & Maintenance,IT Services,30
+grievance,final,V1 Direct NumPy DNN (char),Hostel & Maintenance,Library,0
+grievance,final,V1 Direct NumPy DNN (char),Mess & Food Services,Academics,19
+grievance,final,V1 Direct NumPy DNN (char),Mess & Food Services,Examination,5
+grievance,final,V1 Direct NumPy DNN (char),Mess & Food Services,Placement,1
+grievance,final,V1 Direct NumPy DNN (char),Mess & Food Services,Finance,10
+grievance,final,V1 Direct NumPy DNN (char),Mess & Food Services,Hostel & Maintenance,5
+grievance,final,V1 Direct NumPy DNN (char),Mess & Food Services,Mess & Food Services,15
+grievance,final,V1 Direct NumPy DNN (char),Mess & Food Services,IT Services,4
+grievance,final,V1 Direct NumPy DNN (char),Mess & Food Services,Library,11
+grievance,final,V1 Direct NumPy DNN (char),IT Services,Academics,0
+grievance,final,V1 Direct NumPy DNN (char),IT Services,Examination,0
+grievance,final,V1 Direct NumPy DNN (char),IT Services,Placement,0
+grievance,final,V1 Direct NumPy DNN (char),IT Services,Finance,0
+grievance,final,V1 Direct NumPy DNN (char),IT Services,Hostel & Maintenance,0
+grievance,final,V1 Direct NumPy DNN (char),IT Services,Mess & Food Services,0
+grievance,final,V1 Direct NumPy DNN (char),IT Services,IT Services,59
+grievance,final,V1 Direct NumPy DNN (char),IT Services,Library,6
+grievance,final,V1 Direct NumPy DNN (char),Library,Academics,11
+grievance,final,V1 Direct NumPy DNN (char),Library,Examination,6
+grievance,final,V1 Direct NumPy DNN (char),Library,Placement,8
+grievance,final,V1 Direct NumPy DNN (char),Library,Finance,0
+grievance,final,V1 Direct NumPy DNN (char),Library,Hostel & Maintenance,0
+grievance,final,V1 Direct NumPy DNN (char),Library,Mess & Food Services,15
+grievance,final,V1 Direct NumPy DNN (char),Library,IT Services,0
+grievance,final,V1 Direct NumPy DNN (char),Library,Library,30
+grievance,final,V1 Direct NumPy DNN (svd 128d),Academics,Academics,0
+grievance,final,V1 Direct NumPy DNN (svd 128d),Academics,Examination,29
+grievance,final,V1 Direct NumPy DNN (svd 128d),Academics,Placement,0
+grievance,final,V1 Direct NumPy DNN (svd 128d),Academics,Finance,11
+grievance,final,V1 Direct NumPy DNN (svd 128d),Academics,Hostel & Maintenance,3
+grievance,final,V1 Direct NumPy DNN (svd 128d),Academics,Mess & Food Services,14
+grievance,final,V1 Direct NumPy DNN (svd 128d),Academics,IT Services,8
+grievance,final,V1 Direct NumPy DNN (svd 128d),Academics,Library,5
+grievance,final,V1 Direct NumPy DNN (svd 128d),Examination,Academics,26
+grievance,final,V1 Direct NumPy DNN (svd 128d),Examination,Examination,27
+grievance,final,V1 Direct NumPy DNN (svd 128d),Examination,Placement,4
+grievance,final,V1 Direct NumPy DNN (svd 128d),Examination,Finance,0
+grievance,final,V1 Direct NumPy DNN (svd 128d),Examination,Hostel & Maintenance,0
+grievance,final,V1 Direct NumPy DNN (svd 128d),Examination,Mess & Food Services,13
+grievance,final,V1 Direct NumPy DNN (svd 128d),Examination,IT Services,0
+grievance,final,V1 Direct NumPy DNN (svd 128d),Examination,Library,0
+grievance,final,V1 Direct NumPy DNN (svd 128d),Placement,Academics,0
+grievance,final,V1 Direct NumPy DNN (svd 128d),Placement,Examination,4
+grievance,final,V1 Direct NumPy DNN (svd 128d),Placement,Placement,34
+grievance,final,V1 Direct NumPy DNN (svd 128d),Placement,Finance,4
+grievance,final,V1 Direct NumPy DNN (svd 128d),Placement,Hostel & Maintenance,0
+grievance,final,V1 Direct NumPy DNN (svd 128d),Placement,Mess & Food Services,16
+grievance,final,V1 Direct NumPy DNN (svd 128d),Placement,IT Services,11
+grievance,final,V1 Direct NumPy DNN (svd 128d),Placement,Library,1
+grievance,final,V1 Direct NumPy DNN (svd 128d),Finance,Academics,0
+grievance,final,V1 Direct NumPy DNN (svd 128d),Finance,Examination,0
+grievance,final,V1 Direct NumPy DNN (svd 128d),Finance,Placement,13
+grievance,final,V1 Direct NumPy DNN (svd 128d),Finance,Finance,41
+grievance,final,V1 Direct NumPy DNN (svd 128d),Finance,Hostel & Maintenance,0
+grievance,final,V1 Direct NumPy DNN (svd 128d),Finance,Mess & Food Services,0
+grievance,final,V1 Direct NumPy DNN (svd 128d),Finance,IT Services,16
+grievance,final,V1 Direct NumPy DNN (svd 128d),Finance,Library,0
+grievance,final,V1 Direct NumPy DNN (svd 128d),Hostel & Maintenance,Academics,0
+grievance,final,V1 Direct NumPy DNN (svd 128d),Hostel & Maintenance,Examination,3
+grievance,final,V1 Direct NumPy DNN (svd 128d),Hostel & Maintenance,Placement,8
+grievance,final,V1 Direct NumPy DNN (svd 128d),Hostel & Maintenance,Finance,10
+grievance,final,V1 Direct NumPy DNN (svd 128d),Hostel & Maintenance,Hostel & Maintenance,12
+grievance,final,V1 Direct NumPy DNN (svd 128d),Hostel & Maintenance,Mess & Food Services,14
+grievance,final,V1 Direct NumPy DNN (svd 128d),Hostel & Maintenance,IT Services,21
+grievance,final,V1 Direct NumPy DNN (svd 128d),Hostel & Maintenance,Library,2
+grievance,final,V1 Direct NumPy DNN (svd 128d),Mess & Food Services,Academics,24
+grievance,final,V1 Direct NumPy DNN (svd 128d),Mess & Food Services,Examination,7
+grievance,final,V1 Direct NumPy DNN (svd 128d),Mess & Food Services,Placement,3
+grievance,final,V1 Direct NumPy DNN (svd 128d),Mess & Food Services,Finance,0
+grievance,final,V1 Direct NumPy DNN (svd 128d),Mess & Food Services,Hostel & Maintenance,0
+grievance,final,V1 Direct NumPy DNN (svd 128d),Mess & Food Services,Mess & Food Services,7
+grievance,final,V1 Direct NumPy DNN (svd 128d),Mess & Food Services,IT Services,0
+grievance,final,V1 Direct NumPy DNN (svd 128d),Mess & Food Services,Library,29
+grievance,final,V1 Direct NumPy DNN (svd 128d),IT Services,Academics,0
+grievance,final,V1 Direct NumPy DNN (svd 128d),IT Services,Examination,0
+grievance,final,V1 Direct NumPy DNN (svd 128d),IT Services,Placement,1
+grievance,final,V1 Direct NumPy DNN (svd 128d),IT Services,Finance,0
+grievance,final,V1 Direct NumPy DNN (svd 128d),IT Services,Hostel & Maintenance,1
+grievance,final,V1 Direct NumPy DNN (svd 128d),IT Services,Mess & Food Services,17
+grievance,final,V1 Direct NumPy DNN (svd 128d),IT Services,IT Services,46
+grievance,final,V1 Direct NumPy DNN (svd 128d),IT Services,Library,0
+grievance,final,V1 Direct NumPy DNN (svd 128d),Library,Academics,6
+grievance,final,V1 Direct NumPy DNN (svd 128d),Library,Examination,4
+grievance,final,V1 Direct NumPy DNN (svd 128d),Library,Placement,1
+grievance,final,V1 Direct NumPy DNN (svd 128d),Library,Finance,0
+grievance,final,V1 Direct NumPy DNN (svd 128d),Library,Hostel & Maintenance,0
+grievance,final,V1 Direct NumPy DNN (svd 128d),Library,Mess & Food Services,16
+grievance,final,V1 Direct NumPy DNN (svd 128d),Library,IT Services,21
+grievance,final,V1 Direct NumPy DNN (svd 128d),Library,Library,22
+grievance,final,V2 Hard Route LinearSVC (x-task),Academics,Academics,5
+grievance,final,V2 Hard Route LinearSVC (x-task),Academics,Examination,30
+grievance,final,V2 Hard Route LinearSVC (x-task),Academics,Placement,0
+grievance,final,V2 Hard Route LinearSVC (x-task),Academics,Finance,6
+grievance,final,V2 Hard Route LinearSVC (x-task),Academics,Hostel & Maintenance,8
+grievance,final,V2 Hard Route LinearSVC (x-task),Academics,Mess & Food Services,14
+grievance,final,V2 Hard Route LinearSVC (x-task),Academics,IT Services,2
+grievance,final,V2 Hard Route LinearSVC (x-task),Academics,Library,5
+grievance,final,V2 Hard Route LinearSVC (x-task),Examination,Academics,15
+grievance,final,V2 Hard Route LinearSVC (x-task),Examination,Examination,42
+grievance,final,V2 Hard Route LinearSVC (x-task),Examination,Placement,0
+grievance,final,V2 Hard Route LinearSVC (x-task),Examination,Finance,10
+grievance,final,V2 Hard Route LinearSVC (x-task),Examination,Hostel & Maintenance,0
+grievance,final,V2 Hard Route LinearSVC (x-task),Examination,Mess & Food Services,3
+grievance,final,V2 Hard Route LinearSVC (x-task),Examination,IT Services,0
+grievance,final,V2 Hard Route LinearSVC (x-task),Examination,Library,0
+grievance,final,V2 Hard Route LinearSVC (x-task),Placement,Academics,1
+grievance,final,V2 Hard Route LinearSVC (x-task),Placement,Examination,0
+grievance,final,V2 Hard Route LinearSVC (x-task),Placement,Placement,45
+grievance,final,V2 Hard Route LinearSVC (x-task),Placement,Finance,0
+grievance,final,V2 Hard Route LinearSVC (x-task),Placement,Hostel & Maintenance,0
+grievance,final,V2 Hard Route LinearSVC (x-task),Placement,Mess & Food Services,4
+grievance,final,V2 Hard Route LinearSVC (x-task),Placement,IT Services,11
+grievance,final,V2 Hard Route LinearSVC (x-task),Placement,Library,9
+grievance,final,V2 Hard Route LinearSVC (x-task),Finance,Academics,0
+grievance,final,V2 Hard Route LinearSVC (x-task),Finance,Examination,0
+grievance,final,V2 Hard Route LinearSVC (x-task),Finance,Placement,16
+grievance,final,V2 Hard Route LinearSVC (x-task),Finance,Finance,35
+grievance,final,V2 Hard Route LinearSVC (x-task),Finance,Hostel & Maintenance,10
+grievance,final,V2 Hard Route LinearSVC (x-task),Finance,Mess & Food Services,3
+grievance,final,V2 Hard Route LinearSVC (x-task),Finance,IT Services,5
+grievance,final,V2 Hard Route LinearSVC (x-task),Finance,Library,1
+grievance,final,V2 Hard Route LinearSVC (x-task),Hostel & Maintenance,Academics,0
+grievance,final,V2 Hard Route LinearSVC (x-task),Hostel & Maintenance,Examination,0
+grievance,final,V2 Hard Route LinearSVC (x-task),Hostel & Maintenance,Placement,5
+grievance,final,V2 Hard Route LinearSVC (x-task),Hostel & Maintenance,Finance,5
+grievance,final,V2 Hard Route LinearSVC (x-task),Hostel & Maintenance,Hostel & Maintenance,30
+grievance,final,V2 Hard Route LinearSVC (x-task),Hostel & Maintenance,Mess & Food Services,0
+grievance,final,V2 Hard Route LinearSVC (x-task),Hostel & Maintenance,IT Services,30
+grievance,final,V2 Hard Route LinearSVC (x-task),Hostel & Maintenance,Library,0
+grievance,final,V2 Hard Route LinearSVC (x-task),Mess & Food Services,Academics,17
+grievance,final,V2 Hard Route LinearSVC (x-task),Mess & Food Services,Examination,0
+grievance,final,V2 Hard Route LinearSVC (x-task),Mess & Food Services,Placement,0
+grievance,final,V2 Hard Route LinearSVC (x-task),Mess & Food Services,Finance,17
+grievance,final,V2 Hard Route LinearSVC (x-task),Mess & Food Services,Hostel & Maintenance,5
+grievance,final,V2 Hard Route LinearSVC (x-task),Mess & Food Services,Mess & Food Services,26
+grievance,final,V2 Hard Route LinearSVC (x-task),Mess & Food Services,IT Services,5
+grievance,final,V2 Hard Route LinearSVC (x-task),Mess & Food Services,Library,0
+grievance,final,V2 Hard Route LinearSVC (x-task),IT Services,Academics,0
+grievance,final,V2 Hard Route LinearSVC (x-task),IT Services,Examination,0
+grievance,final,V2 Hard Route LinearSVC (x-task),IT Services,Placement,0
+grievance,final,V2 Hard Route LinearSVC (x-task),IT Services,Finance,0
+grievance,final,V2 Hard Route LinearSVC (x-task),IT Services,Hostel & Maintenance,0
+grievance,final,V2 Hard Route LinearSVC (x-task),IT Services,Mess & Food Services,0
+grievance,final,V2 Hard Route LinearSVC (x-task),IT Services,IT Services,59
+grievance,final,V2 Hard Route LinearSVC (x-task),IT Services,Library,6
+grievance,final,V2 Hard Route LinearSVC (x-task),Library,Academics,11
+grievance,final,V2 Hard Route LinearSVC (x-task),Library,Examination,7
+grievance,final,V2 Hard Route LinearSVC (x-task),Library,Placement,8
+grievance,final,V2 Hard Route LinearSVC (x-task),Library,Finance,0
+grievance,final,V2 Hard Route LinearSVC (x-task),Library,Hostel & Maintenance,0
+grievance,final,V2 Hard Route LinearSVC (x-task),Library,Mess & Food Services,9
+grievance,final,V2 Hard Route LinearSVC (x-task),Library,IT Services,0
+grievance,final,V2 Hard Route LinearSVC (x-task),Library,Library,35
+grievance,final,V3 Prob Fusion LinearSVC (x-task),Academics,Academics,5
+grievance,final,V3 Prob Fusion LinearSVC (x-task),Academics,Examination,31
+grievance,final,V3 Prob Fusion LinearSVC (x-task),Academics,Placement,0
+grievance,final,V3 Prob Fusion LinearSVC (x-task),Academics,Finance,8
+grievance,final,V3 Prob Fusion LinearSVC (x-task),Academics,Hostel & Maintenance,5
+grievance,final,V3 Prob Fusion LinearSVC (x-task),Academics,Mess & Food Services,14
+grievance,final,V3 Prob Fusion LinearSVC (x-task),Academics,IT Services,2
+grievance,final,V3 Prob Fusion LinearSVC (x-task),Academics,Library,5
+grievance,final,V3 Prob Fusion LinearSVC (x-task),Examination,Academics,14
+grievance,final,V3 Prob Fusion LinearSVC (x-task),Examination,Examination,43
+grievance,final,V3 Prob Fusion LinearSVC (x-task),Examination,Placement,0
+grievance,final,V3 Prob Fusion LinearSVC (x-task),Examination,Finance,10
+grievance,final,V3 Prob Fusion LinearSVC (x-task),Examination,Hostel & Maintenance,0
+grievance,final,V3 Prob Fusion LinearSVC (x-task),Examination,Mess & Food Services,3
+grievance,final,V3 Prob Fusion LinearSVC (x-task),Examination,IT Services,0
+grievance,final,V3 Prob Fusion LinearSVC (x-task),Examination,Library,0
+grievance,final,V3 Prob Fusion LinearSVC (x-task),Placement,Academics,1
+grievance,final,V3 Prob Fusion LinearSVC (x-task),Placement,Examination,0
+grievance,final,V3 Prob Fusion LinearSVC (x-task),Placement,Placement,43
+grievance,final,V3 Prob Fusion LinearSVC (x-task),Placement,Finance,0
+grievance,final,V3 Prob Fusion LinearSVC (x-task),Placement,Hostel & Maintenance,0
+grievance,final,V3 Prob Fusion LinearSVC (x-task),Placement,Mess & Food Services,5
+grievance,final,V3 Prob Fusion LinearSVC (x-task),Placement,IT Services,13
+grievance,final,V3 Prob Fusion LinearSVC (x-task),Placement,Library,8
+grievance,final,V3 Prob Fusion LinearSVC (x-task),Finance,Academics,0
+grievance,final,V3 Prob Fusion LinearSVC (x-task),Finance,Examination,0
+grievance,final,V3 Prob Fusion LinearSVC (x-task),Finance,Placement,13
+grievance,final,V3 Prob Fusion LinearSVC (x-task),Finance,Finance,38
+grievance,final,V3 Prob Fusion LinearSVC (x-task),Finance,Hostel & Maintenance,10
+grievance,final,V3 Prob Fusion LinearSVC (x-task),Finance,Mess & Food Services,3
+grievance,final,V3 Prob Fusion LinearSVC (x-task),Finance,IT Services,5
+grievance,final,V3 Prob Fusion LinearSVC (x-task),Finance,Library,1
+grievance,final,V3 Prob Fusion LinearSVC (x-task),Hostel & Maintenance,Academics,0
+grievance,final,V3 Prob Fusion LinearSVC (x-task),Hostel & Maintenance,Examination,0
+grievance,final,V3 Prob Fusion LinearSVC (x-task),Hostel & Maintenance,Placement,5
+grievance,final,V3 Prob Fusion LinearSVC (x-task),Hostel & Maintenance,Finance,5
+grievance,final,V3 Prob Fusion LinearSVC (x-task),Hostel & Maintenance,Hostel & Maintenance,30
+grievance,final,V3 Prob Fusion LinearSVC (x-task),Hostel & Maintenance,Mess & Food Services,0
+grievance,final,V3 Prob Fusion LinearSVC (x-task),Hostel & Maintenance,IT Services,30
+grievance,final,V3 Prob Fusion LinearSVC (x-task),Hostel & Maintenance,Library,0
+grievance,final,V3 Prob Fusion LinearSVC (x-task),Mess & Food Services,Academics,16
+grievance,final,V3 Prob Fusion LinearSVC (x-task),Mess & Food Services,Examination,0
+grievance,final,V3 Prob Fusion LinearSVC (x-task),Mess & Food Services,Placement,0
+grievance,final,V3 Prob Fusion LinearSVC (x-task),Mess & Food Services,Finance,15
+grievance,final,V3 Prob Fusion LinearSVC (x-task),Mess & Food Services,Hostel & Maintenance,5
+grievance,final,V3 Prob Fusion LinearSVC (x-task),Mess & Food Services,Mess & Food Services,27
+grievance,final,V3 Prob Fusion LinearSVC (x-task),Mess & Food Services,IT Services,6
+grievance,final,V3 Prob Fusion LinearSVC (x-task),Mess & Food Services,Library,1
+grievance,final,V3 Prob Fusion LinearSVC (x-task),IT Services,Academics,0
+grievance,final,V3 Prob Fusion LinearSVC (x-task),IT Services,Examination,0
+grievance,final,V3 Prob Fusion LinearSVC (x-task),IT Services,Placement,0
+grievance,final,V3 Prob Fusion LinearSVC (x-task),IT Services,Finance,0
+grievance,final,V3 Prob Fusion LinearSVC (x-task),IT Services,Hostel & Maintenance,0
+grievance,final,V3 Prob Fusion LinearSVC (x-task),IT Services,Mess & Food Services,4
+grievance,final,V3 Prob Fusion LinearSVC (x-task),IT Services,IT Services,57
+grievance,final,V3 Prob Fusion LinearSVC (x-task),IT Services,Library,4
+grievance,final,V3 Prob Fusion LinearSVC (x-task),Library,Academics,11
+grievance,final,V3 Prob Fusion LinearSVC (x-task),Library,Examination,6
+grievance,final,V3 Prob Fusion LinearSVC (x-task),Library,Placement,8
+grievance,final,V3 Prob Fusion LinearSVC (x-task),Library,Finance,0
+grievance,final,V3 Prob Fusion LinearSVC (x-task),Library,Hostel & Maintenance,1
+grievance,final,V3 Prob Fusion LinearSVC (x-task),Library,Mess & Food Services,7
+grievance,final,V3 Prob Fusion LinearSVC (x-task),Library,IT Services,0
+grievance,final,V3 Prob Fusion LinearSVC (x-task),Library,Library,37
+grievance,final,V4 Hard Experts 3grp (x-task),Academics,Academics,8
+grievance,final,V4 Hard Experts 3grp (x-task),Academics,Examination,30
+grievance,final,V4 Hard Experts 3grp (x-task),Academics,Placement,4
+grievance,final,V4 Hard Experts 3grp (x-task),Academics,Finance,4
+grievance,final,V4 Hard Experts 3grp (x-task),Academics,Hostel & Maintenance,3
+grievance,final,V4 Hard Experts 3grp (x-task),Academics,Mess & Food Services,11
+grievance,final,V4 Hard Experts 3grp (x-task),Academics,IT Services,6
+grievance,final,V4 Hard Experts 3grp (x-task),Academics,Library,4
+grievance,final,V4 Hard Experts 3grp (x-task),Examination,Academics,16
+grievance,final,V4 Hard Experts 3grp (x-task),Examination,Examination,39
+grievance,final,V4 Hard Experts 3grp (x-task),Examination,Placement,0
+grievance,final,V4 Hard Experts 3grp (x-task),Examination,Finance,5
+grievance,final,V4 Hard Experts 3grp (x-task),Examination,Hostel & Maintenance,0
+grievance,final,V4 Hard Experts 3grp (x-task),Examination,Mess & Food Services,4
+grievance,final,V4 Hard Experts 3grp (x-task),Examination,IT Services,6
+grievance,final,V4 Hard Experts 3grp (x-task),Examination,Library,0
+grievance,final,V4 Hard Experts 3grp (x-task),Placement,Academics,3
+grievance,final,V4 Hard Experts 3grp (x-task),Placement,Examination,1
+grievance,final,V4 Hard Experts 3grp (x-task),Placement,Placement,40
+grievance,final,V4 Hard Experts 3grp (x-task),Placement,Finance,0
+grievance,final,V4 Hard Experts 3grp (x-task),Placement,Hostel & Maintenance,0
+grievance,final,V4 Hard Experts 3grp (x-task),Placement,Mess & Food Services,3
+grievance,final,V4 Hard Experts 3grp (x-task),Placement,IT Services,10
+grievance,final,V4 Hard Experts 3grp (x-task),Placement,Library,13
+grievance,final,V4 Hard Experts 3grp (x-task),Finance,Academics,2
+grievance,final,V4 Hard Experts 3grp (x-task),Finance,Examination,0
+grievance,final,V4 Hard Experts 3grp (x-task),Finance,Placement,17
+grievance,final,V4 Hard Experts 3grp (x-task),Finance,Finance,35
+grievance,final,V4 Hard Experts 3grp (x-task),Finance,Hostel & Maintenance,10
+grievance,final,V4 Hard Experts 3grp (x-task),Finance,Mess & Food Services,1
+grievance,final,V4 Hard Experts 3grp (x-task),Finance,IT Services,5
+grievance,final,V4 Hard Experts 3grp (x-task),Finance,Library,0
+grievance,final,V4 Hard Experts 3grp (x-task),Hostel & Maintenance,Academics,1
+grievance,final,V4 Hard Experts 3grp (x-task),Hostel & Maintenance,Examination,9
+grievance,final,V4 Hard Experts 3grp (x-task),Hostel & Maintenance,Placement,5
+grievance,final,V4 Hard Experts 3grp (x-task),Hostel & Maintenance,Finance,0
+grievance,final,V4 Hard Experts 3grp (x-task),Hostel & Maintenance,Hostel & Maintenance,25
+grievance,final,V4 Hard Experts 3grp (x-task),Hostel & Maintenance,Mess & Food Services,0
+grievance,final,V4 Hard Experts 3grp (x-task),Hostel & Maintenance,IT Services,30
+grievance,final,V4 Hard Experts 3grp (x-task),Hostel & Maintenance,Library,0
+grievance,final,V4 Hard Experts 3grp (x-task),Mess & Food Services,Academics,12
+grievance,final,V4 Hard Experts 3grp (x-task),Mess & Food Services,Examination,4
+grievance,final,V4 Hard Experts 3grp (x-task),Mess & Food Services,Placement,0
+grievance,final,V4 Hard Experts 3grp (x-task),Mess & Food Services,Finance,1
+grievance,final,V4 Hard Experts 3grp (x-task),Mess & Food Services,Hostel & Maintenance,5
+grievance,final,V4 Hard Experts 3grp (x-task),Mess & Food Services,Mess & Food Services,25
+grievance,final,V4 Hard Experts 3grp (x-task),Mess & Food Services,IT Services,16
+grievance,final,V4 Hard Experts 3grp (x-task),Mess & Food Services,Library,7
+grievance,final,V4 Hard Experts 3grp (x-task),IT Services,Academics,3
+grievance,final,V4 Hard Experts 3grp (x-task),IT Services,Examination,0
+grievance,final,V4 Hard Experts 3grp (x-task),IT Services,Placement,0
+grievance,final,V4 Hard Experts 3grp (x-task),IT Services,Finance,0
+grievance,final,V4 Hard Experts 3grp (x-task),IT Services,Hostel & Maintenance,0
+grievance,final,V4 Hard Experts 3grp (x-task),IT Services,Mess & Food Services,1
+grievance,final,V4 Hard Experts 3grp (x-task),IT Services,IT Services,56
+grievance,final,V4 Hard Experts 3grp (x-task),IT Services,Library,5
+grievance,final,V4 Hard Experts 3grp (x-task),Library,Academics,14
+grievance,final,V4 Hard Experts 3grp (x-task),Library,Examination,8
+grievance,final,V4 Hard Experts 3grp (x-task),Library,Placement,7
+grievance,final,V4 Hard Experts 3grp (x-task),Library,Finance,0
+grievance,final,V4 Hard Experts 3grp (x-task),Library,Hostel & Maintenance,0
+grievance,final,V4 Hard Experts 3grp (x-task),Library,Mess & Food Services,4
+grievance,final,V4 Hard Experts 3grp (x-task),Library,IT Services,0
+grievance,final,V4 Hard Experts 3grp (x-task),Library,Library,37
+grievance,final,V5 Soft MoE 3grp (x-task),Academics,Academics,10
+grievance,final,V5 Soft MoE 3grp (x-task),Academics,Examination,30
+grievance,final,V5 Soft MoE 3grp (x-task),Academics,Placement,5
+grievance,final,V5 Soft MoE 3grp (x-task),Academics,Finance,1
+grievance,final,V5 Soft MoE 3grp (x-task),Academics,Hostel & Maintenance,3
+grievance,final,V5 Soft MoE 3grp (x-task),Academics,Mess & Food Services,10
+grievance,final,V5 Soft MoE 3grp (x-task),Academics,IT Services,6
+grievance,final,V5 Soft MoE 3grp (x-task),Academics,Library,5
+grievance,final,V5 Soft MoE 3grp (x-task),Examination,Academics,21
+grievance,final,V5 Soft MoE 3grp (x-task),Examination,Examination,34
+grievance,final,V5 Soft MoE 3grp (x-task),Examination,Placement,0
+grievance,final,V5 Soft MoE 3grp (x-task),Examination,Finance,6
+grievance,final,V5 Soft MoE 3grp (x-task),Examination,Hostel & Maintenance,0
+grievance,final,V5 Soft MoE 3grp (x-task),Examination,Mess & Food Services,3
+grievance,final,V5 Soft MoE 3grp (x-task),Examination,IT Services,6
+grievance,final,V5 Soft MoE 3grp (x-task),Examination,Library,0
+grievance,final,V5 Soft MoE 3grp (x-task),Placement,Academics,1
+grievance,final,V5 Soft MoE 3grp (x-task),Placement,Examination,0
+grievance,final,V5 Soft MoE 3grp (x-task),Placement,Placement,43
+grievance,final,V5 Soft MoE 3grp (x-task),Placement,Finance,0
+grievance,final,V5 Soft MoE 3grp (x-task),Placement,Hostel & Maintenance,0
+grievance,final,V5 Soft MoE 3grp (x-task),Placement,Mess & Food Services,4
+grievance,final,V5 Soft MoE 3grp (x-task),Placement,IT Services,10
+grievance,final,V5 Soft MoE 3grp (x-task),Placement,Library,12
+grievance,final,V5 Soft MoE 3grp (x-task),Finance,Academics,2
+grievance,final,V5 Soft MoE 3grp (x-task),Finance,Examination,0
+grievance,final,V5 Soft MoE 3grp (x-task),Finance,Placement,17
+grievance,final,V5 Soft MoE 3grp (x-task),Finance,Finance,35
+grievance,final,V5 Soft MoE 3grp (x-task),Finance,Hostel & Maintenance,10
+grievance,final,V5 Soft MoE 3grp (x-task),Finance,Mess & Food Services,0
+grievance,final,V5 Soft MoE 3grp (x-task),Finance,IT Services,6
+grievance,final,V5 Soft MoE 3grp (x-task),Finance,Library,0
+grievance,final,V5 Soft MoE 3grp (x-task),Hostel & Maintenance,Academics,3
+grievance,final,V5 Soft MoE 3grp (x-task),Hostel & Maintenance,Examination,2
+grievance,final,V5 Soft MoE 3grp (x-task),Hostel & Maintenance,Placement,5
+grievance,final,V5 Soft MoE 3grp (x-task),Hostel & Maintenance,Finance,1
+grievance,final,V5 Soft MoE 3grp (x-task),Hostel & Maintenance,Hostel & Maintenance,29
+grievance,final,V5 Soft MoE 3grp (x-task),Hostel & Maintenance,Mess & Food Services,0
+grievance,final,V5 Soft MoE 3grp (x-task),Hostel & Maintenance,IT Services,30
+grievance,final,V5 Soft MoE 3grp (x-task),Hostel & Maintenance,Library,0
+grievance,final,V5 Soft MoE 3grp (x-task),Mess & Food Services,Academics,16
+grievance,final,V5 Soft MoE 3grp (x-task),Mess & Food Services,Examination,0
+grievance,final,V5 Soft MoE 3grp (x-task),Mess & Food Services,Placement,0
+grievance,final,V5 Soft MoE 3grp (x-task),Mess & Food Services,Finance,0
+grievance,final,V5 Soft MoE 3grp (x-task),Mess & Food Services,Hostel & Maintenance,5
+grievance,final,V5 Soft MoE 3grp (x-task),Mess & Food Services,Mess & Food Services,21
+grievance,final,V5 Soft MoE 3grp (x-task),Mess & Food Services,IT Services,19
+grievance,final,V5 Soft MoE 3grp (x-task),Mess & Food Services,Library,9
+grievance,final,V5 Soft MoE 3grp (x-task),IT Services,Academics,3
+grievance,final,V5 Soft MoE 3grp (x-task),IT Services,Examination,0
+grievance,final,V5 Soft MoE 3grp (x-task),IT Services,Placement,0
+grievance,final,V5 Soft MoE 3grp (x-task),IT Services,Finance,0
+grievance,final,V5 Soft MoE 3grp (x-task),IT Services,Hostel & Maintenance,0
+grievance,final,V5 Soft MoE 3grp (x-task),IT Services,Mess & Food Services,0
+grievance,final,V5 Soft MoE 3grp (x-task),IT Services,IT Services,58
+grievance,final,V5 Soft MoE 3grp (x-task),IT Services,Library,4
+grievance,final,V5 Soft MoE 3grp (x-task),Library,Academics,19
+grievance,final,V5 Soft MoE 3grp (x-task),Library,Examination,0
+grievance,final,V5 Soft MoE 3grp (x-task),Library,Placement,10
+grievance,final,V5 Soft MoE 3grp (x-task),Library,Finance,0
+grievance,final,V5 Soft MoE 3grp (x-task),Library,Hostel & Maintenance,0
+grievance,final,V5 Soft MoE 3grp (x-task),Library,Mess & Food Services,4
+grievance,final,V5 Soft MoE 3grp (x-task),Library,IT Services,0
+grievance,final,V5 Soft MoE 3grp (x-task),Library,Library,37
+grievance,final,V6 MultiTask NumPy DNN (lam=0.0),Academics,Academics,5
+grievance,final,V6 MultiTask NumPy DNN (lam=0.0),Academics,Examination,30
+grievance,final,V6 MultiTask NumPy DNN (lam=0.0),Academics,Placement,2
+grievance,final,V6 MultiTask NumPy DNN (lam=0.0),Academics,Finance,14
+grievance,final,V6 MultiTask NumPy DNN (lam=0.0),Academics,Hostel & Maintenance,0
+grievance,final,V6 MultiTask NumPy DNN (lam=0.0),Academics,Mess & Food Services,10
+grievance,final,V6 MultiTask NumPy DNN (lam=0.0),Academics,IT Services,4
+grievance,final,V6 MultiTask NumPy DNN (lam=0.0),Academics,Library,5
+grievance,final,V6 MultiTask NumPy DNN (lam=0.0),Examination,Academics,25
+grievance,final,V6 MultiTask NumPy DNN (lam=0.0),Examination,Examination,32
+grievance,final,V6 MultiTask NumPy DNN (lam=0.0),Examination,Placement,0
+grievance,final,V6 MultiTask NumPy DNN (lam=0.0),Examination,Finance,13
+grievance,final,V6 MultiTask NumPy DNN (lam=0.0),Examination,Hostel & Maintenance,0
+grievance,final,V6 MultiTask NumPy DNN (lam=0.0),Examination,Mess & Food Services,0
+grievance,final,V6 MultiTask NumPy DNN (lam=0.0),Examination,IT Services,0
+grievance,final,V6 MultiTask NumPy DNN (lam=0.0),Examination,Library,0
+grievance,final,V6 MultiTask NumPy DNN (lam=0.0),Placement,Academics,0
+grievance,final,V6 MultiTask NumPy DNN (lam=0.0),Placement,Examination,0
+grievance,final,V6 MultiTask NumPy DNN (lam=0.0),Placement,Placement,44
+grievance,final,V6 MultiTask NumPy DNN (lam=0.0),Placement,Finance,5
+grievance,final,V6 MultiTask NumPy DNN (lam=0.0),Placement,Hostel & Maintenance,0
+grievance,final,V6 MultiTask NumPy DNN (lam=0.0),Placement,Mess & Food Services,7
+grievance,final,V6 MultiTask NumPy DNN (lam=0.0),Placement,IT Services,13
+grievance,final,V6 MultiTask NumPy DNN (lam=0.0),Placement,Library,1
+grievance,final,V6 MultiTask NumPy DNN (lam=0.0),Finance,Academics,0
+grievance,final,V6 MultiTask NumPy DNN (lam=0.0),Finance,Examination,0
+grievance,final,V6 MultiTask NumPy DNN (lam=0.0),Finance,Placement,12
+grievance,final,V6 MultiTask NumPy DNN (lam=0.0),Finance,Finance,43
+grievance,final,V6 MultiTask NumPy DNN (lam=0.0),Finance,Hostel & Maintenance,10
+grievance,final,V6 MultiTask NumPy DNN (lam=0.0),Finance,Mess & Food Services,0
+grievance,final,V6 MultiTask NumPy DNN (lam=0.0),Finance,IT Services,5
+grievance,final,V6 MultiTask NumPy DNN (lam=0.0),Finance,Library,0
+grievance,final,V6 MultiTask NumPy DNN (lam=0.0),Hostel & Maintenance,Academics,0
+grievance,final,V6 MultiTask NumPy DNN (lam=0.0),Hostel & Maintenance,Examination,0
+grievance,final,V6 MultiTask NumPy DNN (lam=0.0),Hostel & Maintenance,Placement,5
+grievance,final,V6 MultiTask NumPy DNN (lam=0.0),Hostel & Maintenance,Finance,5
+grievance,final,V6 MultiTask NumPy DNN (lam=0.0),Hostel & Maintenance,Hostel & Maintenance,30
+grievance,final,V6 MultiTask NumPy DNN (lam=0.0),Hostel & Maintenance,Mess & Food Services,0
+grievance,final,V6 MultiTask NumPy DNN (lam=0.0),Hostel & Maintenance,IT Services,30
+grievance,final,V6 MultiTask NumPy DNN (lam=0.0),Hostel & Maintenance,Library,0
+grievance,final,V6 MultiTask NumPy DNN (lam=0.0),Mess & Food Services,Academics,19
+grievance,final,V6 MultiTask NumPy DNN (lam=0.0),Mess & Food Services,Examination,1
+grievance,final,V6 MultiTask NumPy DNN (lam=0.0),Mess & Food Services,Placement,2
+grievance,final,V6 MultiTask NumPy DNN (lam=0.0),Mess & Food Services,Finance,16
+grievance,final,V6 MultiTask NumPy DNN (lam=0.0),Mess & Food Services,Hostel & Maintenance,4
+grievance,final,V6 MultiTask NumPy DNN (lam=0.0),Mess & Food Services,Mess & Food Services,16
+grievance,final,V6 MultiTask NumPy DNN (lam=0.0),Mess & Food Services,IT Services,5
+grievance,final,V6 MultiTask NumPy DNN (lam=0.0),Mess & Food Services,Library,7
+grievance,final,V6 MultiTask NumPy DNN (lam=0.0),IT Services,Academics,0
+grievance,final,V6 MultiTask NumPy DNN (lam=0.0),IT Services,Examination,0
+grievance,final,V6 MultiTask NumPy DNN (lam=0.0),IT Services,Placement,0
+grievance,final,V6 MultiTask NumPy DNN (lam=0.0),IT Services,Finance,0
+grievance,final,V6 MultiTask NumPy DNN (lam=0.0),IT Services,Hostel & Maintenance,0
+grievance,final,V6 MultiTask NumPy DNN (lam=0.0),IT Services,Mess & Food Services,3
+grievance,final,V6 MultiTask NumPy DNN (lam=0.0),IT Services,IT Services,60
+grievance,final,V6 MultiTask NumPy DNN (lam=0.0),IT Services,Library,2
+grievance,final,V6 MultiTask NumPy DNN (lam=0.0),Library,Academics,11
+grievance,final,V6 MultiTask NumPy DNN (lam=0.0),Library,Examination,7
+grievance,final,V6 MultiTask NumPy DNN (lam=0.0),Library,Placement,8
+grievance,final,V6 MultiTask NumPy DNN (lam=0.0),Library,Finance,0
+grievance,final,V6 MultiTask NumPy DNN (lam=0.0),Library,Hostel & Maintenance,0
+grievance,final,V6 MultiTask NumPy DNN (lam=0.0),Library,Mess & Food Services,15
+grievance,final,V6 MultiTask NumPy DNN (lam=0.0),Library,IT Services,0
+grievance,final,V6 MultiTask NumPy DNN (lam=0.0),Library,Library,29
+grievance,final,V7 Oracle Route LinearSVC,Academics,Academics,5
+grievance,final,V7 Oracle Route LinearSVC,Academics,Examination,30
+grievance,final,V7 Oracle Route LinearSVC,Academics,Placement,0
+grievance,final,V7 Oracle Route LinearSVC,Academics,Finance,6
+grievance,final,V7 Oracle Route LinearSVC,Academics,Hostel & Maintenance,8
+grievance,final,V7 Oracle Route LinearSVC,Academics,Mess & Food Services,14
+grievance,final,V7 Oracle Route LinearSVC,Academics,IT Services,2
+grievance,final,V7 Oracle Route LinearSVC,Academics,Library,5
+grievance,final,V7 Oracle Route LinearSVC,Examination,Academics,15
+grievance,final,V7 Oracle Route LinearSVC,Examination,Examination,42
+grievance,final,V7 Oracle Route LinearSVC,Examination,Placement,0
+grievance,final,V7 Oracle Route LinearSVC,Examination,Finance,10
+grievance,final,V7 Oracle Route LinearSVC,Examination,Hostel & Maintenance,0
+grievance,final,V7 Oracle Route LinearSVC,Examination,Mess & Food Services,3
+grievance,final,V7 Oracle Route LinearSVC,Examination,IT Services,0
+grievance,final,V7 Oracle Route LinearSVC,Examination,Library,0
+grievance,final,V7 Oracle Route LinearSVC,Placement,Academics,1
+grievance,final,V7 Oracle Route LinearSVC,Placement,Examination,0
+grievance,final,V7 Oracle Route LinearSVC,Placement,Placement,45
+grievance,final,V7 Oracle Route LinearSVC,Placement,Finance,0
+grievance,final,V7 Oracle Route LinearSVC,Placement,Hostel & Maintenance,0
+grievance,final,V7 Oracle Route LinearSVC,Placement,Mess & Food Services,4
+grievance,final,V7 Oracle Route LinearSVC,Placement,IT Services,11
+grievance,final,V7 Oracle Route LinearSVC,Placement,Library,9
+grievance,final,V7 Oracle Route LinearSVC,Finance,Academics,0
+grievance,final,V7 Oracle Route LinearSVC,Finance,Examination,0
+grievance,final,V7 Oracle Route LinearSVC,Finance,Placement,16
+grievance,final,V7 Oracle Route LinearSVC,Finance,Finance,35
+grievance,final,V7 Oracle Route LinearSVC,Finance,Hostel & Maintenance,10
+grievance,final,V7 Oracle Route LinearSVC,Finance,Mess & Food Services,3
+grievance,final,V7 Oracle Route LinearSVC,Finance,IT Services,5
+grievance,final,V7 Oracle Route LinearSVC,Finance,Library,1
+grievance,final,V7 Oracle Route LinearSVC,Hostel & Maintenance,Academics,0
+grievance,final,V7 Oracle Route LinearSVC,Hostel & Maintenance,Examination,0
+grievance,final,V7 Oracle Route LinearSVC,Hostel & Maintenance,Placement,5
+grievance,final,V7 Oracle Route LinearSVC,Hostel & Maintenance,Finance,5
+grievance,final,V7 Oracle Route LinearSVC,Hostel & Maintenance,Hostel & Maintenance,30
+grievance,final,V7 Oracle Route LinearSVC,Hostel & Maintenance,Mess & Food Services,0
+grievance,final,V7 Oracle Route LinearSVC,Hostel & Maintenance,IT Services,30
+grievance,final,V7 Oracle Route LinearSVC,Hostel & Maintenance,Library,0
+grievance,final,V7 Oracle Route LinearSVC,Mess & Food Services,Academics,17
+grievance,final,V7 Oracle Route LinearSVC,Mess & Food Services,Examination,0
+grievance,final,V7 Oracle Route LinearSVC,Mess & Food Services,Placement,0
+grievance,final,V7 Oracle Route LinearSVC,Mess & Food Services,Finance,17
+grievance,final,V7 Oracle Route LinearSVC,Mess & Food Services,Hostel & Maintenance,5
+grievance,final,V7 Oracle Route LinearSVC,Mess & Food Services,Mess & Food Services,26
+grievance,final,V7 Oracle Route LinearSVC,Mess & Food Services,IT Services,5
+grievance,final,V7 Oracle Route LinearSVC,Mess & Food Services,Library,0
+grievance,final,V7 Oracle Route LinearSVC,IT Services,Academics,0
+grievance,final,V7 Oracle Route LinearSVC,IT Services,Examination,0
+grievance,final,V7 Oracle Route LinearSVC,IT Services,Placement,0
+grievance,final,V7 Oracle Route LinearSVC,IT Services,Finance,0
+grievance,final,V7 Oracle Route LinearSVC,IT Services,Hostel & Maintenance,0
+grievance,final,V7 Oracle Route LinearSVC,IT Services,Mess & Food Services,0
+grievance,final,V7 Oracle Route LinearSVC,IT Services,IT Services,59
+grievance,final,V7 Oracle Route LinearSVC,IT Services,Library,6
+grievance,final,V7 Oracle Route LinearSVC,Library,Academics,11
+grievance,final,V7 Oracle Route LinearSVC,Library,Examination,7
+grievance,final,V7 Oracle Route LinearSVC,Library,Placement,8
+grievance,final,V7 Oracle Route LinearSVC,Library,Finance,0
+grievance,final,V7 Oracle Route LinearSVC,Library,Hostel & Maintenance,0
+grievance,final,V7 Oracle Route LinearSVC,Library,Mess & Food Services,9
+grievance,final,V7 Oracle Route LinearSVC,Library,IT Services,0
+grievance,final,V7 Oracle Route LinearSVC,Library,Library,35
+grievance,final,V7 Oracle Fusion LinearSVC,Academics,Academics,5
+grievance,final,V7 Oracle Fusion LinearSVC,Academics,Examination,30
+grievance,final,V7 Oracle Fusion LinearSVC,Academics,Placement,0
+grievance,final,V7 Oracle Fusion LinearSVC,Academics,Finance,7
+grievance,final,V7 Oracle Fusion LinearSVC,Academics,Hostel & Maintenance,6
+grievance,final,V7 Oracle Fusion LinearSVC,Academics,Mess & Food Services,15
+grievance,final,V7 Oracle Fusion LinearSVC,Academics,IT Services,2
+grievance,final,V7 Oracle Fusion LinearSVC,Academics,Library,5
+grievance,final,V7 Oracle Fusion LinearSVC,Examination,Academics,13
+grievance,final,V7 Oracle Fusion LinearSVC,Examination,Examination,44
+grievance,final,V7 Oracle Fusion LinearSVC,Examination,Placement,0
+grievance,final,V7 Oracle Fusion LinearSVC,Examination,Finance,10
+grievance,final,V7 Oracle Fusion LinearSVC,Examination,Hostel & Maintenance,0
+grievance,final,V7 Oracle Fusion LinearSVC,Examination,Mess & Food Services,3
+grievance,final,V7 Oracle Fusion LinearSVC,Examination,IT Services,0
+grievance,final,V7 Oracle Fusion LinearSVC,Examination,Library,0
+grievance,final,V7 Oracle Fusion LinearSVC,Placement,Academics,2
+grievance,final,V7 Oracle Fusion LinearSVC,Placement,Examination,0
+grievance,final,V7 Oracle Fusion LinearSVC,Placement,Placement,45
+grievance,final,V7 Oracle Fusion LinearSVC,Placement,Finance,0
+grievance,final,V7 Oracle Fusion LinearSVC,Placement,Hostel & Maintenance,0
+grievance,final,V7 Oracle Fusion LinearSVC,Placement,Mess & Food Services,3
+grievance,final,V7 Oracle Fusion LinearSVC,Placement,IT Services,11
+grievance,final,V7 Oracle Fusion LinearSVC,Placement,Library,9
+grievance,final,V7 Oracle Fusion LinearSVC,Finance,Academics,0
+grievance,final,V7 Oracle Fusion LinearSVC,Finance,Examination,0
+grievance,final,V7 Oracle Fusion LinearSVC,Finance,Placement,15
+grievance,final,V7 Oracle Fusion LinearSVC,Finance,Finance,35
+grievance,final,V7 Oracle Fusion LinearSVC,Finance,Hostel & Maintenance,10
+grievance,final,V7 Oracle Fusion LinearSVC,Finance,Mess & Food Services,3
+grievance,final,V7 Oracle Fusion LinearSVC,Finance,IT Services,5
+grievance,final,V7 Oracle Fusion LinearSVC,Finance,Library,2
+grievance,final,V7 Oracle Fusion LinearSVC,Hostel & Maintenance,Academics,0
+grievance,final,V7 Oracle Fusion LinearSVC,Hostel & Maintenance,Examination,0
+grievance,final,V7 Oracle Fusion LinearSVC,Hostel & Maintenance,Placement,5
+grievance,final,V7 Oracle Fusion LinearSVC,Hostel & Maintenance,Finance,5
+grievance,final,V7 Oracle Fusion LinearSVC,Hostel & Maintenance,Hostel & Maintenance,30
+grievance,final,V7 Oracle Fusion LinearSVC,Hostel & Maintenance,Mess & Food Services,0
+grievance,final,V7 Oracle Fusion LinearSVC,Hostel & Maintenance,IT Services,30
+grievance,final,V7 Oracle Fusion LinearSVC,Hostel & Maintenance,Library,0
+grievance,final,V7 Oracle Fusion LinearSVC,Mess & Food Services,Academics,17
+grievance,final,V7 Oracle Fusion LinearSVC,Mess & Food Services,Examination,3
+grievance,final,V7 Oracle Fusion LinearSVC,Mess & Food Services,Placement,0
+grievance,final,V7 Oracle Fusion LinearSVC,Mess & Food Services,Finance,16
+grievance,final,V7 Oracle Fusion LinearSVC,Mess & Food Services,Hostel & Maintenance,5
+grievance,final,V7 Oracle Fusion LinearSVC,Mess & Food Services,Mess & Food Services,26
+grievance,final,V7 Oracle Fusion LinearSVC,Mess & Food Services,IT Services,3
+grievance,final,V7 Oracle Fusion LinearSVC,Mess & Food Services,Library,0
+grievance,final,V7 Oracle Fusion LinearSVC,IT Services,Academics,0
+grievance,final,V7 Oracle Fusion LinearSVC,IT Services,Examination,0
+grievance,final,V7 Oracle Fusion LinearSVC,IT Services,Placement,0
+grievance,final,V7 Oracle Fusion LinearSVC,IT Services,Finance,0
+grievance,final,V7 Oracle Fusion LinearSVC,IT Services,Hostel & Maintenance,0
+grievance,final,V7 Oracle Fusion LinearSVC,IT Services,Mess & Food Services,1
+grievance,final,V7 Oracle Fusion LinearSVC,IT Services,IT Services,59
+grievance,final,V7 Oracle Fusion LinearSVC,IT Services,Library,5
+grievance,final,V7 Oracle Fusion LinearSVC,Library,Academics,11
+grievance,final,V7 Oracle Fusion LinearSVC,Library,Examination,6
+grievance,final,V7 Oracle Fusion LinearSVC,Library,Placement,8
+grievance,final,V7 Oracle Fusion LinearSVC,Library,Finance,0
+grievance,final,V7 Oracle Fusion LinearSVC,Library,Hostel & Maintenance,1
+grievance,final,V7 Oracle Fusion LinearSVC,Library,Mess & Food Services,11
+grievance,final,V7 Oracle Fusion LinearSVC,Library,IT Services,0
+grievance,final,V7 Oracle Fusion LinearSVC,Library,Library,33
+grievance,final,V7 Oracle Experts 3grp,Academics,Academics,5
+grievance,final,V7 Oracle Experts 3grp,Academics,Examination,30
+grievance,final,V7 Oracle Experts 3grp,Academics,Placement,3
+grievance,final,V7 Oracle Experts 3grp,Academics,Finance,7
+grievance,final,V7 Oracle Experts 3grp,Academics,Hostel & Maintenance,3
+grievance,final,V7 Oracle Experts 3grp,Academics,Mess & Food Services,13
+grievance,final,V7 Oracle Experts 3grp,Academics,IT Services,4
+grievance,final,V7 Oracle Experts 3grp,Academics,Library,5
+grievance,final,V7 Oracle Experts 3grp,Examination,Academics,16
+grievance,final,V7 Oracle Experts 3grp,Examination,Examination,39
+grievance,final,V7 Oracle Experts 3grp,Examination,Placement,0
+grievance,final,V7 Oracle Experts 3grp,Examination,Finance,5
+grievance,final,V7 Oracle Experts 3grp,Examination,Hostel & Maintenance,0
+grievance,final,V7 Oracle Experts 3grp,Examination,Mess & Food Services,5
+grievance,final,V7 Oracle Experts 3grp,Examination,IT Services,5
+grievance,final,V7 Oracle Experts 3grp,Examination,Library,0
+grievance,final,V7 Oracle Experts 3grp,Placement,Academics,2
+grievance,final,V7 Oracle Experts 3grp,Placement,Examination,1
+grievance,final,V7 Oracle Experts 3grp,Placement,Placement,40
+grievance,final,V7 Oracle Experts 3grp,Placement,Finance,0
+grievance,final,V7 Oracle Experts 3grp,Placement,Hostel & Maintenance,0
+grievance,final,V7 Oracle Experts 3grp,Placement,Mess & Food Services,3
+grievance,final,V7 Oracle Experts 3grp,Placement,IT Services,11
+grievance,final,V7 Oracle Experts 3grp,Placement,Library,13
+grievance,final,V7 Oracle Experts 3grp,Finance,Academics,0
+grievance,final,V7 Oracle Experts 3grp,Finance,Examination,0
+grievance,final,V7 Oracle Experts 3grp,Finance,Placement,19
+grievance,final,V7 Oracle Experts 3grp,Finance,Finance,35
+grievance,final,V7 Oracle Experts 3grp,Finance,Hostel & Maintenance,10
+grievance,final,V7 Oracle Experts 3grp,Finance,Mess & Food Services,1
+grievance,final,V7 Oracle Experts 3grp,Finance,IT Services,5
+grievance,final,V7 Oracle Experts 3grp,Finance,Library,0
+grievance,final,V7 Oracle Experts 3grp,Hostel & Maintenance,Academics,0
+grievance,final,V7 Oracle Experts 3grp,Hostel & Maintenance,Examination,6
+grievance,final,V7 Oracle Experts 3grp,Hostel & Maintenance,Placement,5
+grievance,final,V7 Oracle Experts 3grp,Hostel & Maintenance,Finance,0
+grievance,final,V7 Oracle Experts 3grp,Hostel & Maintenance,Hostel & Maintenance,29
+grievance,final,V7 Oracle Experts 3grp,Hostel & Maintenance,Mess & Food Services,0
+grievance,final,V7 Oracle Experts 3grp,Hostel & Maintenance,IT Services,30
+grievance,final,V7 Oracle Experts 3grp,Hostel & Maintenance,Library,0
+grievance,final,V7 Oracle Experts 3grp,Mess & Food Services,Academics,14
+grievance,final,V7 Oracle Experts 3grp,Mess & Food Services,Examination,8
+grievance,final,V7 Oracle Experts 3grp,Mess & Food Services,Placement,0
+grievance,final,V7 Oracle Experts 3grp,Mess & Food Services,Finance,0
+grievance,final,V7 Oracle Experts 3grp,Mess & Food Services,Hostel & Maintenance,5
+grievance,final,V7 Oracle Experts 3grp,Mess & Food Services,Mess & Food Services,25
+grievance,final,V7 Oracle Experts 3grp,Mess & Food Services,IT Services,10
+grievance,final,V7 Oracle Experts 3grp,Mess & Food Services,Library,8
+grievance,final,V7 Oracle Experts 3grp,IT Services,Academics,1
+grievance,final,V7 Oracle Experts 3grp,IT Services,Examination,0
+grievance,final,V7 Oracle Experts 3grp,IT Services,Placement,0
+grievance,final,V7 Oracle Experts 3grp,IT Services,Finance,0
+grievance,final,V7 Oracle Experts 3grp,IT Services,Hostel & Maintenance,0
+grievance,final,V7 Oracle Experts 3grp,IT Services,Mess & Food Services,1
+grievance,final,V7 Oracle Experts 3grp,IT Services,IT Services,59
+grievance,final,V7 Oracle Experts 3grp,IT Services,Library,4
+grievance,final,V7 Oracle Experts 3grp,Library,Academics,12
+grievance,final,V7 Oracle Experts 3grp,Library,Examination,8
+grievance,final,V7 Oracle Experts 3grp,Library,Placement,7
+grievance,final,V7 Oracle Experts 3grp,Library,Finance,0
+grievance,final,V7 Oracle Experts 3grp,Library,Hostel & Maintenance,0
+grievance,final,V7 Oracle Experts 3grp,Library,Mess & Food Services,6
+grievance,final,V7 Oracle Experts 3grp,Library,IT Services,0
+grievance,final,V7 Oracle Experts 3grp,Library,Library,37
+grievance,supplement,GaussianNB,Academics,Academics,0
+grievance,supplement,GaussianNB,Academics,Examination,16
+grievance,supplement,GaussianNB,Academics,Placement,0
+grievance,supplement,GaussianNB,Academics,Finance,15
+grievance,supplement,GaussianNB,Academics,Hostel & Maintenance,4
+grievance,supplement,GaussianNB,Academics,Mess & Food Services,35
+grievance,supplement,GaussianNB,Academics,IT Services,0
+grievance,supplement,GaussianNB,Academics,Library,0
+grievance,supplement,GaussianNB,Examination,Academics,26
+grievance,supplement,GaussianNB,Examination,Examination,2
+grievance,supplement,GaussianNB,Examination,Placement,0
+grievance,supplement,GaussianNB,Examination,Finance,8
+grievance,supplement,GaussianNB,Examination,Hostel & Maintenance,4
+grievance,supplement,GaussianNB,Examination,Mess & Food Services,30
+grievance,supplement,GaussianNB,Examination,IT Services,0
+grievance,supplement,GaussianNB,Examination,Library,0
+grievance,supplement,GaussianNB,Placement,Academics,0
+grievance,supplement,GaussianNB,Placement,Examination,1
+grievance,supplement,GaussianNB,Placement,Placement,5
+grievance,supplement,GaussianNB,Placement,Finance,3
+grievance,supplement,GaussianNB,Placement,Hostel & Maintenance,0
+grievance,supplement,GaussianNB,Placement,Mess & Food Services,61
+grievance,supplement,GaussianNB,Placement,IT Services,0
+grievance,supplement,GaussianNB,Placement,Library,0
+grievance,supplement,GaussianNB,Finance,Academics,1
+grievance,supplement,GaussianNB,Finance,Examination,0
+grievance,supplement,GaussianNB,Finance,Placement,4
+grievance,supplement,GaussianNB,Finance,Finance,46
+grievance,supplement,GaussianNB,Finance,Hostel & Maintenance,2
+grievance,supplement,GaussianNB,Finance,Mess & Food Services,17
+grievance,supplement,GaussianNB,Finance,IT Services,0
+grievance,supplement,GaussianNB,Finance,Library,0
+grievance,supplement,GaussianNB,Hostel & Maintenance,Academics,0
+grievance,supplement,GaussianNB,Hostel & Maintenance,Examination,0
+grievance,supplement,GaussianNB,Hostel & Maintenance,Placement,0
+grievance,supplement,GaussianNB,Hostel & Maintenance,Finance,4
+grievance,supplement,GaussianNB,Hostel & Maintenance,Hostel & Maintenance,14
+grievance,supplement,GaussianNB,Hostel & Maintenance,Mess & Food Services,52
+grievance,supplement,GaussianNB,Hostel & Maintenance,IT Services,0
+grievance,supplement,GaussianNB,Hostel & Maintenance,Library,0
+grievance,supplement,GaussianNB,Mess & Food Services,Academics,8
+grievance,supplement,GaussianNB,Mess & Food Services,Examination,0
+grievance,supplement,GaussianNB,Mess & Food Services,Placement,0
+grievance,supplement,GaussianNB,Mess & Food Services,Finance,3
+grievance,supplement,GaussianNB,Mess & Food Services,Hostel & Maintenance,1
+grievance,supplement,GaussianNB,Mess & Food Services,Mess & Food Services,58
+grievance,supplement,GaussianNB,Mess & Food Services,IT Services,0
+grievance,supplement,GaussianNB,Mess & Food Services,Library,0
+grievance,supplement,GaussianNB,IT Services,Academics,1
+grievance,supplement,GaussianNB,IT Services,Examination,0
+grievance,supplement,GaussianNB,IT Services,Placement,0
+grievance,supplement,GaussianNB,IT Services,Finance,1
+grievance,supplement,GaussianNB,IT Services,Hostel & Maintenance,0
+grievance,supplement,GaussianNB,IT Services,Mess & Food Services,43
+grievance,supplement,GaussianNB,IT Services,IT Services,20
+grievance,supplement,GaussianNB,IT Services,Library,0
+grievance,supplement,GaussianNB,Library,Academics,10
+grievance,supplement,GaussianNB,Library,Examination,0
+grievance,supplement,GaussianNB,Library,Placement,1
+grievance,supplement,GaussianNB,Library,Finance,0
+grievance,supplement,GaussianNB,Library,Hostel & Maintenance,3
+grievance,supplement,GaussianNB,Library,Mess & Food Services,56
+grievance,supplement,GaussianNB,Library,IT Services,0
+grievance,supplement,GaussianNB,Library,Library,0

@@ -19,6 +19,7 @@ REPO_ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(REPO_ROOT))
 
 from src.data_loader import load_handover_bundle
+from src.eval.plots import plot_regularization
 from src.eval import (
     evaluate_predictions,
     plot_confusion_matrix,
@@ -166,7 +167,7 @@ reg_specs = [
     ("L1_0.0005", 0.0005, 0.0, 0.0, False),
     ("L2_0.001", 0.0, 0.001, 0.0, False),
     ("dropout_0.2", 0.0, 0.0, 0.2, False),
-    ("early_stopping", 0.0, 0.001, 0.0, True),
+    ("L2_0.001_plus_early_stopping", 0.0, 0.001, 0.0, True),
 ]
 reg_rows = []
 reg_hists = {}
@@ -181,16 +182,19 @@ for name, l1, l2, drop, es in reg_specs:
         early_stopping=es, patience=6, eval_batch_size=2048,
     )
     reg_hists[name] = h
+    idx = h["epoch"].index(m.best_epoch) if es else -1
     ev, eng_f1, pa3_f1, _ = score_model(m)
     row = {
         "setting": name, "epochs_run": len(h["epoch"]), "best_epoch": m.best_epoch,
-        "train_acc": round(h["train_acc"][-1], 4), "val_acc": round(ev["accuracy"], 4),
+        "evaluated_epoch": h["epoch"][idx],
+        "train_acc": round(h["train_acc"][idx], 4), "val_acc": round(ev["accuracy"], 4),
         "val_macro_f1": round(ev["macro_f1"], 4), "val_eng_f1": round(eng_f1, 4),
-        "val_loss": round(h["val_loss"][-1], 4),
+        "val_loss": round(h["val_loss"][idx], 4),
     }
     reg_rows.append(row)
     print(f"  reg={name:15s} ep={row['epochs_run']:2d} (best={row['best_epoch']:2d}) tr_acc={row['train_acc']:.4f} val_acc={row['val_acc']:.4f} f1={row['val_macro_f1']:.4f} eng={row['val_eng_f1']:.4f} loss={row['val_loss']:.4f}")
-pd.DataFrame(reg_rows).to_csv(TABLES / "language_dnn_regularization.csv", index=False)
+pd.DataFrame(reg_rows).to_csv(TABLES / "language_dnn_regularization_by_epoch.csv", index=False)
+plot_regularization(reg_rows, "language", FIGS / "language_dnn_regularization.png")
 plot_overfitting_curve(
     reg_hists["none"],
     title="Language ID DNN (No Regularization): Train vs Val Loss",
@@ -285,12 +289,15 @@ plot_confusion_matrix(
 )
 
 # ML vs DNN comparison plot (val)
+ml_f1 = pd.read_csv(TABLES / "language_ml_val_all_reps.csv").set_index(
+    ["representation", "model"]
+)["val_macro_f1"]
 comp = {
-    "GaussianNB (hybrid_svd)": 0.8822,
-    "RandomForest (hybrid_svd)": 0.9469,
-    "LinearSVC (hybrid_svd)": 0.9654,
-    f"NumPy DNN (hybrid_svd, best)": round(best_ev["macro_f1"], 4),
-    "LinearSVC (hybrid 40k)": 0.9740,
+    "GaussianNB (hybrid_svd)": ml_f1.loc["hybrid_svd", "GaussianNB"],
+    "RandomForest (hybrid_svd)": ml_f1.loc["hybrid_svd", "RandomForest_100_d25"],
+    "LinearSVC (hybrid_svd)": ml_f1.loc["hybrid_svd", "LinearSVC_C1"],
+    "NumPy DNN (hybrid_svd, best)": round(best_ev["macro_f1"], 4),
+    "LinearSVC (hybrid 40k)": ml_f1.loc["hybrid", "LinearSVC_C1"],
 }
 plot_model_comparison(
     comp, metric_name="Val Macro F1",

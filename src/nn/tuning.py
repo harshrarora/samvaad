@@ -118,19 +118,18 @@ def random_search(
                 patience=patience,
                 verbose=False,
             )
-            val_loss = hist["val_loss"][-1]
-            val_acc = hist["val_acc"][-1]
-            if model.best_val_loss is not None and early_stopping:
-                best_idx = int(np.argmin(hist["val_loss"]))
-                val_loss = hist["val_loss"][best_idx]
-                val_acc = hist["val_acc"][best_idx]
-
-            if not np.isfinite(val_loss):
+            # fit() restores the min_delta checkpoint, which can differ from argmin.
+            epoch = model.best_epoch if early_stopping else hist["epoch"][-1]
+            if epoch is None:
+                raise ValueError("No finite validation checkpoint")
+            idx = hist["epoch"].index(epoch)
+            record["evaluated_epoch"] = epoch
+            if not np.isfinite(hist["val_loss"][idx]) or any(hist["nonfinite_steps"]):
                 record["status"] = "diverged"
-            record["val_acc"] = float(val_acc)
-            record["val_loss"] = float(val_loss)
-            record["train_acc"] = float(hist["train_acc"][-1])
-            record["train_loss"] = float(hist["train_loss"][-1])
+            record["val_acc"] = float(hist["val_acc"][idx])
+            record["val_loss"] = float(hist["val_loss"][idx])
+            record["train_acc"] = float(hist["train_acc"][idx])
+            record["train_loss"] = float(hist["train_data_loss"][idx])
             record["updates"] = int(model.total_updates)
         except Exception as exc:  # Log unstable/failed configurations cleanly
             record["status"] = "failed"
@@ -234,19 +233,18 @@ def grid_search(
                 patience=patience,
                 verbose=False,
             )
-            val_loss = hist["val_loss"][-1]
-            val_acc = hist["val_acc"][-1]
-            if model.best_val_loss is not None and early_stopping:
-                best_idx = int(np.argmin(hist["val_loss"]))
-                val_loss = hist["val_loss"][best_idx]
-                val_acc = hist["val_acc"][best_idx]
-
-            if not np.isfinite(val_loss):
+            # fit() restores the min_delta checkpoint, which can differ from argmin.
+            epoch = model.best_epoch if early_stopping else hist["epoch"][-1]
+            if epoch is None:
+                raise ValueError("No finite validation checkpoint")
+            idx = hist["epoch"].index(epoch)
+            record["evaluated_epoch"] = epoch
+            if not np.isfinite(hist["val_loss"][idx]) or any(hist["nonfinite_steps"]):
                 record["status"] = "diverged"
-            record["val_acc"] = float(val_acc)
-            record["val_loss"] = float(val_loss)
-            record["train_acc"] = float(hist["train_acc"][-1])
-            record["train_loss"] = float(hist["train_loss"][-1])
+            record["val_acc"] = float(hist["val_acc"][idx])
+            record["val_loss"] = float(hist["val_loss"][idx])
+            record["train_acc"] = float(hist["train_acc"][idx])
+            record["train_loss"] = float(hist["train_data_loss"][idx])
             record["updates"] = int(model.total_updates)
         except Exception as exc:
             record["status"] = "failed"

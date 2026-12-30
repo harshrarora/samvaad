@@ -1,0 +1,10 @@
+model,procedure,fold_0,fold_1,fold_2,mean_f1
+LinearSVC,exported_leaked,0.628655,0.552021,0.657388,0.612688
+LinearSVC,fold_features_and_selector,0.510521,0.376051,0.57247,0.486347
+LinearSVC,selector_only,0.500521,0.343099,0.528791,0.45747
+MultinomialNB,exported_leaked,0.67769,0.532717,0.625595,0.612001
+MultinomialNB,fold_features_and_selector,0.512517,0.313159,0.355152,0.393609
+MultinomialNB,selector_only,0.464763,0.308945,0.341048,0.371585
+RandomForest,exported_leaked,0.622083,0.527341,0.705146,0.61819
+RandomForest,fold_features_and_selector,0.490244,0.381009,0.540242,0.470498
+RandomForest,selector_only,0.478562,0.412524,0.598306,0.496464

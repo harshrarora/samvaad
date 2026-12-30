@@ -1,8 +1,7 @@
 """Real Experiment Run 1C (VAL ONLY): Grievance Pure-NumPy DNN on sparse char_tfidf.
 
-Directly tests whether the gap between grievance_dnn_svd_best (0.3315 Macro F1)
-and char_tfidf LinearSVC (0.4406 Macro F1) is caused by representation
-(hybrid_svd 128d vs char_tfidf 9,685d) rather than model family.
+Compares the validation scores of several pipelines. Architecture and optimizer
+settings also differ, so this comparison cannot isolate a representation effect.
 
 Does NOT touch test split. Uses float32 for memory/speed on 9,685 features.
 """
@@ -144,13 +143,20 @@ plot_confusion_matrix(
 )
 
 # Direct representation vs model-family summary plot
-comp_df = pd.DataFrame([
-    {"model": "NumPy DNN (hybrid_svd 128d)", "macro_f1": 0.3315, "accuracy": 0.4048},
-    {"model": "LinearSVC (hybrid_svd 128d)", "macro_f1": 0.3439, "accuracy": 0.3783},
-    {"model": "MultinomialNB (char_tfidf 9685d)", "macro_f1": 0.4033, "accuracy": 0.4482},
-    {"model": "LinearSVC (char_tfidf 9685d)", "macro_f1": 0.4406, "accuracy": 0.4554},
-    {"model": f"NumPy DNN (char_tfidf, best)", "macro_f1": round(best_ev["macro_f1"], 4), "accuracy": round(best_ev["accuracy"], 4)},
-]).sort_values("macro_f1", ascending=True)
+ml = pd.read_csv(TABLES / "grievance_ml_val_all_reps.csv").set_index(
+    ["representation", "model"]
+)
+svd = pd.read_csv(TABLES / "grievance_dnn_precision.csv").set_index("dtype").loc["float64"]
+comparison = [{"model": "NumPy DNN (hybrid_svd 128d)", "macro_f1": svd.val_macro_f1,
+               "accuracy": svd.val_acc}]
+for representation, model in [("hybrid_svd", "LinearSVC"), ("char_tfidf", "MultinomialNB"),
+                              ("char_tfidf", "LinearSVC")]:
+    score = ml.loc[(representation, model)]
+    comparison.append({"model": f"{model} ({representation} {int(score.feature_dim)}d)",
+                       "macro_f1": score.val_macro_f1, "accuracy": score.val_accuracy})
+comparison.append({"model": "NumPy DNN (char_tfidf, best)", "macro_f1": round(best_ev["macro_f1"], 4),
+                   "accuracy": round(best_ev["accuracy"], 4)})
+comp_df = pd.DataFrame(comparison).sort_values("macro_f1", ascending=True)
 comp_df.to_csv(TABLES / "grievance_rep_vs_family_val.csv", index=False)
 plot_model_comparison(
     dict(zip(comp_df["model"], comp_df["macro_f1"])),

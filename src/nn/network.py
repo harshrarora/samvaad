@@ -147,6 +147,11 @@ class NeuralNetwork:
         """Return column-major target matrix Y of shape (n_L, m)."""
         y_arr = np.asarray(y)
         n_out = self.layer_dims[-1]
+        if y_arr.ndim == 2 or self.loss_name == "bce":
+            if not np.isfinite(y_arr).all() or np.any((y_arr < 0) | (y_arr > 1)):
+                raise ValueError("Target probabilities must be finite and in [0, 1].")
+            if self.loss_name == "cce" and not np.allclose(y_arr.sum(axis=1), 1.0):
+                raise ValueError("Each categorical target must sum to 1.")
         if self.loss_name == "cce":
             if y_arr.ndim == 1:
                 return one_hot_encode(y_arr, n_out, dtype=self.dtype)
@@ -344,12 +349,18 @@ class NeuralNetwork:
                 f"Input feature mismatch: expected {self.layer_dims[0]}, got {X_train.shape[1]}."
             )
 
+        if min(epochs, eval_batch_size, record_every) < 1:
+            raise ValueError("epochs, eval_batch_size and record_every must be positive.")
         Y_train = self._prepare_targets(y_train)
+        if Y_train.shape[1] != n_samples:
+            raise ValueError("Training features and targets must have equal row counts.")
         has_val = X_val is not None and y_val is not None
         if (X_val is None) != (y_val is None):
             raise ValueError("Provide both X_val and y_val, or neither.")
         Y_val = self._prepare_targets(y_val) if has_val else None
 
+        if has_val and (X_val.shape[0] == 0 or X_val.shape != (Y_val.shape[1], self.layer_dims[0])):
+            raise ValueError("Validation features must be nonempty and match targets and input width.")
         if early_stopping and not has_val:
             raise ValueError("early_stopping=True requires X_val and y_val.")
 
@@ -400,8 +411,7 @@ class NeuralNetwork:
 
                 grad_norm = self._compute_grad_norm(grads)
                 if not np.isfinite(batch_loss) or not np.isfinite(grad_norm):
-                    epoch_nonfinite += 1
-                    continue
+                    raise FloatingPointError(f"Nonfinite loss or gradient at epoch {epoch}, batch offset {start}.")
 
                 self.parameters = self.optimizer.step(self.parameters, grads, self.num_layers)
                 self.total_updates += 1
@@ -411,7 +421,7 @@ class NeuralNetwork:
             should_log = (epoch % record_every == 0) or (epoch == epochs) or (epoch == 1)
             if should_log or early_stopping:
                 train_data_loss, train_acc = self._evaluate_batched(X_train, Y_train, eval_batch_size)
-                train_loss = batch_loss_sum / n_samples if epoch_nonfinite < math.ceil(n_samples / eff_batch_size) else float("nan")
+                train_loss = batch_loss_sum / n_samples
                 if has_val and Y_val is not None:
                     val_loss, val_acc = self._evaluate_batched(X_val, Y_val, eval_batch_size)
                 else:
@@ -464,6 +474,8 @@ class NeuralNetwork:
 
     def predict_proba(self, X: Any, batch_size: int = 512) -> np.ndarray:
         """Predict probabilities with shape (n_samples, n_outputs)."""
+        if batch_size < 1:
+            raise ValueError("Prediction batch size must be positive.")
         n_samples = X.shape[0]
         n_out = self.layer_dims[-1]
         probs = np.empty((n_samples, n_out), dtype=self.dtype)

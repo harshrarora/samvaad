@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SAMVAAD · Test confusion matrices</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f4f6f7;color:#132d46;font:15px/1.45 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1160px;margin:0 auto;padding:30px 24px}
+header,.row,.summary,nav{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+header,.row{justify-content:space-between}
+header{padding-bottom:14px;border-bottom:1px solid #c7d4db}
+small,.note{color:#465e71;font-size:13px}
+strong{letter-spacing:2px;font-size:14px}
+h1{font-size:clamp(25px,4vw,36px);letter-spacing:-1px;line-height:1.17;margin:22px 0 8px}
+p{margin:5px 0 15px}
+nav{margin:21px 0}
+label{display:grid;gap:5px;min-width:0;font-size:12px;font-weight:650;color:#465e71}
+label:last-child{flex:1 1 320px}
+select,button{border-radius:5px;border:1px solid #b6c8d2;background:white;padding:9px 11px;color:#132d46;font:500 14px system-ui;cursor:pointer;max-width:100%}
+button[aria-pressed=true]{background:#163953;color:white;border-color:#163953}
+button:focus-visible,select:focus-visible{outline:3px solid #c65c12}
+article{background:white;border:1px solid #d9e2e7;border-radius:9px;padding:20px 22px}
+.summary{gap:15px 30px;margin:14px 0}
+.summary b{font-size:21px;display:block;font-weight:630;color:#132d46}
+h2{font-size:18px;line-height:1.25;margin:0}
+.table{overflow:auto;margin-top:12px}
+table{width:100%;border-spacing:3px;table-layout:fixed;overflow-wrap:anywhere;min-width:790px;font-size:13px}
+th{font-weight:600;text-align:center;font-size:12px;line-height:1.25;vertical-align:bottom;padding:6px 3px}
+th:first-child{width:153px;text-align:left;vertical-align:middle;position:sticky;left:0;background:white}
+th:last-child{width:66px}
+td{text-align:center;padding:9px 2px;border-radius:3px;font-weight:550}
+td:last-child{color:#41596b;background:#f0f4f6}
+tfoot td{border-top:1px solid #d9e2e7;font-weight:650}
+.note{margin:12px 0 0}
+i{display:inline-block;background:#00766e;border-radius:3px;width:10px;height:10px;margin-right:4px}
+i.err{background:#be5424;margin-left:16px}
+#insight{margin-top:14px;margin-bottom:0}
+@media(max-width:700px){main{padding:18px 10px}article{padding:14px 9px}nav label{flex:1 1 142px}table{min-width:740px}}
+@media print{main{padding:0}nav,button{display:none}article{padding:0;border:none}table{min-width:0;font-size:10px}th{font-size:9px}td{color:#132d46!important}}
+</style>
+</head>
+<body>
+<main>
+<header><strong>SAMVAAD</strong><small>UCS551 &nbsp; / &nbsp; Experimental results &nbsp; / &nbsp; Test appendix</small></header>
+<h1>Where do predictions go wrong?</h1>
+<p>Read across a row to see how the model classified examples of one true class.</p>
+<nav aria-label="Choose a comparison">
+<label>Task<select id="task"><option value="grievance">Grievance routing</option><option value="language">Language identification</option></select></label>
+<label>Comparison<select id="scope"><option value="task9">Task 9</option><option value="final" selected>Final comparisons</option><option value="supplement">Additional control</option></select></label>
+<label>Model<select id="model"></select></label>
+</nav>
+<article>
+<div class="row"><div><h2 id="name"></h2><small id="meta"></small></div>
+<div><button id="counts" aria-pressed="true">Counts</button> <button id="rates" aria-pressed="false">Row %</button></div></div>
+<div class="summary" id="stats"></div>
+<div class="table">
+<table aria-label="Confusion matrix, true labels down the rows and predicted labels across columns" id="cm"></table>
+</div>
+<p class="note"><i></i>Correct <i class="err"></i>Misclassified &nbsp; · &nbsp; Darker cells represent a larger share of the true class. Totals always show counts.</p>
+<p id="insight" aria-live="polite"></p>
+</article>
+<p class="note" id="context"></p>
+<p class="note">Each comparison uses the same held-out rows for its task. Some models appear in both tables. AUC comes from class probabilities. The matrix alone gives the other scores. The additional GaussianNB controls use 128 SVD components and did not enter selection.</p>
+</main>
+<script>
+const data=/*MATRICES*/[];
+const el=id=>document.getElementById(id);
+const num=x=>Number(x).toLocaleString('en-US');
+let percent=false;
+function populate(){
+ const items=data.filter(x=>x.task===el('task').value && x.scope===el('scope').value);
+ el('model').replaceChildren();
+ items.forEach(x=>el('model').add(new Option(x.model,x.model)));
+ const fusion=items.find(x=>x.model.startsWith('V3 Prob'));
+ if(fusion)el('model').value=fusion.model;
+ render();
+}
+function cell(row,tag,text){
+ const c=document.createElement(tag);c.textContent=text;row.appendChild(c);return c;
+}
+function render(){
+ const x=data.find(m=>m.task===el('task').value && m.scope===el('scope').value && m.model===el('model').value);
+ const labels=x.labels, totals=labels.map(()=>0);
+ el('name').textContent=x.model;
+ el('meta').textContent=(x.representation?x.representation+'  ·  ':'')+num(x.n)+' examples  ·  '+num(x.correct)+' correct';
+ el('rates').setAttribute('aria-pressed',String(percent));el('counts').setAttribute('aria-pressed',String(!percent));
+ const stats=el('stats');stats.replaceChildren();
+ for(const [key,label] of [['accuracy','Accuracy'],['macro_precision','Macro precision'],['macro_recall','Macro recall'],['macro_f1','Macro F1'],['weighted_f1','Weighted F1'],['roc_auc_ovr','ROC-AUC (OvR)']]){
+  const item=cell(stats,'small',label);cell(item,'b',Number(x[key]).toFixed(4));
+ }
+ const table=el('cm');table.replaceChildren();
+ const head=table.createTHead().insertRow();
+ for(const name of ['Actual ↓   Predicted →',...labels,'Actual total'])cell(head,'th',name).scope='col';
+ const body=table.createTBody();
+ let max=0,from='',to='';
+ x.counts.forEach((values,i)=>{
+  const n=values.reduce((a,b)=>a+b,0),row=body.insertRow();
+  cell(row,'th',labels[i]).scope='row';
+  values.forEach((v,j)=>{
+   const rate=v/n; totals[j]+=v;
+   const c=cell(row,'td',percent?(rate*100).toFixed(1)+'%':num(v));
+   c.title=labels[i]+' → '+labels[j]+' · '+num(v)+' of '+num(n);
+   const intensity=i===j?Math.sqrt(rate):Math.sqrt(rate)*1.3;
+   const alpha=v?Math.min(1,0.08+intensity*.93):0;
+   const color=i===j?'0,108,99':'169,64,22';
+   c.style.backgroundColor='rgba('+color+','+alpha+')';
+   c.style.color=alpha>.7?'white':v?'#132d46':'#768999';
+   if(i!==j && v>max){max=v;from=labels[i];to=labels[j];}
+  });
+  cell(row,'td',num(n));
+ });
+ const foot=table.createTFoot().insertRow();cell(foot,'th','Predicted total').scope='row';
+ for(const v of [...totals,x.n])cell(foot,'td',num(v));
+ el('insight').textContent=max?'Most frequent error by count · '+from+' → '+to+' ('+num(max)+' examples)':'All classifications correct.';
+ el('context').textContent=x.comparison==='matches'?'Replay scores match the published comparison at four decimal places.':x.comparison==='additional control'?'Supplementary replay. No original comparison row.':'Recorded → replayed · '+x.comparison.slice(7).split(', ').map(k=>k.replaceAll('_',' ')+' '+Number(x['original_'+k]).toFixed(4)+' → '+Number(x[k]).toFixed(4)).join('   /   ');
+}
+el('task').onchange=el('scope').onchange=populate;
+el('model').onchange=render;
+el('counts').onclick=()=>{percent=false;render()};
+el('rates').onclick=()=>{percent=true;render()};
+if(data.length)populate();else el('name').textContent='Build the appendix to load the comparisons.';
+</script>
+</body>
+</html>

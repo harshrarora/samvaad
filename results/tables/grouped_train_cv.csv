@@ -1,0 +1,17 @@
+task,representation,model,parameter,value,selected,mean_f1,fold_0,fold_1,fold_2
+grievance,char_tfidf,KNN,n_neighbors,3.0,True,0.326122,0.318411,0.277211,0.382743
+grievance,char_tfidf,KNN,n_neighbors,5.0,False,0.323339,0.296584,0.298833,0.374601
+grievance,char_tfidf,DecisionTree,max_depth,10.0,False,0.217927,0.185222,0.162282,0.306277
+grievance,char_tfidf,DecisionTree,max_depth,25.0,True,0.247973,0.220381,0.231567,0.291972
+grievance,char_tfidf,RandomForest,max_depth,10.0,False,0.341881,0.283901,0.318621,0.423122
+grievance,char_tfidf,RandomForest,max_depth,25.0,True,0.399135,0.319029,0.378996,0.499381
+grievance,char_tfidf,MultinomialNB,alpha,0.1,True,0.370413,0.376853,0.347854,0.386533
+grievance,char_tfidf,MultinomialNB,alpha,1.0,False,0.287095,0.250796,0.274468,0.336022
+language,statistical,KNN,n_neighbors,3.0,False,0.726658,0.730621,0.731079,0.718274
+language,statistical,KNN,n_neighbors,5.0,True,0.734447,0.734219,0.738543,0.73058
+language,statistical,DecisionTree,max_depth,10.0,True,0.736587,0.737634,0.731361,0.740766
+language,statistical,DecisionTree,max_depth,25.0,False,0.714415,0.718035,0.70821,0.717
+language,statistical,RandomForest,max_depth,10.0,False,0.732284,0.735867,0.723564,0.737421
+language,statistical,RandomForest,max_depth,25.0,True,0.757174,0.761898,0.754534,0.75509
+language,statistical,MultinomialNB,alpha,0.1,True,0.604466,0.603817,0.604045,0.605536
+language,statistical,MultinomialNB,alpha,1.0,False,0.603744,0.602831,0.603308,0.605095

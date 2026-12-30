@@ -1,8 +1,8 @@
-"""Run 4A: SINGLE FROZEN TEST EVALUATION + CORPUS C ROBUSTNESS (1,197 test variants).
+"""Run 4A: FROZEN TEST EVALUATION + CORPUS C ROBUSTNESS (1,197 test variants).
 
 Zero tuning or model re-selection on test.
 Loads exact validation-selected checkpoints and thresholds from Runs 1-3, fits
-frozen sklearn winners strictly on train, evaluates test ONCE, saves final
+frozen sklearn winners strictly on train, evaluates the held-out splits and saves final
 tables/figures/error traces/artifacts (for app/demo.py).
 """
 
@@ -32,6 +32,7 @@ from src.eval import (
     plot_confusion_matrix,
     plot_model_comparison,
 )
+from src.eval.evidence import check_order, evidence_directory, save_evidence
 from src.ml.confidence import apply_confidence_policy, compute_calibration_ece
 from src.ml.routing import (
     GroupedExpertRouter,
@@ -49,8 +50,11 @@ TABLES = REPO_ROOT / "results" / "tables"
 FIGS = REPO_ROOT / "results" / "figures"
 MODELS = REPO_ROOT / "results" / "models"
 SEED = 42
+EVIDENCE = evidence_directory()
+if EVIDENCE is not None:
+    TABLES = FIGS = EVIDENCE
 
-print("=== RUN 4A: SINGLE FROZEN TEST EVALUATION & CORPUS C ROBUSTNESS ===")
+print("=== RUN 4A: FROZEN TEST EVALUATION & CORPUS C ROBUSTNESS ===")
 
 label_map = json.loads((PROC / "label_map.json").read_text(encoding="utf-8"))
 lang_names = [str(c) for c in label_map["language_order"]]
@@ -73,6 +77,7 @@ print("\n--- PART 1: Language ID Frozen Test (n=12,639) ---")
 b_lh = load_handover_bundle(HANDOVER, task="language", representation="hybrid", reduction=None)
 b_ls = load_handover_bundle(HANDOVER, task="language", representation="hybrid", reduction="svd")
 
+check_order(b_lh, b_ls)
 lang_test_rows = []
 lang_reports = {}
 
@@ -100,7 +105,8 @@ lang_test_rows.append({
     "inf_sec": round(inf_t, 5),
 })
 lang_reports["LinearSVC_C1 (hybrid)"] = ev_l_svc["classification_report"]
-joblib.dump(stage1_svc, MODELS / "stage1_lang_linearsvc.joblib")
+if EVIDENCE is None:
+    joblib.dump(stage1_svc, MODELS / "stage1_lang_linearsvc.joblib")
 
 # 1b. Balanced control: hybrid | LogReg_C1_bal
 t0 = time.perf_counter()
@@ -173,6 +179,8 @@ lang_test_rows.append({
 })
 lang_reports["NumPy DNN (hybrid_svd)"] = ev_l_dnn["classification_report"]
 
+save_evidence(TABLES, "language", "final", lang_test_rows,
+              [ev_l_svc, ev_l_lr, ev_l_ssvc, ev_l_dnn], b_lh.y_test, lang_names)
 df_lt = pd.DataFrame(lang_test_rows)
 df_lt.to_csv(TABLES / "language_test_final.csv", index=False)
 (TABLES / "language_test_per_class.json").write_text(json.dumps(lang_reports, indent=2), encoding="utf-8")
@@ -253,7 +261,9 @@ pred_grp_te_xtask = np.array([grp_names[i] for i in np.argmax(P_grp_te_xtask, ax
 P_lang_tr_oh = one_hot_encode(y_lang_tr, len(lang_names), dtype=np.float64).T
 P_lang_te_oh = one_hot_encode(y_lang_te, len(lang_names), dtype=np.float64).T
 
+check_order(b_gc, b_gs)
 griev_test_rows = []
+griev_evaluations = []
 
 
 def log_gt(name, preds, probs, notes=""):
@@ -269,6 +279,7 @@ def log_gt(name, preds, probs, notes=""):
         "notes": notes,
     }
     griev_test_rows.append(row)
+    griev_evaluations.append(ev)
     print(f"  {name:34s} | acc={row['test_accuracy']:.4f} f1={row['test_macro_f1']:.4f} auc={row['test_roc_auc_ovr']:.4f} ece={row['ece_10bin']:.4f} {notes}")
     return ev, preds, probs
 
@@ -279,7 +290,8 @@ stage2_svc.fit(b_gc.X_train, y_dept_tr)
 p_g_svc = stage2_svc.predict_proba(b_gc.X_test)
 pred_g_svc = np.argmax(p_g_svc, axis=1)
 ev_g_svc, _, _ = log_gt("V1 Direct LinearSVC_C5 (char)", pred_g_svc, p_g_svc)
-joblib.dump(stage2_svc, MODELS / "stage2_griev_linearsvc.joblib")
+if EVIDENCE is None:
+    joblib.dump(stage2_svc, MODELS / "stage2_griev_linearsvc.joblib")
 
 # V1 Direct: LogReg_C5 (char_tfidf)
 stage2_lr = LogisticRegression(C=5.0, max_iter=1000, random_state=SEED)
@@ -308,7 +320,8 @@ stage2_fusion.fit(fuse_text_and_lang_probs(b_gc.X_train, P_lang_tr_xtask), y_dep
 p_v3 = stage2_fusion.predict_proba(fuse_text_and_lang_probs(b_gc.X_test, P_lang_te_xtask))
 pred_v3 = np.argmax(p_v3, axis=1)
 ev_v3, _, _ = log_gt("V3 Prob Fusion LinearSVC (x-task)", pred_v3, p_v3)
-joblib.dump(stage2_fusion, MODELS / "stage2_griev_fusion_linearsvc.joblib")
+if EVIDENCE is None:
+    joblib.dump(stage2_fusion, MODELS / "stage2_griev_fusion_linearsvc.joblib")
 
 # V4 Hard Experts & V5 Soft MoE (cross-task)
 router = GroupedExpertRouter(
@@ -335,6 +348,11 @@ p_v7f = stage2_of.predict_proba(fuse_text_and_lang_probs(b_gc.X_test, P_lang_te_
 log_gt("V7 Oracle Fusion LinearSVC", np.argmax(p_v7f, axis=1), p_v7f)
 p_v7e = router.predict_proba_hard(b_gc.X_test, y_grp_te_oracle)
 log_gt("V7 Oracle Experts 3grp", np.argmax(p_v7e, axis=1), p_v7e)
+
+save_evidence(TABLES, "grievance", "final", griev_test_rows, griev_evaluations, y_dept_te, dept_names)
+if EVIDENCE is not None:
+    print("Saved both final comparisons. Skipping example exports, policy, robustness and model writes.")
+    sys.exit(0)
 
 df_gt = pd.DataFrame(griev_test_rows)
 df_gt.to_csv(TABLES / "grievance_test_final.csv", index=False)
@@ -512,13 +530,14 @@ summary = {
     "grievance_test_n": int(len(y_dept_te)),
     "corpus_c_test_n": int(len(rob_te)),
     "language_best_ml": df_lt.iloc[0].to_dict(),
-    "language_numpy_dnn": df_lt[df_lt["model"].str.contains("NumPy DNN")].iloc[0].to_dict(),
+    # The checkpoint was loaded. Its fit time is unavailable in this run.
+    "language_numpy_dnn": next(row for row in lang_test_rows if "NumPy DNN" in row["model"]),
     "grievance_best_v3_fusion": df_gt[df_gt["model"].str.contains("V3 Prob Fusion")].iloc[0].to_dict(),
     "grievance_numpy_dnn_char": df_gt[df_gt["model"].str.contains("NumPy DNN \\(char\\)")].iloc[0].to_dict(),
     "stage1_cross_task_grievance_test_macro_f1": round(ev_s1_shift["macro_f1"], 4),
     "stage3_val_frozen_target_0.65": s3_val["selected_target_0.65"],
     "paired_svc_vs_dnn_test": pair_sum,
 }
-(MODELS / "run_summary.json").write_text(json.dumps(summary, indent=2), encoding="utf-8")
+(MODELS / "run_summary.json").write_text(json.dumps(summary, indent=2, allow_nan=False), encoding="utf-8")
 
 print("\n=== ALL FROZEN TEST ARTIFACTS SAVED CLEANLY ===")

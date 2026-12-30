@@ -316,6 +316,8 @@ class MultiTaskDNN:
     ) -> dict[str, list[Any]]:
         """Train shared trunk and both classification heads."""
         n_samples = X_train.shape[0]
+        if n_samples == 0 or epochs < 1:
+            raise ValueError("Training requires data and at least one epoch.")
         if X_train.shape[1] != self.shared_dims[0]:
             raise ValueError(
                 f"Input feature mismatch: expected {self.shared_dims[0]}, got {X_train.shape[1]}."
@@ -324,11 +326,18 @@ class MultiTaskDNN:
         Y_dept_tr = one_hot_encode(y_dept_train, self.n_dept, dtype=self.dtype)
 
         has_val = X_val is not None and y_lang_val is not None and y_dept_val is not None
+        if Y_lang_tr.shape[1] != n_samples or Y_dept_tr.shape[1] != n_samples:
+            raise ValueError("Training labels must match the input rows for both heads.")
+        if not has_val and any(v is not None for v in (X_val, y_lang_val, y_dept_val)):
+            raise ValueError("Provide all three validation arrays or none.")
         if early_stopping and not has_val:
             raise ValueError("early_stopping=True requires X_val, y_lang_val, and y_dept_val.")
         Y_lang_va = one_hot_encode(y_lang_val, self.n_lang, dtype=self.dtype) if has_val else None
         Y_dept_va = one_hot_encode(y_dept_val, self.n_dept, dtype=self.dtype) if has_val else None
 
+        if has_val and (X_val.shape[0] == 0 or X_val.shape != (Y_lang_va.shape[1], self.shared_dims[0])
+                        or Y_dept_va.shape[1] != X_val.shape[0]):
+            raise ValueError("Validation inputs must be nonempty and aligned with both heads.")
         eff_batch = resolve_batch_size(self.optimizer.name, batch_size, n_samples)
         rng = np.random.default_rng(self.seed)
 
@@ -361,6 +370,8 @@ class MultiTaskDNN:
                 Yd = Y_dept_tr[:, idx]
                 _, _, cache = self.forward_propagation(A0, training=True, rng=rng)
                 grads = self.backward_propagation(cache, Yl, Yd)
+                if not all(np.isfinite(g).all() for g in grads.values()):
+                    raise FloatingPointError(f"Nonfinite gradient at epoch {epoch}, batch offset {start}.")
                 self.parameters = self.optimizer.step(self.parameters, grads, self._total_slots)
                 self.total_updates += 1
 
@@ -412,6 +423,8 @@ class MultiTaskDNN:
 
     def predict_proba(self, X: Any, batch_size: int = 512) -> tuple[np.ndarray, np.ndarray]:
         """Return (P_lang, P_dept) with shapes (n_samples, n_lang) and (n_samples, n_dept)."""
+        if batch_size < 1:
+            raise ValueError("Prediction batch size must be positive.")
         n = X.shape[0]
         p_lang = np.empty((n, self.n_lang), dtype=self.dtype)
         p_dept = np.empty((n, self.n_dept), dtype=self.dtype)

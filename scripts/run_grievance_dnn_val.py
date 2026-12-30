@@ -15,6 +15,7 @@ REPO_ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(REPO_ROOT))
 
 from src.data_loader import load_handover_bundle
+from src.eval.plots import plot_regularization
 from src.eval import (
     evaluate_predictions,
     plot_confusion_matrix,
@@ -88,6 +89,12 @@ for opt_name in SUPPORTED_OPTIMIZERS:
     opt_rows.append(row)
     print(f"  opt={opt_name:14s} ep={ep:2d} upd={row['updates']:5d} val_f1={row['val_macro_f1']:.4f} val_loss={row['final_val_loss']:.4f} time={row['elapsed_sec']:.2f}s")
 
+# Compare limited progress on both splits with the unregularized Adam curve in section 5.
+plot_overfitting_curve(
+    opt_histories["batch_gd"],
+    title="Grievance · Full-batch GD, one update per epoch",
+    save_path=FIGS / "grievance_dnn_full_batch_loss.png",
+)
 df_opt = pd.DataFrame(opt_rows)
 df_opt.to_csv(TABLES / "grievance_dnn_optimizers.csv", index=False)
 plot_curves_comparison(
@@ -136,7 +143,7 @@ plot_curves_comparison(
     metric="val_loss",
     ylabel="Validation Loss",
     title="Grievance DNN: Learning Rate Comparison (val)",
-    save_path=FIGS / "grievance_dnn_learning_rates.png",
+    save_path=FIGS / "grievance_dnn_learning_rates_val.png",
 )
 
 # 4. Batch size comparison
@@ -149,7 +156,7 @@ plot_curves_comparison(
     metric="val_loss",
     ylabel="Validation Loss",
     title="Grievance DNN: Batch Size Comparison (val)",
-    save_path=FIGS / "grievance_dnn_batch_sizes.png",
+    save_path=FIGS / "grievance_dnn_batch_sizes_val.png",
 )
 
 # 5. Four regularization methods separately vs unregularized control (100 epochs to show overfitting clearly)
@@ -182,29 +189,25 @@ for label, cfg in reg_configs.items():
     if label == "none":
         none_hist = h
     ev = evaluate_predictions(b.y_val, m.predict(b.X_val), m.predict_proba(b.X_val), b.class_names)
-    val_loss_eval = m.best_val_loss if (cfg["early_stopping"] and m.best_val_loss is not None) else h["val_loss"][-1]
+    idx = h["epoch"].index(m.best_epoch) if cfg["early_stopping"] else -1
     reg_rows.append({
         "setting": label,
         "epochs_run": len(h["epoch"]),
         "best_epoch": m.best_epoch,
-        "train_acc": round(h["train_acc"][-1], 4),
+        "evaluated_epoch": h["epoch"][idx],
+        "train_acc": round(h["train_acc"][idx], 4),
         "val_acc": round(ev["accuracy"], 4),
         "val_macro_f1": round(ev["macro_f1"], 4),
-        "val_loss": round(float(val_loss_eval), 4),
+        "val_loss": round(float(h["val_loss"][idx]), 4),
     })
 df_reg = pd.DataFrame(reg_rows)
-df_reg.to_csv(TABLES / "grievance_dnn_regularization.csv", index=False)
+df_reg.to_csv(TABLES / "grievance_dnn_regularization_by_epoch.csv", index=False)
 plot_overfitting_curve(
     none_hist,
     title="Grievance DNN: Train vs Val Loss (Unregularized, 100 Epochs)",
     save_path=FIGS / "grievance_dnn_overfitting.png",
 )
-plot_model_comparison(
-    dict(zip(df_reg["setting"], df_reg["val_macro_f1"])),
-    metric_name="Validation Macro F1",
-    title="Grievance DNN: Regularization Comparison (val)",
-    save_path=FIGS / "grievance_dnn_regularization.png",
-)
+plot_regularization(reg_rows, "grievance", FIGS / "grievance_dnn_regularization.png")
 print("Regularization:\n", df_reg.to_string(index=False))
 
 # 6. Custom validation hyperparameter search (bounded, Task 7 ranges)
@@ -225,7 +228,7 @@ best_trial, trials = random_search(
     l2_lambda=0.05, early_stopping=True, patience=10, seed=SEED,
 )
 df_search = pd.DataFrame(trials).sort_values(["val_acc", "val_loss"], ascending=[False, True])
-df_search.to_csv(TABLES / "grievance_dnn_tuning.csv", index=False)
+df_search.to_csv(TABLES / "grievance_dnn_tuning_by_epoch.csv", index=False)
 print("\nBest validation tuning trial:", best_trial)
 
 # 7. Train & save best tuned DNN in float64 and compare with float32
